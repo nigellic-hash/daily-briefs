@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "tag": "司法判例",
+      "source": "news.qq.com",
+      "url": "https://news.qq.com/rain/a/20261127A091QC00",
+      "title": "央视披露学信网入侵案：合成动画骗过人脸活体核验，7人获刑并入选最高法典型案例",
+      "what": "犯罪团伙租用手机号注册学信网账号，上传伪造手持身份证照片，并定制眨眼、张嘴、摇头合成动画骗过人脸识别活体核验，批量下载学历备案信息，7名被告人全部获刑，案件被列入最高法侵犯公民个人信息犯罪典型案例。",
+      "impact": "直接影响客户中心系统身份识别与视频双录环节：现有活体检测可能被合成动画绕过，需评估人脸核验防伪能力及伪造证件识别策略，并关注监管对“技术措施是否到位”的举证要求。",
+      "action": 3
+    },
+    {
+      "tag": "监管规则",
+      "source": "feng.ifeng.com",
+      "url": "https://feng.ifeng.com/c/8yLSF4p7tS5",
+      "title": "榆林农商行因反洗钱、金融统计等七类违规被罚没270.85万元",
+      "what": "央行对榆林农商行开出罚没270.85万元罚单，涉及反洗钱、金融统计、金融科技、支付结算等七个条线违规，报道指出问题根源在于数据治理滞后、客户身份识别与交易数据质量不足、系统管控与流程闭环缺失。",
+      "impact": "直接影响反洗钱CDD与客户主数据质量：监管将反洗钱有效性与数据治理、系统支撑挂钩，需核查客户身份识别数据完整性、交易数据报送口径及系统管控闭环，防范同类处罚。",
+      "action": 2
+    },
+    {
+      "tag": "攻击手法",
+      "source": "www.careersinfosecurity.in",
+      "url": "https://www.careersinfosecurity.in/mobile-synthetic-identity-scams-outscore-real-borrowers-a-32310",
+      "title": "约30美元注入工具可劫持手机摄像头或注入深度伪造流绕过核验",
+      "what": "报道称售价约30美元的注入工具可让欺诈团伙劫持移动设备摄像头画面，或在身份核验流程中注入深度伪造视频流，合成身份骗局评分甚至高于真实借款人。",
+      "impact": "影响线上签约与视频双录、客户身份识别：移动端摄像头可被劫持，双录视频与活体核验的取证可信度受挑战，需评估设备环境检测、注入攻击识别及双录证据链完整性。",
+      "action": 2
+    },
+    {
+      "tag": "同业事件",
+      "source": "www.facebook.com",
+      "url": "https://www.facebook.com/CTfans/posts/19%E5%AE%B6%E9%8A%80%E8%A1%8C%E5%8F%8A%E5%88%B8%E5%95%86%E7%99%BE%E9%80%BE%E5%B8%B3%E6%88%B6%E9%81%AD%E7%9B%9C1742%E8%90%AC-%E7%AB%9F%E6%98%AF%E4%B8%8B%E8%BC%89%E8%BF%BD%E5%8A%87app%E8%A2%AB%E6%A4%8D%E6%9C%A8%E9%A6%AC%E7%A8%8B%E5%BC%8F%E8%BF%91%E6%9C%9F%E7%99%BC%E7%94%9F%E5%A4%9A%E8%B5%B7%E6%B0%91%E7%9C%BE%E6%9C%AA%E6%93%8D%E4%BD%9C%E7%B6%B2%E9%8A%80%E4%B9%9F%E6%B2%92%E6%9C%89%E6%94%B6%E5%88%B0otp%E9%A9%97%E8%AD%89%E7%A2%BC%E5%B8%B3%E6%88%B6%E5%8D%BB%E9%81%AD%E5%88%B0%E7%9B%9C%E8%BD%89%E6%95%B8%E8%90%AC%E5%85%83%E7%9A%84%E7%81%BD%E6%83%85%E5%88%91%E4%BA%8B%E5%B1%80%E7%B5%B1%E8%A8%88%E6%88%AA%E8%87%B31/1654975163105214",
+      "title": "台湾19家银行及券商逾百账户遭盗转1742万元，木马程序绕过OTP验证",
+      "what": "台湾刑事局统计，19家银行及券商逾百个账户遭盗转合计1742万元新台币，受害民众未操作网银、未收到OTP验证码，系下载追剧App被植入木马程序所致。",
+      "impact": "影响客户中心系统状态管理与线上签约安全：设备端木马可绕过OTP，提示需关注客户登录设备环境风险、异常状态监测及线上签约交易验证的补充控制措施。",
+      "action": 1
+    },
+    {
+      "tag": "框架外",
+      "source": "www.fintechfutures.com",
+      "url": "https://www.fintechfutures.com/biometrics-id-verification/wultra-led-consortium-wins-czech-government-contract-for-eu-digital-identity-wallet",
+      "title": "捷克政府授予Wultra牵头财团建设eIDAS数字身份钱包合同",
+      "what": "捷克政府将依据eIDAS法规建设数字身份App的合同授予Wultra牵头财团，成员包括Partners Bank、iProov、Signicat、Youniqx Identity AG和Amdocs，负责建设与运营该国数字身份钱包。",
+      "impact": "属框架外：数字身份钱包是身份核验基础设施的立法与建设动向，虽非预设五类，但可能影响客户身份识别与线上签约的核验方式及跨境身份互认，需关注eIDAS数字身份钱包对金融机构身份核验流程的潜在替代或对接要求。",
+      "action": 1
+    }
+  ],
+  "meta": {
+    "time_window": "2026年11月26日至2026年12月2日（北京时间），以检索结果中标注的发布日期为准",
+    "framework_check": "本期框架外检查：有。捷克eIDAS数字身份钱包建设合同授予，属数字身份立法与基础设施建设动向，可能影响客户身份识别与线上签约核验方式，已收录1条框架外条目。",
+    "queries": "法院 判决 人脸识别 个人信息保护 案例、检察院 公益诉讼 个人信息保护 AI换脸 刑事、金融监管总局 人民银行 处罚 客户身份识别 受益所有人、反洗钱 罚单 未按规定识别 客户尽职调查 信托公司、AI换脸 绕过 活体检测 虚拟相机注入 深度伪造 金融欺诈、deepfake identity verification bypass account takeover synthetic fraud、银行 信托 券商 客户信息 数据泄露 身份核验 被攻破、金融App 账户冒用 监管通报 案例、金融标准 JR/T 身份识别 生物特征 活体检测 征求意见 发布、个人信息保护 国家标准 GB/T ISO 30107 更新、数字身份 立法 电子签名 实名制 政策变化、身份认证 新型诉讼 远程开户 监管新要求 政务医疗身份核验攻破"
+  }
+}
