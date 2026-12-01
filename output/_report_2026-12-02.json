@@ -1,0 +1,127 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "模型发布",
+          "source": "Google DeepMind：Blog（RSS）",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "title": "DeepMind 开源 CellGemma 细胞响应预测模型",
+          "summary": "基于 Gemma 4 E4B 架构，训练超 5.64 亿个细胞状态，Apache 2.0 许可，单张工作站 GPU 可本地运行。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "OpenAI 官网动态",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Bedrock",
+          "summary": "Cyber 模型接入 Amazon Bedrock，客户可通过 Daybreak Red 使用 GPT-6 Cyber，GPT-6.2 Cyber 即将上线。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "英国 AI Security Institute：Blog（网页）",
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+          "title": "AISI：GPT-6 Astra 攻破最难网络靶场 Zero Energy",
+          "summary": "GPT-6 Astra 与 GPT-6.2 Astra 在所有完成运行中攻破该靶场，GPT-5.6 Sol 全部尝试失败。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "公众号：DeepSeek（深度求索）",
+          "url": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg",
+          "title": "DeepSeek 开源昇腾平台生产级推理代码 DeepInfer",
+          "summary": "优化核心算子、通信与内存管理、推理流程与任务调度，已承接 DeepSeek V4.1 Flash 大规模用户流量。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "The Decoder：AI News（RSS）",
+          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+          "title": "OpenAI 2000 亿美元融资推进受阻",
+          "summary": "据 Financial Times 报道，目标从 3000 亿美元下调，估值降至 1.25 万亿美元，上季度亏损约 135 亿美元。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "信托资管",
+          "source": "finance.eastmoney.com",
+          "url": "https://finance.eastmoney.com/a/202611263940895916.html",
+          "title": "金融监管总局公布《资产管理信托管理办法》",
+          "summary": "明确资产管理信托私募定位，强化主动管理责任、期限匹配和风险管理要求，2027年1月1日起施行。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "news.cnyes.com",
+          "url": "https://news.cnyes.com/news/id/6674062",
+          "title": "反洗钱客户尽职调查存量规范2027年底收官",
+          "summary": "2025年第11号令自2026年1月1日施行，保存期限延至至少10年，存量较高风险客户须6个月内完成规范。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "feng.ifeng.com",
+          "url": "https://feng.ifeng.com/c/8yLSF4p7tS5",
+          "title": "榆林农商行违反七项管理规定被罚没270.85万元",
+          "summary": "央行陕西省分行11月25日公示，该行违反金融统计、支付结算、反洗钱等七项规定，罚没合并处置。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "slowin.cn",
+          "url": "https://slowin.cn/post.html?post=china-macro-2026-09-v7-plain",
+          "title": "9月央行下调抵押补充贷款利率0.25个百分点至1.5%",
+          "summary": "人民银行9月29日下调抵押补充贷款利率并增加再贷款额度，首套房贷贴息政策同步推进。"
+        },
+        {
+          "tag": "货币政策",
+          "source": "x.com",
+          "url": "https://x.com/huyi7/status/2126517609289920741",
+          "title": "国内LPR连续16个月维持不变",
+          "summary": "素材提及联邦基金利率推升至3.75%—4.00%，国内LPR连续16个月不变，再贷款利率至1.0%。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "科技数码",
+          "source": "hk.investing.com",
+          "url": "https://hk.investing.com/news/stock-market-news/article-1781193",
+          "title": "IDC预计2027年中国PCD出货量同比下降12.4%",
+          "summary": "成本上涨与需求承压并行，常驻Mini PC、NAS与随身设备协同，端侧大模型逐步纳入监管。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.techbang.com",
+          "url": "https://www.techbang.com/posts/135136-ai-memory-demand-cut-smartphone-shipments-2027",
+          "title": "Counterpoint：2027年全球智能手机出货量恐再减6%",
+          "summary": "受内存供应紧缩与成本上涨影响，2026年预估减少13.9%，2027年进一步下滑6%，入门级手机首当其冲。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "weibo.com",
+          "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405369509459918950?domain=digital",
+          "title": "AI芯片国产化率升至逾60%，推理成需求主引擎",
+          "summary": "IDC数据显示2026年一季度边缘AI芯片出货量同比增45%，中低端AI芯片涨幅突破110%。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}

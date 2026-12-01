@@ -1,0 +1,246 @@
+{
+  "ai_items": [
+    {
+      "title": "Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能",
+      "source": "Google DeepMind：Blog（RSS）",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "summary": "Google DeepMind 在其智能体科学工作台 Antigravity 中推出 Scientific Literature 插件的两项新定制功能，可直接从 Customizations Marketplace 安装。"
+    },
+    {
+      "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+      "source": "Google DeepMind：Blog（RSS）",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "summary": "Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。"
+    },
+    {
+      "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案",
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI 宣布扩大与 AWS 的合作，将 Cyber 模型接入 Amazon Bedrock，面向企业网络安全防御与 AI 落地。符合条件的 AWS 客户可通过 Daybreak Red 使用 GPT‑6 Cyber，通过 Daybreak Blue 使用 GPT‑6 Sol 和 GPT‑6 Luna 测试防御，GPT‑6.2 Cyber 即将上线 Bedrock。"
+    },
+    {
+      "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2127799202994405826",
+      "summary": "Anthropic 开发者关系员工 Ado Kukic 发布 Advent of Claude 2026 Day 1 内容，演示 Claude Code 的动态工作流。说一句 use a workflow，Claude 会编写一个脚本来运行整组子智能体，循环和结果都在代码中，上下文只会看到最终答案。"
+    },
+    {
+      "title": "AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy",
+      "source": "英国 AI Security Institute：Blog（网页）",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+      "summary": "英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。"
+    },
+    {
+      "title": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything",
+      "source": "Ai2 / Allen Institute for AI（RSS）",
+      "url": "https://allenai.org/blog/dr-tulu2",
+      "summary": "Ai2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。"
+    },
+    {
+      "title": "DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码",
+      "source": "公众号：DeepSeek（深度求索）",
+      "url": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg",
+      "summary": "深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。"
+    },
+    {
+      "title": "OpenAI 2000 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑",
+      "source": "The Decoder：AI News（RSS）",
+      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+      "summary": "据 Financial Times 报道，OpenAI 计划中的 2000 亿美元融资推进困难，目标已从最初的 3000 亿美元下调，估值从至少 1.4 万亿美元降至 1.25 万亿美元，并延长了投资者的决定期限。"
+    },
+    {
+      "title": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
+      "source": "公众号：数字生命卡兹克",
+      "url": "https://mp.weixin.qq.com/s/1g3lF_Dl5Teei1kMnlqDxQ",
+      "summary": "字节上线全模态音频模型 Seed Audio 1.5，作者实测后称其为音频领域的 Seedance。该模型支持视频、音频、图片、文字多模态输入，可一次生成最长 6 分钟的对白、音效、配乐一体的完整音频，并支持原生分轨。"
+    },
+    {
+      "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+      "source": "X：阶跃星辰 StepFun (@StepFun_ai)",
+      "url": "https://x.com/StepFun_ai/status/2127593712020799889",
+      "summary": "阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。"
+    },
+    {
+      "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "url": "https://x.com/rohanpaul_ai/status/2127574901578207365",
+      "summary": "Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。"
+    },
+    {
+      "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/034/759.htm",
+      "summary": "在 Dario Amodei 提出前沿 AI 发展节奏立法方案数小时后，OpenAI 的 Sam Altman 与 Greg Brockman 发布基调相近的博客，提议针对超级智能设置动态智能上限，并要求企业按能力阈值证明安全保障。"
+    },
+    {
+      "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+      "source": "Google Blog：AI（RSS）",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "summary": "Google 博客专访 Google Antigravity 负责人 Varun Mohan，介绍团队近期在 Antigravity 中推出 Gemini 4 Neon、Hydrogen、Carbon 及 Orchestrator、/swarm、Remote Agents 等智能体功能。"
+    },
+    {
+      "title": "Claude projects 在 Team 和 Enterprise 套餐开启 beta",
+      "source": "Claude：Blog（网页）",
+      "url": "https://claude.com/blog/claude-projects-beta-on-team-and-enterprise",
+      "summary": "Anthropic 将重新设计的 projects 体验以 beta 形式带到 Team 和 Enterprise 套餐。每个项目有一个 coordinator 主对话，Claude 会把请求拆分到独立线程并行运行，云端线程可借助项目记忆在合上电脑后继续工作；旧项目更名为 classic projects 仍可使用，升级为可选且仅创建者能操作。"
+    },
+    {
+      "title": "METR 试点测量固定研究任务上的 AI 提升：Fable 5 较 Opus 4.6 达约 2 倍改善",
+      "source": "METR：Notes（网页）",
+      "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+      "summary": "METR 试点了一种测量 AI 研究员提升的方法：17 名开发者随机使用 Fable 5 或 Opus 4.6，在 8 小时人机协作下优化微调脚本运行时。"
+    },
+    {
+      "title": "Cursor 并入 Grok Build：xAI 统一编程产品品牌",
+      "source": "Grok：News（网页）",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "summary": "官方宣布将 SpaceXSI 与 Cursor 的 AI 编程产品统一为 Grok Build 品牌：Cursor 成为 Grok Build 桌面应用，TUI 作为配套终端产品内置 Cursor 的 agent harness 和第三方模型，8 月 SpaceX 完成 Cursor 收购后双方团队合并。"
+    },
+    {
+      "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
+      "source": "GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "summary": "GitHub Copilot code review 用多个独立互补的审查智能体重建了 Lite 和 Balanced 档位，并推出面向高风险 pull request 的 Max 档。"
+    }
+  ],
+  "searched_items": [
+    {
+      "title": "田轩 | 10月中国金融市场：回落与调整 _ 东方财富网",
+      "source": "finance.eastmoney.com",
+      "url": "https://finance.eastmoney.com/a/202611263940895916.html",
+      "summary": "监管方面，金融监管总局于10月公布《资产管理信托管理办法》，进一步明确资产管理信托的私募定位，强化信托公司主动管理责任、期限匹配和风险管理要求。该办法将于2027年1月1日起施行，有助于推动信托业务规范发展。\n\n总体来看，非银行资管行业呈现规模增长与收益表现分化的特征，理财资金配置结构持续调整，ETF资金流入则主要集中于宽基产品。未来行业发展更加依赖资产配置能力、收益创造能力和风险管理水平。\n\n债券市场：收益率震荡下行，政府债券融资放量\n\n本月债券市场指数环比上升0.6%，由上月的21.9升至22.0；同比下降5.9%，由上年同期的23.4降至22.0。"
+    },
+    {
+      "title": "Riocan 房地产投资信托基金(REI_u)股票最新价格行情,实时走势图,股价分析预测_英为财情Investing.com",
+      "source": "cn.investing.com",
+      "url": "https://cn.investing.com/equities/riocan-reit",
+      "summary": "(+8.33% 看涨)\n\n- 核心FFO每单位同比增长5.1%至0.41加元；同物业净营业收入（NOI）增长4.2%，全年展望上调至4%-4.5%\n- 营收3.0024亿美元，较预期低209万美元；零售物业出租率创下98.9%的历史新高，租赁价差强劲达到17%\n- 重申2026年核心FFO指引为每单位1.60-1.62加元，预计将接近指引区间上限\n- 完成13亿加元住宅资产变现目标，释放资金用于零售物业投资并增强资产负债表灵活性\n- 尽管运营表现强劲，股价仍下跌1.59%至21.11美元；管理层在利率压力下，仍维持9%的内部收益率（IRR）收购门槛\n\n最"
+    },
+    {
+      "title": "汇丰环球私人银行及财富管理",
+      "source": "www.hsbc.com.hk",
+      "url": "https://www.hsbc.com.hk/zh-cn/wealth/insights/asset-class-views/investment-monthly/diversifying-ai-exposure-to-navigate-headline-risks",
+      "summary": "## 重点内容\n\n每月我们会讨论投资者面对的三个关键问题\n\n## 资产类别观点\n\n我们对各种资产类别的最新观点\n\n## 行业观点\n\n基于 6 个月的环球和区域行业观点\n\n「偏高」，意味着在一个充分分散投资的典型多元资产投资组合状况下，偏向于看好该资产类别。\n\n「偏低」，意味着在一个充分分散投资的典型多元资产投资组合状况下，偏向于看淡该资产类别。\n\n中性，意味着在一个充分分散投资的典型多元资产投资组合状况下，对该资产类别并无特定倾向。\n\n图标：⬆ 对此资产类别的观点已上调；⬇ 对此资产类别的观点已下调。文中中国股票观点来自汇丰环球私人银行和财富管理环球投资"
+    },
+    {
+      "title": "中国电子财务有限责任公司",
+      "source": "www.cecfc.com.cn",
+      "url": "https://www.cecfc.com.cn",
+      "summary": "- 银行保险机构声誉风险管理办法（试行） 第一章 总 则 第一条 为提高银行保险机构声誉风险管理水平，有效防范化解声誉风险，维护金融稳定和市场信心，根据《中华人民共和国银行业监督管理法》《中华人民共和国商业银行法》《中华人民共和国保险法》《中华人民共和国信托法》等法律法规，制定本办法。 本办法所称银行保险机构，是指在中华人民共和国境内依法设立的中资商业银行、中外合资银行、外商独资银行、信托公司、保险集团（控股）公司、保险公司。 第二条 本办法所称声誉风险，是指由银行保险机构行为、从业人员行为或外部事件等，导致利益相关方、社会公众、媒体等对银行保险机构形成"
+    },
+    {
+      "title": "2027年反洗錢、制裁合規、出口管制重要日期全梳理 | 鉅亨網",
+      "source": "news.cnyes.com",
+      "url": "https://news.cnyes.com/news/id/6674062",
+      "summary": "第二是2027年12月31日前的國內存量客戶盡職調查全面收官。中國人民銀行、國家金融監督管理總局、中國證監會聯合發布的《金融機構客戶盡職調查和客戶身份資料及交易記錄保存管理辦法》（2025年第11號令）自2026年1月1日起施行，將客戶身份資料與交易記錄保存期限延長至至少10年，並在第五十一條明確要求：存量較高風險客戶須在6個月內完成規範，全部相關存量客戶須在兩年內（即2027年12月31日前）完成盡職調查規範。與此同時，參照往年11月下旬慣例在上海召開的第十七屆中國反洗錢高峰論壇（復旦大學中國反洗錢研究中心主辦，中國人民銀行反洗錢局等主管部門出席）預計"
+    },
+    {
+      "title": "榆林农商行被罚没 270.85 万，央行罚单新增追缴指向数据与内控短板_大风号_凤凰网",
+      "source": "feng.ifeng.com",
+      "url": "https://feng.ifeng.com/c/8yLSF4p7tS5",
+      "summary": "中国人民银行陕西省分行 11 月 25 日公示行政处罚信息，陕西榆林农村商业银行因违反金融统计、支付结算、金融科技、货币金银、国库、征信、反洗钱七项管理规定，被予以警告，罚没合计 270.8504 万元，信息源自央行陕西省分行官网，由财联社、中新经纬同步披露。\n\n这张罚单的核心看点不在于金额，而在于罚没合并处置。罚单同时列明没收违法所得与罚款两项处置，说明监管认定相关违规行为产生直接收益，要求予以追缴。过往央行对农商行的处罚以罚款警示为主，本次叠加追缴，意味着违规不再仅定性为流程瑕疵，机构需要退回违规获利，主动自查清退的成本通常低于被动追缴。\n\n多领域同"
+    },
+    {
+      "title": "全部信息 | BoringCompliance无聊合规",
+      "source": "www.boringcompliance.com",
+      "url": "https://www.boringcompliance.com/allposts",
+      "summary": "top of page\n\nBC LOGO.png\n\n###### 制裁 | 出口管制 | 投资审查（反垄断、国家安全）| 海外腐败/商业贿赂 | 金融合规 | 贸易纠纷 | 上市合规 | 数据及隐私 | ESG | 反洗钱 | 劳动/雇佣 | 财务税收 | 合规指引\n\n## LATEST COMPLIANCE NEWS 最新境外合规信息报道\n\n## 新加坡金管局（MAS）吊销 Carlton Partners 资本市场服务牌照并对其执行董事发布 3 年禁止令 [...] 2026-11-26 2026年11月26日，香港联合交易所有限公司（HKEX）发布"
+    },
+    {
+      "title": "马来西亚称辉达暂停AI服务器发货预计为暂时的 配合美国出口管制合规 | AIFOD",
+      "source": "af.net",
+      "url": "https://af.net/zh/realtime/malaysia-expects-temporary-pause-in-nvidia-ai-server-shipments-amid-us-export-compliance",
+      "summary": "从技术管制的历史演进来看，对关键算力物资的限制并非孤立的新生事物，而是地缘技术竞争模式在新时代的技术复现。冷战时期，“巴黎统筹委员会”（CoCom）曾建立起严密的双重用途工业与计算设备禁运体系，构筑了泾渭分明的技术壁垒；冷战结束后，以共识为基础的多边《瓦森纳协定》虽然放宽了常规准入，但大国技术竞争的基因始终未曾湮灭。与此同时，全球金融体系在过去数十年间见证了以美元结算系统和反洗钱体系为核心的“长臂管辖”机制的确立，全球商业银行被事实性地赋予了合规与审查义务。当下的人工智能算力治理正是这两种历史范式的集大成者。通过将高端图形处理器（GPU）及配套集群定义为"
+    },
+    {
+      "title": "https://mp.weixin.qq.com/s/Cv2BS9tF_OQvq9vUxqqQUw",
+      "source": "mp.weixin.qq.com",
+      "url": "https://mp.weixin.qq.com/s/Cv2BS9tF_OQvq9vUxqqQUw",
+      "summary": "（征求意见稿） 第一章 总则 第一条 为了规范网络数据处理活动，保障数据安全，保护个人、组织在网络空间的合法权益，维护国家安全、公共利益，根据《中华人民共和国网络安全法》《中华人民共和国数据安全法》《中华人民共和国个人信息保护法》等法律，制定本条例。 第二条 在中华人民共和国境内利用网络开展数据处理活动，以及网络数据安全的监督管理，适用本条例。 在中华人民共和国境外处理中华人民共和国境内个人和组织数据的活动，有下列情形之一的，适用本条例： （一）以向境内提供产品或者服务为目的； （二）分析、评估境内个人、组织的行为； （三）涉及境内重要数据处理； （四）"
+    },
+    {
+      "title": "中国式救市：从应急救火到制度救市",
+      "source": "x.com",
+      "url": "https://x.com/huyi7/status/2126517609289920741",
+      "summary": "将联邦基金利率推升至3.75%—4.00%，10年期美债收益率 … 国内LPR连续16个月维持不变。 … 持再贷款利率至1.0%"
+    },
+    {
+      "title": "2026 年9 月中国宏观月度报告：钱的方向换了，经济还没跟上",
+      "source": "slowin.cn",
+      "url": "https://slowin.cn/post.html?post=china-macro-2026-09-v7-plain",
+      "summary": "机制候选一：房贷政策在9 月起了作用。9 月29 日人民银行下调抵押补充贷款利率0.25 个百分点至1.5%，并增加了再贷款额度；首套房贷贴息政策"
+    },
+    {
+      "title": "萝卜投研 - 通联数据",
+      "source": "app.wmcloud.com",
+      "url": "https://app.wmcloud.com/ira/information/announcement/43062383",
+      "summary": "1 day ago"
+    },
+    {
+      "title": "NBA直播爵士vs雄鹿",
+      "source": "www.youmiwangyou.com",
+      "url": "http://www.youmiwangyou.com",
+      "summary": "德甲-马兹·罗茨染红法比安·里德传 · 德甲-马兹·罗茨染红法比安·里德传射奥格斯堡4-0十人霍芬海姆 ; 7轮不败！阿森纳2-2曼城哈兰德、恩 · 7轮不败！阿森纳2-2曼城哈兰德、恩佐"
+    },
+    {
+      "title": "Latest Forecast From Storm Team 4 - NBC New York",
+      "source": "www.nbcnewyork.com",
+      "url": "https://www.nbcnewyork.com/video/weather/video-weather/latest-forecast-from-storm-team-4-10562/6577222/?amp=1",
+      "summary": "# Latest Forecast From Storm Team 4. ## Local. NEWSLETTERS   WATCH NBC NEW YORK NEWS 24/7   SEND A VIDEO OR PHOTO TO NBC NY   LOCAL NEWS   WEATHER   WEATHER ALERTS   SCHOOL CLOSINGS   U.S. & WORLD NEWS   VIDEO   INVESTIGATIONS   BETTER GET BAQUERO   SUBMIT A TIP   TV LISTINGS / N"
+    },
+    {
+      "title": "I-70 reopens after multiple crashes, adverse road conditions - KDVR",
+      "source": "kdvr.com",
+      "url": "https://kdvr.com/news/local/i-70-closed-in-both-directions-due-to-multiple-crashes-adverse-road-conditions/",
+      "summary": "# I-70 reopens after multiple crashes, adverse road conditions. DENVER (KDVR) — Interstate 70 has reopened between Georgetown and the Eisenhower Tunnel after multiple crashes and adverse road conditions on Saturday. At 5:11 p.m., troopers responded to a second crash on the inters"
+    },
+    {
+      "title": "A chilly December debut in the Philadelphia region. Here's the weather forecast. - CBS News",
+      "source": "www.cbsnews.com",
+      "url": "https://www.cbsnews.com/philadelphia/news/philadelphia-weather-forecast-december-1-2026/",
+      "summary": "# A chilly December debut in the Philadelphia region. Here's the weather forecast. Grab the heavier jacket and sunglasses but leave the umbrella at home if you're in the Philadelphia region Tuesday. Wednesday starts with temperatures near or below freezing across much of the regi"
+    },
+    {
+      "title": "New concerns raised about LAX's Automated People Mover completion - CBS News",
+      "source": "www.cbsnews.com",
+      "url": "https://www.cbsnews.com/losangeles/video/new-concerns-raised-about-laxs-automated-people-mover-completion/",
+      "summary": "# New concerns raised about LAX's Automated People Mover completion. With little time left until the 2028 Olympic Games, Los Angeles leaders are raising new concerns about the projected completion date of LAX's much-anticipated Automated People Mover. ### Sherman Oaks residents a"
+    },
+    {
+      "title": "Semitruck slides, gets caught in gap on highway - NBC News",
+      "source": "www.nbcnews.com",
+      "url": "https://www.nbcnews.com/video/shorts/semitruck-slides-gets-caught-in-gap-on-highway-274322501801",
+      "summary": "Morning Rundown: LA braces for ‘catastrophic’ storm, Senate Democrats to pick a leader, and why baseball is headed for a messy lockout. IE 11 is not supported. For an optimal experience visit our site on another browser. Semitruck slides, gets caught in gap on highway. Thief stea"
+    },
+    {
+      "title": "2027年边缘计算服务商选哪家？图为科技双生态加持_凤凰网",
+      "source": "hunan.ifeng.com",
+      "url": "https://hunan.ifeng.com/c/8yUn3GZ9bFR",
+      "summary": "图为科技采用多元并蓄的芯片生态布局策略，同时覆盖国际主流与国产自主两大AI芯片赛道，可匹配客户不同的技术路线与合规要求。国际主流AI芯片赛道，公司2021年成为英伟达全球金牌战略合作伙伴，可同步跟进Jetson全系列芯片的产品迭代，从入门级Jetson Nano到高性能Jetson Thor系列均有成熟的对应产品，开发者可直接调用NVIDIA CUDA、CuDNN、TensorRT等完整软件工具链，提高算法开发与部署的效率。国产算力赛道，图为科技2023年成为首批华为昇腾金牌战略合作伙伴，同时与瑞芯微、摩尔线程、地平线等国内芯片企业建立合作，推出多款基于"
+    },
+    {
+      "title": "腾讯AI赛马：WorkBuddy已立|腾讯云|马化腾|刘炽平|应用宝|ai赛马|知名企业|workbuddy_网易订阅",
+      "source": "www.163.com",
+      "url": "https://www.163.com/dy/article/LCTKQMOI0511DSSR.html",
+      "summary": "到了11月，Marvis管的设备又多了一台——它上架了绿联NAS应用中心。\n\nNAS是网络附加存储，可以理解成一台连着家里网络的小型文件服务器，照片、视频和文档都能集中存在里面。装好Marvis后，用户在手机上交代一句，就能让它帮忙找视频、整理文件。\n\n说回WorkBuddy。到了秋天，腾讯已经把它当成办公Agent的主力来推，管理层不仅明确提高了它的投入优先级，算力也优先保障它的推理需求。\n\n10月，腾讯自己的办公产品也陆续接了进来。\n\n10月14日，WorkBuddy和企业微信双向接通。比如群里刚讨论完一个需求，员工就能在企微里给它派活。WorkBu"
+    },
+    {
+      "title": "IDC：成本上漲與需求承壓並行 預計2027年中國PCD出貨量同比下降12.4% 作者 智通財經",
+      "source": "hk.investing.com",
+      "url": "https://hk.investing.com/news/stock-market-news/article-1781193",
+      "summary": "常駐Mini PC、NAS與隨身筆記本、平板有望協同：常駐設備7×24小時運行大模型與智能體，處理複雜任務；隨身設備完成簡單對話與運算，遠程下達任務、查看進度、調整要求，支持文檔與創作跨應用、跨設備連續協作。廠商競爭轉向任務完成能力、生態協同、跨端體驗及個人數據管理。端側大模型逐步納入監管，PC須在模型部署、數據流動與行爲邊界上加強合規和AI治理。\n\n洞察八\n\n政策密度與企業AI成熟度共同驅動中小企業PC市場區域分化。\n\n政策密度以補貼與場景影響採購可行性，企業AI成熟度決定是否敢將智能體融入流程；前者強、後者弱則觀望，兩者兼備才能形成規模。東部大模型與"
+    },
+    {
+      "title": "AI芯片行业：国产化率升至逾60%推理成需求主引擎",
+      "source": "weibo.com",
+      "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405369509459918950?domain=digital",
+      "summary": "相比云端推理，端侧AI具备低延迟、数据隐私性强、不依赖网络、部署成本低等核心优势。当前，端侧AI已逐步进入消费电子、工业制造、现代物流、智慧民航、环境监测、能源管理及航空航天等领域，并在智能眼镜、机器人、工业设备和专业感知终端中形成不同应用路径。\n\n在此背景下，端侧AI芯片相关指标呈现积极态势。\n\n据IDC数据，2026年第一季度，全球云端AI芯片出货量同比增长为12%，较2025年同期35%的增速放缓；而边缘AI芯片出货量同比大增45%，其中面向IoT、工业边缘、智能终端的中低端AI芯片出货量涨幅突破110%。\n\n据公开信息，2020-2024年，全球"
+    },
+    {
+      "title": "AI 需求排擠手機記憶體產能！2027 年全球智慧型手機出貨量恐再減 6%，入門級手機首當其衝 | T客邦",
+      "source": "www.techbang.com",
+      "url": "https://www.techbang.com/posts/135136-ai-memory-demand-cut-smartphone-shipments-2027",
+      "summary": "根據市場研究機構 Counterpoint Research 發布的最新《智慧型手機市場展望報告》，受到記憶體供應緊縮、零組件成本上漲以及消費者購買力下降等因素影響，2026 年全球智慧型手機出貨量預估將較前一年減少 13.9 % ，而 2027 年的出貨量預計將進一步下滑 6%。\n\n面對持續增加的製造成本，各家手機品牌陸續採取調高產品售價、調整記憶體配置以及縮減低毛利產品線等因應策略，並將營運資源集中於核心機型與重點銷售市場。雖然高階手機的市場需求表現相對穩定，但仍無法完全彌補大眾市場萎縮所帶來的缺口；同時隨著主要 Android 手機品牌相繼削減訂單"
+    }
+  ]
+}
