@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>简报归档</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:860px;margin:0 auto;padding:32px 20px;color:#1f2328;background:#fff}
+h1{font-size:26px;margin:0 0 6px}
+p.sub{color:#656d76;margin:0 0 28px;font-size:14px}
+h2{font-size:18px;margin:28px 0 12px;padding-bottom:8px;border-bottom:1px solid #d0d7de}
+ul{list-style:none;padding:0}
+li{padding:12px 16px;margin:8px 0;border:1px solid #d0d7de;border-radius:8px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+li:hover{background:#f6f8fa}
+a{color:#0969da;text-decoration:none;font-weight:500}
+a:hover{text-decoration:underline}
+.date{color:#656d76;font-size:13px;white-space:nowrap}
+.tag{font-size:12px;padding:2px 8px;border-radius:12px;background:#ddf4ff;color:#0969da}
+.tag.risk{background:#fff1e5;color:#bc4c00}
+.empty{color:#8c959f;font-style:italic;border:1px dashed #d0d7de;justify-content:center}
+footer{margin-top:40px;color:#8c959f;font-size:12px}
+</style>
+</head>
+<body>
+<h1>简报归档</h1>
+<p class="sub">每日新闻要点 · 业务风险情报 — 由 GitHub Actions 自动生成</p>
+<h2>每日新闻要点</h2>
+<ul id="news"><li class="empty">加载中…</li></ul>
+<h2>业务风险情报</h2>
+<ul id="risk"><li class="empty">加载中…</li></ul>
+<footer>数据来自本仓库 output/ 目录，最后更新由 Actions 自动完成。</footer>
+<script>
+const REPO='nigellic-hash/daily-briefs';
+fetch('https://api.github.com/repos/'+REPO+'/contents/output')
+ .then(r=>r.json())
+ .then(files=>{
+   const htmls=files.filter(f=>f.name.endsWith('.html'));
+   const news=htmls.filter(f=>f.name.startsWith('每日新闻要点')).sort().reverse();
+   const risk=htmls.filter(f=>f.name.startsWith('业务风险情报')).sort().reverse();
+   const base='https://github.com/'+REPO+'/blob/main/output/';
+   const fill=(id,arr,tag)=>{
+     const ul=document.getElementById(id);
+     if(!arr.length){ul.innerHTML='<li class="empty">暂无报告</li>';return;}
+     ul.innerHTML=arr.map(f=>{
+       const d=(f.name.match(/(\d{4}-\d{2}-\d{2})/)||[])[1]||'';
+       return '<li><span><span class="tag '+tag+'">'+(tag==='risk'?'风险':'新闻')+'</span> <a href="'+base+encodeURIComponent(f.name)+'" target="_blank" rel="noopener">'+f.name.replace('.html','')+'</a></span><span class="date">'+d+'</span></li>';
+     }).join('');
+   };
+   fill('news',news,'');fill('risk',risk,'risk');
+ })
+ .catch(e=>{document.getElementById('news').innerHTML='<li class="empty">加载失败：'+e.message+'</li>';});
+</script>
+</body>
+</html>
