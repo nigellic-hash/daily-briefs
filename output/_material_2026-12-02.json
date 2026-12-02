@@ -1,6 +1,78 @@
 {
   "ai_items": [
     {
+      "title": "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本",
+      "source": "OpenRouter：Announcements（RSS）",
+      "url": "https://openrouter.ai/blog/insights/rag-vs-cag/",
+      "summary": "OpenRouter 在 9K、66K、330K tokens 三档目录上用 40 个问题实测 RAG 与 CAG。"
+    },
+    {
+      "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+      "source": "OpenRouter：Announcements（RSS）",
+      "url": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/",
+      "summary": "OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。"
+    },
+    {
+      "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+      "source": "Latent Space（RSS）",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "summary": "Latent Space 的 AINews 期刊汇总 12 月 1 日动态。"
+    },
+    {
+      "title": "Gemini 4 Hydrogen 登陆 Google Antigravity，面向付费用户开放",
+      "source": "X：Google Antigravity (@antigravity)",
+      "url": "https://x.com/antigravity/status/2127893300874977416",
+      "summary": "Google Antigravity 推出 Gemini 4 Hydrogen，面向 Pro、Ultra 和企业等付费用户提供日常编码与智能体工作流能力。该模型在 Artificial Analysis Intelligence Index 得分 51（最高设置达 54，超过 Argon 的 50），Terminal-Bench 4.1 得分 57%，是 3.8 Flash 18.2% 的三倍以上，官方还演示了用它维护代码库的用法。"
+    },
+    {
+      "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "summary": "破产的 Character.AI 正拍卖约 2100 万美国账户数据，包括对话、IP 地址、位置元数据和内部风险评分，目前唯一已披露买家为出价 1000 万美元的匿名 Smirks and Pangs Acquisition LLC。"
+    },
+    {
+      "title": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "url": "https://x.com/ArtificialAnlys/status/2127880592868229498",
+      "summary": "Artificial Analysis 评测 Amazon Ergo，其在 Intelligence Index v5.0.2 得 38 分，领先美国开放权重模型 Inkling 2 Small（31）和 Muse Spark Open（25），与专有模型 GPT-6.1 Terra（medium）持平。"
+    },
+    {
+      "title": "vLLM 实现 Amazon Ergo 1.1T MoE 模型 Day-0 支持",
+      "source": "vLLM 官方博客（RSS）",
+      "url": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
+      "summary": "vLLM 与 Amazon Frontier Model Research 合作，为 Amazon Ergo 提供发布当日支持。Ergo 是 1.1T 总参数（55B 激活）的稀疏 MoE 模型，64 层、256 个非门控 ReLU² 专家、262K 词表、1M token 上下文窗口，面向长程推理和智能体编码。"
+    },
+    {
+      "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "url": "https://x.com/rohanpaul_ai/status/2127863965296595330",
+      "summary": "据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。"
+    },
+    {
+      "title": "OpenRouter 实测如何降低 AI Agent 的 token 用量",
+      "source": "OpenRouter：Announcements（RSS）",
+      "url": "https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/",
+      "summary": "OpenRouter 在其 API 上重放一个 40 步、约 260K token 的编码 agent 会话，在六种上下文设置下实测 token、缓存命中、成本与准确率。"
+    },
+    {
+      "title": "Claude 上线 Apple Watch 语音对话并在月度回顾中显示使用时长",
+      "source": "Claude 应用发布说明",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes#h_9e1d18f3fa",
+      "summary": "Claude 发布应用更新，新增 Apple Watch 语音对话功能，面向 Free、Pro、Max、Ultra、Team 和 Enterprise 全部计划开放，Enterprise 计划默认关闭，且不适用于 Claude for Intune 或部分组织。设置中 Reflect 页面的月度回顾新增使用时长估算，统计自 2026 年 11 月 22 日起的天数。"
+    },
+    {
+      "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+      "source": "LMSYS Blog",
+      "url": "https://www.lmsys.org/blog/2026-12-01-amazon-ergo",
+      "summary": "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。"
+    },
+    {
+      "title": "实测数据称 Claude 5 分钟缓存 TTL 吃掉编码账单的 23%",
+      "source": "Hacker News：AI 热帖",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "基于 30 天（2026 年 10 月 24 日至 11 月 22 日）生产编码流量分析，23.1% 的 Claude 账单花在开发者停顿后重建已过期的提示词缓存，GPT 为 9.3%，差异源于默认 TTL（Claude 5 分钟、GPT 30 分钟）而非行为差异。"
+    },
+    {
       "title": "Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能",
       "source": "Google DeepMind：Blog（RSS）",
       "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
@@ -53,63 +125,9 @@
       "source": "公众号：数字生命卡兹克",
       "url": "https://mp.weixin.qq.com/s/1g3lF_Dl5Teei1kMnlqDxQ",
       "summary": "字节上线全模态音频模型 Seed Audio 1.5，作者实测后称其为音频领域的 Seedance。该模型支持视频、音频、图片、文字多模态输入，可一次生成最长 6 分钟的对白、音效、配乐一体的完整音频，并支持原生分轨。"
-    },
-    {
-      "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
-      "source": "X：阶跃星辰 StepFun (@StepFun_ai)",
-      "url": "https://x.com/StepFun_ai/status/2127593712020799889",
-      "summary": "阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。"
-    },
-    {
-      "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "url": "https://x.com/rohanpaul_ai/status/2127574901578207365",
-      "summary": "Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。"
-    },
-    {
-      "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
-      "source": "IT之家·人工智能",
-      "url": "https://www.ithome.com/1/034/759.htm",
-      "summary": "在 Dario Amodei 提出前沿 AI 发展节奏立法方案数小时后，OpenAI 的 Sam Altman 与 Greg Brockman 发布基调相近的博客，提议针对超级智能设置动态智能上限，并要求企业按能力阈值证明安全保障。"
-    },
-    {
-      "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-      "source": "Google Blog：AI（RSS）",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "summary": "Google 博客专访 Google Antigravity 负责人 Varun Mohan，介绍团队近期在 Antigravity 中推出 Gemini 4 Neon、Hydrogen、Carbon 及 Orchestrator、/swarm、Remote Agents 等智能体功能。"
-    },
-    {
-      "title": "Claude projects 在 Team 和 Enterprise 套餐开启 beta",
-      "source": "Claude：Blog（网页）",
-      "url": "https://claude.com/blog/claude-projects-beta-on-team-and-enterprise",
-      "summary": "Anthropic 将重新设计的 projects 体验以 beta 形式带到 Team 和 Enterprise 套餐。每个项目有一个 coordinator 主对话，Claude 会把请求拆分到独立线程并行运行，云端线程可借助项目记忆在合上电脑后继续工作；旧项目更名为 classic projects 仍可使用，升级为可选且仅创建者能操作。"
-    },
-    {
-      "title": "METR 试点测量固定研究任务上的 AI 提升：Fable 5 较 Opus 4.6 达约 2 倍改善",
-      "source": "METR：Notes（网页）",
-      "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
-      "summary": "METR 试点了一种测量 AI 研究员提升的方法：17 名开发者随机使用 Fable 5 或 Opus 4.6，在 8 小时人机协作下优化微调脚本运行时。"
-    },
-    {
-      "title": "Cursor 并入 Grok Build：xAI 统一编程产品品牌",
-      "source": "Grok：News（网页）",
-      "url": "https://grok.com/news/cursor-is-now-grok-build",
-      "summary": "官方宣布将 SpaceXSI 与 Cursor 的 AI 编程产品统一为 Grok Build 品牌：Cursor 成为 Grok Build 桌面应用，TUI 作为配套终端产品内置 Cursor 的 agent harness 和第三方模型，8 月 SpaceX 完成 Cursor 收购后双方团队合并。"
-    },
-    {
-      "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
-      "source": "GitHub Blog",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "summary": "GitHub Copilot code review 用多个独立互补的审查智能体重建了 Lite 和 Balanced 档位，并推出面向高风险 pull request 的 Max 档。"
     }
   ],
   "searched_items": [
-    {
-      "title": "田轩 | 10月中国金融市场：回落与调整 _ 东方财富网",
-      "source": "finance.eastmoney.com",
-      "url": "https://finance.eastmoney.com/a/202611263940895916.html",
-      "summary": "监管方面，金融监管总局于10月公布《资产管理信托管理办法》，进一步明确资产管理信托的私募定位，强化信托公司主动管理责任、期限匹配和风险管理要求。该办法将于2027年1月1日起施行，有助于推动信托业务规范发展。\n\n总体来看，非银行资管行业呈现规模增长与收益表现分化的特征，理财资金配置结构持续调整，ETF资金流入则主要集中于宽基产品。未来行业发展更加依赖资产配置能力、收益创造能力和风险管理水平。\n\n债券市场：收益率震荡下行，政府债券融资放量\n\n本月债券市场指数环比上升0.6%，由上月的21.9升至22.0；同比下降5.9%，由上年同期的23.4降至22.0。"
-    },
     {
       "title": "Riocan 房地产投资信托基金(REI_u)股票最新价格行情,实时走势图,股价分析预测_英为财情Investing.com",
       "source": "cn.investing.com",
@@ -123,10 +141,10 @@
       "summary": "## 重点内容\n\n每月我们会讨论投资者面对的三个关键问题\n\n## 资产类别观点\n\n我们对各种资产类别的最新观点\n\n## 行业观点\n\n基于 6 个月的环球和区域行业观点\n\n「偏高」，意味着在一个充分分散投资的典型多元资产投资组合状况下，偏向于看好该资产类别。\n\n「偏低」，意味着在一个充分分散投资的典型多元资产投资组合状况下，偏向于看淡该资产类别。\n\n中性，意味着在一个充分分散投资的典型多元资产投资组合状况下，对该资产类别并无特定倾向。\n\n图标：⬆ 对此资产类别的观点已上调；⬇ 对此资产类别的观点已下调。文中中国股票观点来自汇丰环球私人银行和财富管理环球投资"
     },
     {
-      "title": "中国电子财务有限责任公司",
-      "source": "www.cecfc.com.cn",
-      "url": "https://www.cecfc.com.cn",
-      "summary": "- 银行保险机构声誉风险管理办法（试行） 第一章 总 则 第一条 为提高银行保险机构声誉风险管理水平，有效防范化解声誉风险，维护金融稳定和市场信心，根据《中华人民共和国银行业监督管理法》《中华人民共和国商业银行法》《中华人民共和国保险法》《中华人民共和国信托法》等法律法规，制定本办法。 本办法所称银行保险机构，是指在中华人民共和国境内依法设立的中资商业银行、中外合资银行、外商独资银行、信托公司、保险集团（控股）公司、保险公司。 第二条 本办法所称声誉风险，是指由银行保险机构行为、从业人员行为或外部事件等，导致利益相关方、社会公众、媒体等对银行保险机构形成"
+      "title": "阳光人寿销售机器人：赋能个险代理人，让服务更精准、更贴心|阳光人寿_新浪财经_新浪网",
+      "source": "client.sina.com.cn",
+      "url": "https://client.sina.com.cn/news/2026-12-01/doc-inkarhhi3021071.shtml",
+      "summary": "从一个好工具，到普遍认可的好口碑\n\n销售机器人上线短短四个月，已实现阳光人寿个险团队全覆盖，每月使用人次达上万人。在阳光人寿重庆分公司，一位外勤业务总监累计已使用销售机器人各项功能近2000次，光“保单检视”一个动作就做了630次。该业务总监表示：“销售机器人帮我把服务做得更快、更细、更到位，作为一线业务员，公司为我们提供的便利工具已经切实帮我提升了服务水平和客户体验。”\n\n客户体验的提升，同样体现在行业认可上。2026年10月23日，在上海举办的第11届IDC中国CIO峰会暨数智化转型年度颁奖盛典上，阳光人寿“销售机器人”从众多银行、证券、保险和头部科"
     },
     {
       "title": "2027年反洗錢、制裁合規、出口管制重要日期全梳理 | 鉅亨網",
@@ -135,94 +153,100 @@
       "summary": "第二是2027年12月31日前的國內存量客戶盡職調查全面收官。中國人民銀行、國家金融監督管理總局、中國證監會聯合發布的《金融機構客戶盡職調查和客戶身份資料及交易記錄保存管理辦法》（2025年第11號令）自2026年1月1日起施行，將客戶身份資料與交易記錄保存期限延長至至少10年，並在第五十一條明確要求：存量較高風險客戶須在6個月內完成規範，全部相關存量客戶須在兩年內（即2027年12月31日前）完成盡職調查規範。與此同時，參照往年11月下旬慣例在上海召開的第十七屆中國反洗錢高峰論壇（復旦大學中國反洗錢研究中心主辦，中國人民銀行反洗錢局等主管部門出席）預計"
     },
     {
+      "title": "87万罚单落地背后，这家老牌券商还需重视哪些问题？_腾讯新闻",
+      "source": "news.qq.com",
+      "url": "https://news.qq.com/rain/a/20261125A0C82100",
+      "summary": "在不到四个月的时间里，西南证券接连被证监局、中国人民银行“点名”\n\n投资时间网、标点财经研究员 孟诚\n\n近日，中国人民银行重庆市分行披露的行政处罚信息显示，因未按照规定开展客户尽职调查，西南证券股份有限公司（下称西南证券，600369.SH）被罚款87万元。\n\n根据《中华人民共和国反洗钱法》及《金融机构客户尽职调查和客户身份资料及交易记录保存管理办法》，证券公司作为金融机构，履行客户尽职调查义务的业务范围进一步扩大，必须对客户的身份、交易背景、资金来源等进行有效识别和持续监控。\n\n投资时间网、标点财经研究员注意到，上述87万元罚单落地并非西南证券今年首次"
+    },
+    {
+      "title": "中国将要求银行和支付机构自2027年起上报涉赌加密转账 | OneBullEx",
+      "source": "www.onebullex.com",
+      "url": "https://www.onebullex.com/zh-cn/news/articles/state-council-orders-banks-to-screen-crypto-for-gambling-links-by-january-2027-3",
+      "summary": "未公布处罚并不意味着该规则没有力度。中国对支付机构的反洗钱执法一直严厉，截至2025年累计吊销108张牌照，表明人民银行愿意动用最严厉的行政工具。未能实施加密赌博筛查的银行可能面临类似的牌照处罚，但条例未明确首次违规会触发罚款、警告还是立即停业。\n\n## 2027年1月1日将发生什么变化，以及仍未明确的事项 [...] ## 违规银行的处罚措施在日期临近时仍未公布\n\n国务院条例未公布对未能标记与境外赌博相关加密转账的银行和支付机构的处罚表，使执法后果在2027年1月1日生效日临近时仍不明确。这一空白给合规官带来不确定性，他们必须在不知道合规不足代价的情况"
+    },
+    {
       "title": "榆林农商行被罚没 270.85 万，央行罚单新增追缴指向数据与内控短板_大风号_凤凰网",
       "source": "feng.ifeng.com",
       "url": "https://feng.ifeng.com/c/8yLSF4p7tS5",
       "summary": "中国人民银行陕西省分行 11 月 25 日公示行政处罚信息，陕西榆林农村商业银行因违反金融统计、支付结算、金融科技、货币金银、国库、征信、反洗钱七项管理规定，被予以警告，罚没合计 270.8504 万元，信息源自央行陕西省分行官网，由财联社、中新经纬同步披露。\n\n这张罚单的核心看点不在于金额，而在于罚没合并处置。罚单同时列明没收违法所得与罚款两项处置，说明监管认定相关违规行为产生直接收益，要求予以追缴。过往央行对农商行的处罚以罚款警示为主，本次叠加追缴，意味着违规不再仅定性为流程瑕疵，机构需要退回违规获利，主动自查清退的成本通常低于被动追缴。\n\n多领域同"
     },
     {
-      "title": "全部信息 | BoringCompliance无聊合规",
-      "source": "www.boringcompliance.com",
-      "url": "https://www.boringcompliance.com/allposts",
-      "summary": "top of page\n\nBC LOGO.png\n\n###### 制裁 | 出口管制 | 投资审查（反垄断、国家安全）| 海外腐败/商业贿赂 | 金融合规 | 贸易纠纷 | 上市合规 | 数据及隐私 | ESG | 反洗钱 | 劳动/雇佣 | 财务税收 | 合规指引\n\n## LATEST COMPLIANCE NEWS 最新境外合规信息报道\n\n## 新加坡金管局（MAS）吊销 Carlton Partners 资本市场服务牌照并对其执行董事发布 3 年禁止令 [...] 2026-11-26 2026年11月26日，香港联合交易所有限公司（HKEX）发布"
+      "title": "南方纳斯达克 100 指数发起式证券投资 基金（QDII）托管协议",
+      "source": "www.southernfund.com",
+      "url": "https://www.southernfund.com/nfwebApi/DownLoader.java?fileName=%E5%8D%97%E6%96%B9%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B100%E6%8C%87%E6%95%B0%E5%8F%91%E8%B5%B7%E5%BC%8F%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%EF%BC%88QDII%EF%BC%89%E6%89%98%E7%AE%A1%E5%8D%8F%E8%AE%AE&utf8=1&filePath=%2Fmain%2Ffiles%2F2026%2F11%2F27%2F830252116732.pdf",
+      "summary": "鉴于南方基金管理股份有限公司系一家依照中国法律合法成立并有效存续 的股份有限公司，拟募集南方纳斯达克 100 指数发起式证券投资基金（QDII） （以下简称“本基金”或“基金”）； 鉴于交通银行股份有限公司系一家依照中国法律合法成立并有效存续的银 行，按照相关法律法规的规定具备担任基金托管人的资格和能力； 鉴于南方基金管理股份有限公司拟担任南方纳斯达克 100 指数发起式证券 投资基金（QDII）的基金管理人，交通银行股份有限公司拟担任南方纳斯达克 100 指数发起式证券投资基金（QDII）的基金托管人； 基金管理人承诺其知悉《中华人民共和国反洗钱法》、"
     },
     {
-      "title": "马来西亚称辉达暂停AI服务器发货预计为暂时的 配合美国出口管制合规 | AIFOD",
-      "source": "af.net",
-      "url": "https://af.net/zh/realtime/malaysia-expects-temporary-pause-in-nvidia-ai-server-shipments-amid-us-export-compliance",
-      "summary": "从技术管制的历史演进来看，对关键算力物资的限制并非孤立的新生事物，而是地缘技术竞争模式在新时代的技术复现。冷战时期，“巴黎统筹委员会”（CoCom）曾建立起严密的双重用途工业与计算设备禁运体系，构筑了泾渭分明的技术壁垒；冷战结束后，以共识为基础的多边《瓦森纳协定》虽然放宽了常规准入，但大国技术竞争的基因始终未曾湮灭。与此同时，全球金融体系在过去数十年间见证了以美元结算系统和反洗钱体系为核心的“长臂管辖”机制的确立，全球商业银行被事实性地赋予了合规与审查义务。当下的人工智能算力治理正是这两种历史范式的集大成者。通过将高端图形处理器（GPU）及配套集群定义为"
+      "title": "AI 安全：题材图谱与技术前沿_财富号_东方财富网",
+      "source": "caifuhao.eastmoney.com",
+      "url": "https://caifuhao.eastmoney.com/news/20261201105441356056860?from=guba&name=5LiJ5YWt6Zu25ZCn&gubaurl=aHR0cDovL2d1YmFwb3N0LmVhc3Rtb25leS5jb20vbGlzdC8sNjAxMzYwLmh0bWw%3D",
+      "summary": "报告日期：2026-12-01（盘前）｜数据截面：2026-11-30 收盘 定位：产业研究 + A 股题材梳理，非个股推荐\n\n一、结论前置\n\n这个方向的定价逻辑已经换锚。过去是\"合规预算\"（等保、数据安全法），现在是\"风险刚需 + AI 规模化准入\"。前者增速跟随财政，后者跟随 AI 应用落地速度——这是本轮估值重估的真实来源，不是概念轮动。\n\n风险载体从\"内容\"迁移到\"行为\"。这是全部技术前沿的共同底层变量：模型从\"回答问题\"变成\"执行任务\"，安全对象从输出文本扩展到工具调用、权限变更、环境日志。不理解这一层，会把 AI 安全和传统网安混为一谈。\n\n"
     },
     {
-      "title": "https://mp.weixin.qq.com/s/Cv2BS9tF_OQvq9vUxqqQUw",
-      "source": "mp.weixin.qq.com",
-      "url": "https://mp.weixin.qq.com/s/Cv2BS9tF_OQvq9vUxqqQUw",
-      "summary": "（征求意见稿） 第一章 总则 第一条 为了规范网络数据处理活动，保障数据安全，保护个人、组织在网络空间的合法权益，维护国家安全、公共利益，根据《中华人民共和国网络安全法》《中华人民共和国数据安全法》《中华人民共和国个人信息保护法》等法律，制定本条例。 第二条 在中华人民共和国境内利用网络开展数据处理活动，以及网络数据安全的监督管理，适用本条例。 在中华人民共和国境外处理中华人民共和国境内个人和组织数据的活动，有下列情形之一的，适用本条例： （一）以向境内提供产品或者服务为目的； （二）分析、评估境内个人、组织的行为； （三）涉及境内重要数据处理； （四）"
+      "title": "智慧库房十二防：信创底座下的温湿度、安防与消防全闭环管控 - CSDN",
+      "source": "www.csdn.net",
+      "url": "https://www.csdn.net/detail/weixin_29168153/190208",
+      "summary": "传统红外对射最大的问题是“看不见障碍物后的移动”。在库房，纸箱堆叠后，人从箱后绕行，红外光束被完全遮挡，系统却显示“正常”。国产毫米波雷达（华米自研芯片）通过24GHz频段发射电磁波，利用多普勒效应检测微动，关键优势在于：\n\n- 穿透性：可穿透30cm厚瓦楞纸箱（衰减＜6dB），对纸箱后0.5m内人体移动检测率92%；\n- 抗干扰：内置自适应滤波算法，自动屏蔽空调气流、传送带震动引起的误报；\n- 隐私保护：只输出“移动目标坐标+速度矢量”，不生成图像，符合《个人信息保护法》要求。\n\n实操要点：雷达布点与参数调优\n\n- 安装高度：1.8m（避开叉车货叉高度"
     },
     {
-      "title": "中国式救市：从应急救火到制度救市",
-      "source": "x.com",
-      "url": "https://x.com/huyi7/status/2126517609289920741",
-      "summary": "将联邦基金利率推升至3.75%—4.00%，10年期美债收益率 … 国内LPR连续16个月维持不变。 … 持再贷款利率至1.0%"
+      "title": "2027 IDC中国AI领导力峰会 - event.idc.com",
+      "source": "event.idc.com",
+      "url": "https://event.idc.com/event/idc-ai-summit-shanghai",
+      "summary": "# 2027 IDC中国AI领导力峰会\n\n2027 IDC中国AI领导力峰会落地上海——这座中国顶尖的AI与数字经济重镇。峰会将汇聚引领全国产业节奏的金融服务、汽车、半导体、生物制药等各领域的领导者，以IDC前沿研究为基、以同行对话为纲，共同探讨那些将定义下一个时代商业、IT与AI领导力的核心命题。\n\n### 峰会看点\n\nIDC中国AI领导力峰会（AI Leadership China）将帮助你回答这一整十年定义中国企业AI与IT领导力的关键命题：\n\n- 在中国，引领AI驱动的业务重塑究竟需要什么条件；\n- 在中国AI支出从2025年约640亿美元增长至"
     },
     {
-      "title": "2026 年9 月中国宏观月度报告：钱的方向换了，经济还没跟上",
+      "title": "终端安全建设白皮书（2026） - IT之家",
+      "source": "www.ithome.com",
+      "url": "https://www.ithome.com/1/034/104.htm",
+      "summary": "• 应对要点：按部门 / 岗位模板下发策略；外发包限定次数、有效期、绑定设备；通过加密网关实现 ERP / OA 上传下载透明加解密。\n\n### 3.3 大型集团｜风险定义\n\n风险定义：集团的风险是 \" 规模放大每一个管理缺口 \"—— 单点失控变成全域事件。\n\n• 上网行为：分支私接 4G 网卡绕开管控；双网卡、代理、私接路由；跨网段行为日志无法汇总。\n\n• 数据安全：图纸、源码、供应链资料外发场景多；跨组织流转缺少统一审批与留痕；责任界定困难。\n\n• IT 资产：硬件更换、软件增减无告警；Windows、Linux、Mac 与国产信创混用；终端重装后脱"
+    },
+    {
+      "title": "国产信创主机揭秘：软通华方天曜 W600 系列能否撑起政企换机需求？",
+      "source": "zhuanlan.zhihu.com",
+      "url": "https://zhuanlan.zhihu.com/p/2107137919790102235",
+      "summary": "翱捷科技（A股拟上市） 翱捷科技是具备全球稀缺的全制式蜂窝基带芯片研发能力的平台型芯片设计企业。公司自2015年设立以来一直专注于无线通信芯片的研发和技术创… 吴法不知 发表于行业分析分...# 2021年中国网络安全硬件市场竞争格局分析：深信服、新华三、启明星辰优势明显 网络安全硬件市场分别由统一威胁管理(UTM)、基于UTM平台的防火墙(UTM Firewall)、安全内容管理（SCM）、入侵检测与防御(IDP)、虚拟专用网（VPN）、传统防火墙(Traditional Firewall)构成。 … 码农玛卡巴卡# 信创产业国产化，谁是中国的微软和英"
+    },
+    {
+      "title": "文章详情 - 慢慢来的AI笔记",
       "source": "slowin.cn",
       "url": "https://slowin.cn/post.html?post=china-macro-2026-09-v7-plain",
-      "summary": "机制候选一：房贷政策在9 月起了作用。9 月29 日人民银行下调抵押补充贷款利率0.25 个百分点至1.5%，并增加了再贷款额度；首套房贷贴息政策"
+      "summary": "慢 慢慢来的AI笔记 首页 归档 RSS 文章未找到 你访问的文章不存在或已被移除。 ← 返回首页"
     },
     {
-      "title": "萝卜投研 - 通联数据",
-      "source": "app.wmcloud.com",
-      "url": "https://app.wmcloud.com/ira/information/announcement/43062383",
-      "summary": "1 day ago"
+      "title": "深圳路（银川东路-仙霞岭路）东侧提前通车便民出行",
+      "source": "qingdao.dzwww.com",
+      "url": "https://qingdao.dzwww.com/qingdaonews/202611/t20261130_18347843.htm",
+      "summary": "按照施工调流公告，深圳路(苗岭路-银川东路)东侧车行道原定12月20日恢复通行。为最大限度降低施工对周边群众出行带来的不便，项目采取整体统筹施工、分段开放通车的模式，"
     },
     {
-      "title": "NBA直播爵士vs雄鹿",
-      "source": "www.youmiwangyou.com",
-      "url": "http://www.youmiwangyou.com",
-      "summary": "德甲-马兹·罗茨染红法比安·里德传 · 德甲-马兹·罗茨染红法比安·里德传射奥格斯堡4-0十人霍芬海姆 ; 7轮不败！阿森纳2-2曼城哈兰德、恩 · 7轮不败！阿森纳2-2曼城哈兰德、恩佐"
+      "title": "12月1日 | 京城事儿全知道_通州北苑_项目_文章",
+      "source": "www.sohu.com",
+      "url": "https://www.sohu.com/a/1108595085_121123811",
+      "summary": "网友发视频：一辆2013年的白色桑塔纳对外出售，车头印着警察，两侧有警徽和公安字样，里程才600多公里，售价2.3万元，可在河北保定市徐水区看车，来源是拍卖。车商称不改喷涂能过户。交管部门：须清除字样。\n\n44\n\n🎖️81岁杨奶奶交出旧枪，民警送来复原的军装照\n\n11月初，江西彭泽县东升派出所民警走进81岁杨奶奶家讲缉枪政策，老人话到嘴边又咽回去。民警隔三差五上门拉家常，她终于开口：丈夫鄢大爷当过神枪手，走后只留这把旧枪，她常拿出来擦。交枪后，民警送来复原的军装照。\n\n45\n\n🐍男子草丛翻滚徒手抓蛇，网格员细看是剧毒竹叶青\n\n近日夜里，深圳光明区新湖街道"
     },
     {
-      "title": "Latest Forecast From Storm Team 4 - NBC New York",
-      "source": "www.nbcnewyork.com",
-      "url": "https://www.nbcnewyork.com/video/weather/video-weather/latest-forecast-from-storm-team-4-10562/6577222/?amp=1",
-      "summary": "# Latest Forecast From Storm Team 4. ## Local. NEWSLETTERS   WATCH NBC NEW YORK NEWS 24/7   SEND A VIDEO OR PHOTO TO NBC NY   LOCAL NEWS   WEATHER   WEATHER ALERTS   SCHOOL CLOSINGS   U.S. & WORLD NEWS   VIDEO   INVESTIGATIONS   BETTER GET BAQUERO   SUBMIT A TIP   TV LISTINGS / N"
+      "title": "规划与建设 - 现代城市研究",
+      "source": "www.mur.cn",
+      "url": "http://www.mur.cn/Columns/list365.html",
+      "summary": "\\[ 王旸 魏云琦 王薪宇 田宝江 ] 城市化加速使城区面临环境恶化、气候异常等挑战，极端高温、暴雨等“黑天鹅”事件频发，威胁居民生命财产安全。文章基于自然的解决方案（nature-based solutions, NbS）作为一种兼顾生态保护与减灾防灾的新兴理念，成为城区减灾的主要趋势和发展方向。然而，现有研究对城区减灾NbS 的探讨仍显不足，尤其缺乏对其实施过程中所面临的局限性及其应对策略的系统性深度剖析。文章旨在厘清城区减灾NbS 的实施局限，从“空间—系统—时间”三维耦合视角出发，根据土地利用空间冲突、社会—生态系统耦合与生态系统时滞效应等多重理"
     },
     {
-      "title": "I-70 reopens after multiple crashes, adverse road conditions - KDVR",
-      "source": "kdvr.com",
-      "url": "https://kdvr.com/news/local/i-70-closed-in-both-directions-due-to-multiple-crashes-adverse-road-conditions/",
-      "summary": "# I-70 reopens after multiple crashes, adverse road conditions. DENVER (KDVR) — Interstate 70 has reopened between Georgetown and the Eisenhower Tunnel after multiple crashes and adverse road conditions on Saturday. At 5:11 p.m., troopers responded to a second crash on the inters"
+      "title": "News | Macau Cable TV",
+      "source": "www.macaucabletv.com",
+      "url": "https://www.macaucabletv.com/en/video/category/pat?pages=32",
+      "summary": "November 22nd, 2026\n\n立法會辯論2027度行政法務領域施政方針\n\n11月20日，立法會就2027度行政法務領域施政方針進行辯論，議題涵蓋智慧政務、公共行政改革、街市活化、法律修訂、市政民生等多個領域。電子政務方面，「一戶通」將於明年上半年推出，以人工智慧為核心，根據用戶習慣主動推送服務資訊，促成服務模式向「服務找人」的智慧化轉型。系統也將豁免65歲以上長者及視障人...\n\n第73屆澳門格蘭披治大賽車Day3——賽事精華\n\n第73屆澳門格蘭披治大賽車Day3＆mdash;＆mdash;賽事精華\n\nNovember 21st, 2026\n"
     },
     {
-      "title": "A chilly December debut in the Philadelphia region. Here's the weather forecast. - CBS News",
-      "source": "www.cbsnews.com",
-      "url": "https://www.cbsnews.com/philadelphia/news/philadelphia-weather-forecast-december-1-2026/",
-      "summary": "# A chilly December debut in the Philadelphia region. Here's the weather forecast. Grab the heavier jacket and sunglasses but leave the umbrella at home if you're in the Philadelphia region Tuesday. Wednesday starts with temperatures near or below freezing across much of the regi"
-    },
-    {
-      "title": "New concerns raised about LAX's Automated People Mover completion - CBS News",
-      "source": "www.cbsnews.com",
-      "url": "https://www.cbsnews.com/losangeles/video/new-concerns-raised-about-laxs-automated-people-mover-completion/",
-      "summary": "# New concerns raised about LAX's Automated People Mover completion. With little time left until the 2028 Olympic Games, Los Angeles leaders are raising new concerns about the projected completion date of LAX's much-anticipated Automated People Mover. ### Sherman Oaks residents a"
-    },
-    {
-      "title": "Semitruck slides, gets caught in gap on highway - NBC News",
-      "source": "www.nbcnews.com",
-      "url": "https://www.nbcnews.com/video/shorts/semitruck-slides-gets-caught-in-gap-on-highway-274322501801",
-      "summary": "Morning Rundown: LA braces for ‘catastrophic’ storm, Senate Democrats to pick a leader, and why baseball is headed for a messy lockout. IE 11 is not supported. For an optimal experience visit our site on another browser. Semitruck slides, gets caught in gap on highway. Thief stea"
+      "title": "宜配网-专业汽配网-配件查询真不难",
+      "source": "www.yiparts.com",
+      "url": "https://www.yiparts.com/info/post/phr7vz3.html",
+      "summary": "功能二：在单表检索。软件可以在打开的Excel工作表里批量检索要查询的内容，支持模糊检索（即含有检索内容的数据段都可以查找列出），也可以指定检索列。 功能三：在单个文件检索：软件可以在指定的Excel文件中查找用检索的内容，支持模糊检索（即含有检索内容的数据段都可以查找列出），可以对多个工作表进行检索。 功能四：在文件夹检索：即软件可以在指定的多个Excel文件多个工作表中进行查找要检索的内容，支持模糊检索（即含有检索内容的数据段都可以查找列出）。 功能五：根据图片文件夹创建Excel。通过图片文件夹，生成一份Excel表，表里第一列为图片，第二列为图片"
     },
     {
       "title": "2027年边缘计算服务商选哪家？图为科技双生态加持_凤凰网",
       "source": "hunan.ifeng.com",
       "url": "https://hunan.ifeng.com/c/8yUn3GZ9bFR",
       "summary": "图为科技采用多元并蓄的芯片生态布局策略，同时覆盖国际主流与国产自主两大AI芯片赛道，可匹配客户不同的技术路线与合规要求。国际主流AI芯片赛道，公司2021年成为英伟达全球金牌战略合作伙伴，可同步跟进Jetson全系列芯片的产品迭代，从入门级Jetson Nano到高性能Jetson Thor系列均有成熟的对应产品，开发者可直接调用NVIDIA CUDA、CuDNN、TensorRT等完整软件工具链，提高算法开发与部署的效率。国产算力赛道，图为科技2023年成为首批华为昇腾金牌战略合作伙伴，同时与瑞芯微、摩尔线程、地平线等国内芯片企业建立合作，推出多款基于"
-    },
-    {
-      "title": "腾讯AI赛马：WorkBuddy已立|腾讯云|马化腾|刘炽平|应用宝|ai赛马|知名企业|workbuddy_网易订阅",
-      "source": "www.163.com",
-      "url": "https://www.163.com/dy/article/LCTKQMOI0511DSSR.html",
-      "summary": "到了11月，Marvis管的设备又多了一台——它上架了绿联NAS应用中心。\n\nNAS是网络附加存储，可以理解成一台连着家里网络的小型文件服务器，照片、视频和文档都能集中存在里面。装好Marvis后，用户在手机上交代一句，就能让它帮忙找视频、整理文件。\n\n说回WorkBuddy。到了秋天，腾讯已经把它当成办公Agent的主力来推，管理层不仅明确提高了它的投入优先级，算力也优先保障它的推理需求。\n\n10月，腾讯自己的办公产品也陆续接了进来。\n\n10月14日，WorkBuddy和企业微信双向接通。比如群里刚讨论完一个需求，员工就能在企微里给它派活。WorkBu"
     },
     {
       "title": "IDC：成本上漲與需求承壓並行 預計2027年中國PCD出貨量同比下降12.4% 作者 智通財經",
@@ -241,6 +265,12 @@
       "source": "www.techbang.com",
       "url": "https://www.techbang.com/posts/135136-ai-memory-demand-cut-smartphone-shipments-2027",
       "summary": "根據市場研究機構 Counterpoint Research 發布的最新《智慧型手機市場展望報告》，受到記憶體供應緊縮、零組件成本上漲以及消費者購買力下降等因素影響，2026 年全球智慧型手機出貨量預估將較前一年減少 13.9 % ，而 2027 年的出貨量預計將進一步下滑 6%。\n\n面對持續增加的製造成本，各家手機品牌陸續採取調高產品售價、調整記憶體配置以及縮減低毛利產品線等因應策略，並將營運資源集中於核心機型與重點銷售市場。雖然高階手機的市場需求表現相對穩定，但仍無法完全彌補大眾市場萎縮所帶來的缺口；同時隨著主要 Android 手機品牌相繼削減訂單"
+    },
+    {
+      "title": "AI成为DAM标配 龙孚信息：采购更应关注计费模式与三年成本_凤凰网",
+      "source": "tech.ifeng.com",
+      "url": "https://tech.ifeng.com/c/8yTYigIY65L",
+      "summary": "国内方面,特赞把 DAM 升级为「企业级上下文系统」,MuseDAM 宣称支持 70 多种格式资产的语义理解,员工可以像提问一样找素材;模型层不绑定单一厂商,自研、商业、开源模型统一调度,支持跨云、混合与私有化部署。它的重心在消费品牌营销,创意供给与内容工厂是特色资源。国内另有一批以网盘和协作为底子的产品加了 AI 标签功能,治理与下游衔接的深度与前几家有差距。\n\n龙孚信息的 BMS-DAM 是一套通用 DAM,覆盖品牌标识与视觉规范、活动素材的版本与授权、多渠道分发的尺寸格式适配。入库端多云存储、本地服务器、NAS 和外部 API 统一接入,MD5 去"
     }
   ]
 }

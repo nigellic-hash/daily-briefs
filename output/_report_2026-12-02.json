@@ -7,38 +7,38 @@
       "items": [
         {
           "tag": "模型发布",
-          "source": "Google DeepMind：Blog（RSS）",
-          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-          "title": "DeepMind 开源 CellGemma 细胞响应预测模型",
-          "summary": "基于 Gemma 4 E4B 架构，训练超 5.64 亿个细胞状态，Apache 2.0 许可，单张工作站 GPU 可本地运行。"
+          "source": "Latent Space（RSS）",
+          "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+          "title": "Amazon 发布 1.1T 开放权重模型 Ergo",
+          "summary": "Latent Space 汇总 12 月 1 日动态：Amazon 发布 1.1T 开放权重模型 Ergo，Anthropic 公布格密码量子算法论文。"
         },
         {
-          "tag": "产品发布",
-          "source": "OpenAI 官网动态",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026",
-          "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Bedrock",
-          "summary": "Cyber 模型接入 Amazon Bedrock，客户可通过 Daybreak Red 使用 GPT-6 Cyber，GPT-6.2 Cyber 即将上线。"
+          "tag": "模型发布",
+          "source": "X：Google Antigravity (@antigravity)",
+          "url": "https://x.com/antigravity/status/2127893300874977416",
+          "title": "Gemini 4 Hydrogen 登陆 Google Antigravity",
+          "summary": "面向 Pro、Ultra 和企业等付费用户开放；Artificial Analysis 智能指数得分 51，Terminal-Bench 4.1 得分 57%。"
         },
         {
           "tag": "行业新闻",
-          "source": "英国 AI Security Institute：Blog（网页）",
-          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
-          "title": "AISI：GPT-6 Astra 攻破最难网络靶场 Zero Energy",
-          "summary": "GPT-6 Astra 与 GPT-6.2 Astra 在所有完成运行中攻破该靶场，GPT-5.6 Sol 全部尝试失败。"
-        },
-        {
-          "tag": "产品发布",
-          "source": "公众号：DeepSeek（深度求索）",
-          "url": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg",
-          "title": "DeepSeek 开源昇腾平台生产级推理代码 DeepInfer",
-          "summary": "优化核心算子、通信与内存管理、推理流程与任务调度，已承接 DeepSeek V4.1 Flash 大规模用户流量。"
+          "source": "TechCrunch：AI（RSS）",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+          "title": "破产的 Character.AI 拟 1000 万美元出售用户数据",
+          "summary": "拍卖约 2100 万美国账户数据，含对话、IP 地址、位置元数据和内部风险评分；唯一披露买家出价 1000 万美元。"
         },
         {
           "tag": "行业新闻",
           "source": "The Decoder：AI News（RSS）",
           "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
           "title": "OpenAI 2000 亿美元融资推进受阻",
-          "summary": "据 Financial Times 报道，目标从 3000 亿美元下调，估值降至 1.25 万亿美元，上季度亏损约 135 亿美元。"
+          "summary": "据 Financial Times 报道，目标从 3000 亿美元下调，估值从至少 1.4 万亿美元降至 1.25 万亿美元，上季度亏损约 135 亿美元。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "公众号：DeepSeek（深度求索）",
+          "url": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg",
+          "title": "DeepSeek 开源昇腾平台生产级推理代码 DeepInfer",
+          "summary": "系统性优化核心算子、通信与内存管理、推理流程与任务调度，已承接 DeepSeek V4.1 Flash 的大规模用户流量。"
         }
       ]
     },
@@ -48,25 +48,39 @@
       "accent": "#8c1d2b",
       "items": [
         {
-          "tag": "信托资管",
-          "source": "finance.eastmoney.com",
-          "url": "https://finance.eastmoney.com/a/202611263940895916.html",
-          "title": "金融监管总局公布《资产管理信托管理办法》",
-          "summary": "明确资产管理信托私募定位，强化主动管理责任、期限匹配和风险管理要求，2027年1月1日起施行。"
-        },
-        {
           "tag": "监管合规",
           "source": "news.cnyes.com",
           "url": "https://news.cnyes.com/news/id/6674062",
-          "title": "反洗钱客户尽职调查存量规范2027年底收官",
-          "summary": "2025年第11号令自2026年1月1日施行，保存期限延至至少10年，存量较高风险客户须6个月内完成规范。"
+          "title": "2027 年反洗钱与制裁合规重要日期梳理",
+          "summary": "2025 年第 11 号令自 2026 年 1 月 1 日施行，记录保存至少 10 年；存量客户尽职调查须于 2027 年 12 月 31 日前完成。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "news.qq.com",
+          "url": "https://news.qq.com/rain/a/20261125A0C82100",
+          "title": "西南证券因未按规定开展客户尽职调查被罚 87 万元",
+          "summary": "中国人民银行重庆市分行披露，西南证券因未按规定开展客户尽职调查被罚款 87 万元，适用反洗钱法及客户尽职调查办法。"
         },
         {
           "tag": "监管合规",
           "source": "feng.ifeng.com",
           "url": "https://feng.ifeng.com/c/8yLSF4p7tS5",
-          "title": "榆林农商行违反七项管理规定被罚没270.85万元",
-          "summary": "央行陕西省分行11月25日公示，该行违反金融统计、支付结算、反洗钱等七项规定，罚没合并处置。"
+          "title": "榆林农商行被罚没 270.85 万元",
+          "summary": "央行陕西省分行公示，该行违反金融统计、支付结算、金融科技、征信、反洗钱等七项规定，被警告并罚没合计 270.8504 万元。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "www.onebullex.com",
+          "url": "https://www.onebullex.com/zh-cn/news/articles/state-council-orders-banks-to-screen-crypto-for-gambling-links-by-january-2027-3",
+          "title": "中国要求银行和支付机构 2027 年起上报涉赌加密转账",
+          "summary": "国务院条例要求自 2027 年 1 月 1 日起筛查与境外赌博相关的加密转账，但未公布对违规机构的处罚表。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "client.sina.com.cn",
+          "url": "https://client.sina.com.cn/news/2026-12-01/doc-inkarhhi3021071.shtml",
+          "title": "阳光人寿销售机器人实现个险团队全覆盖",
+          "summary": "上线四个月覆盖个险团队，每月使用人次上万；2026 年 10 月获第 11 届 IDC 中国 CIO 峰会数智化转型奖项。"
         }
       ]
     },
@@ -77,17 +91,24 @@
       "items": [
         {
           "tag": "宏观经济",
-          "source": "slowin.cn",
-          "url": "https://slowin.cn/post.html?post=china-macro-2026-09-v7-plain",
-          "title": "9月央行下调抵押补充贷款利率0.25个百分点至1.5%",
-          "summary": "人民银行9月29日下调抵押补充贷款利率并增加再贷款额度，首套房贷贴息政策同步推进。"
+          "source": "hk.investing.com",
+          "url": "https://hk.investing.com/news/stock-market-news/article-1781193",
+          "title": "IDC 预计 2027 年中国 PCD 出货量同比下降 12.4%",
+          "summary": "IDC 指出成本上涨与需求承压并行，预计 2027 年中国 PCD 出货量同比下降 12.4%，厂商竞争转向任务完成与生态协同。"
         },
         {
-          "tag": "货币政策",
-          "source": "x.com",
-          "url": "https://x.com/huyi7/status/2126517609289920741",
-          "title": "国内LPR连续16个月维持不变",
-          "summary": "素材提及联邦基金利率推升至3.75%—4.00%，国内LPR连续16个月不变，再贷款利率至1.0%。"
+          "tag": "宏观经济",
+          "source": "www.techbang.com",
+          "url": "https://www.techbang.com/posts/135136-ai-memory-demand-cut-smartphone-shipments-2027",
+          "title": "Counterpoint：2027 年全球智能手机出货量恐再减 6%",
+          "summary": "受记忆体供应紧缩与成本上涨影响，2026 年全球智能手机出货量预估同比减少 13.9%，2027 年预计进一步下滑 6%。"
+        },
+        {
+          "tag": "个人理财",
+          "source": "cn.investing.com",
+          "url": "https://cn.investing.com/equities/riocan-reit",
+          "title": "Riocan 房地产投资信托核心 FFO 同比增长 5.1%",
+          "summary": "每单位核心 FFO 增至 0.41 加元，同物业净营业收入增长 4.2%，零售出租率 98.9% 创新高，全年指引上调至 4%-4.5%。"
         }
       ]
     },
@@ -98,24 +119,17 @@
       "items": [
         {
           "tag": "科技数码",
-          "source": "hk.investing.com",
-          "url": "https://hk.investing.com/news/stock-market-news/article-1781193",
-          "title": "IDC预计2027年中国PCD出货量同比下降12.4%",
-          "summary": "成本上涨与需求承压并行，常驻Mini PC、NAS与随身设备协同，端侧大模型逐步纳入监管。"
-        },
-        {
-          "tag": "科技数码",
-          "source": "www.techbang.com",
-          "url": "https://www.techbang.com/posts/135136-ai-memory-demand-cut-smartphone-shipments-2027",
-          "title": "Counterpoint：2027年全球智能手机出货量恐再减6%",
-          "summary": "受内存供应紧缩与成本上涨影响，2026年预估减少13.9%，2027年进一步下滑6%，入门级手机首当其冲。"
-        },
-        {
-          "tag": "科技数码",
           "source": "weibo.com",
           "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405369509459918950?domain=digital",
-          "title": "AI芯片国产化率升至逾60%，推理成需求主引擎",
-          "summary": "IDC数据显示2026年一季度边缘AI芯片出货量同比增45%，中低端AI芯片涨幅突破110%。"
+          "title": "AI 芯片国产化率升至逾 60%，推理成需求主引擎",
+          "summary": "IDC 数据显示 2026 年一季度全球云端 AI 芯片出货量同比增长 12%，边缘 AI 芯片出货量同比大增 45%。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "tech.ifeng.com",
+          "url": "https://tech.ifeng.com/c/8yTYigIY65L",
+          "title": "AI 成为 DAM 标配，采购关注计费模式与三年成本",
+          "summary": "龙孚信息 BMS-DAM 覆盖品牌标识、素材版本授权与多渠道分发适配，入库端统一接入多云存储、本地服务器、NAS 和外部 API。"
         }
       ]
     }
