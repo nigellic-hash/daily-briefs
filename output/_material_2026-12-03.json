@@ -1,0 +1,258 @@
+{
+  "ai_items": [
+    {
+      "title": "SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理",
+      "source": "LMSYS Blog",
+      "url": "https://www.lmsys.org/blog/2026-12-02-paged-experts",
+      "summary": "SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。"
+    },
+    {
+      "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+      "source": "CMU：Machine Learning Blog",
+      "url": "https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+      "summary": "CMU 团队开发 Safety Nudges 浏览器扩展，由另一个模型供应商的 LLM 审查 ChatGPT 和 Claude 对话，按 14 类问题（如过度自信、幻觉、谄媚、拟人化语言）给出可解释的安全提示。"
+    },
+    {
+      "title": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
+      "source": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+      "url": "https://x.com/joshwoodward/status/2128229982975689048",
+      "summary": "Google Labs VP Josh Woodward 宣布 Gemini 的任务代办能力新增覆盖 184 个国家和地区并免费开放，过去 15 天从 6 个国家/地区扩展到 184 个。他表示多数人仍把 AI 当问答机器，建议把任务交给 Gemini 在后台充当个人助理以省时省钱。"
+    },
+    {
+      "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+      "source": "X：Perplexity (@perplexity_ai)",
+      "url": "https://x.com/perplexity_ai/status/2128207233553186972",
+      "summary": "Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+    },
+    {
+      "title": "Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感",
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "summary": "Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。"
+    },
+    {
+      "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "url": "https://x.com/rohanpaul_ai/status/2128186713512267863",
+      "summary": "Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。"
+    },
+    {
+      "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+      "source": "X：Google AI (@GoogleAI)",
+      "url": "https://x.com/GoogleAI/status/2128176366466093527",
+      "summary": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。"
+    },
+    {
+      "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2128161673454489903",
+      "summary": "Anthropic 开发者关系的 Ado 在 Advent of Claude 2026 第二天介绍 Claude Code 的一个技巧，技能可以在 Claude 读取前先运行 shell 命令。在 SKILL.md 中写入 !`gh pr diff`，技能加载时真实 diff 就已就位，省去一轮'让我看看 diff'的等待。"
+    },
+    {
+      "title": "Mistral 发布生成内容标记与检测工具",
+      "source": "Mistral AI：News（网页）",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "summary": "Mistral 宣布在其产品与推理层上线生成内容标记和检测能力，采用水印和符合 C2PA 规范的元数据（含数字签名和时间戳）两层独立技术，并同步提供检测 API 和公开检测页面 mistral.ai/verify。Vibe 用户默认开启标记（OCR 和语音转录模型除外），Studio 和 API 用户默认关闭、可按调用选择启用；SaaS 客户无需配置即可使用，自托管客户需自行管理水印密钥和证书。"
+    },
+    {
+      "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+      "source": "英国 AI Security Institute：Blog（网页）",
+      "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+      "summary": "英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。"
+    },
+    {
+      "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+      "source": "Ai2 / Allen Institute for AI（RSS）",
+      "url": "https://allenai.org/blog/molmoweb2",
+      "summary": "Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。"
+    },
+    {
+      "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。"
+    },
+    {
+      "title": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
+      "source": "X：Addy Osmani (@addyosmani)",
+      "url": "https://x.com/addyosmani/status/2128026328871952420",
+      "summary": "Addy Osmani 发表长文，认为当下模型能力足以支撑比大多数人设定高 10 到 100 倍的目标，限制往往来自人和模型自身的保守预估。"
+    },
+    {
+      "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
+      "source": "Mistral AI：News（网页）",
+      "url": "https://mistral.ai/news/glm-5-4/",
+      "summary": "Mistral 宣布 Z.ai 旗舰编码与智能体模型 GLM-5.4 于发布当天（day zero）接入 Mistral Cloud，基于 Z.ai 的 Loop Transformer 架构，复用 GLM-5 基座的 28 层跨两次迭代，在不增加参数的情况下加深推理，750B 激活参数。"
+    },
+    {
+      "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+      "source": "BAIR：Berkeley AI Research Blog",
+      "url": "http://bair.berkeley.edu/blog//2026/12/02/fcs2/",
+      "summary": "BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。"
+    }
+  ],
+  "searched_items": [
+    {
+      "title": "中国金融状况观察丨田轩、张铧兮：2026年10月中国金融市场：回落与调整 - 21财经",
+      "source": "m.21jingji.com",
+      "url": "https://m.21jingji.com/article/20261127/herald/3a8f4559eee23bb5fb6aa3fbfe91495e.html",
+      "summary": "监管方面，金融监管总局于10月公布《资产管理信托管理办法》，进一步明确资产管理信托的私募定位，强化信托公司主动管理责任、期限匹配和风险管理要求。该办法将于2027年1月1日起施行，有助于推动信托业务规范发展。\n\n总体来看，非银行资管行业呈现规模增长与收益表现分化的特征，理财资金配置结构持续调整，ETF资金流入则主要集中于宽基产品。未来行业发展更加依赖资产配置能力、收益创造能力和风险管理水平。\n\n债券市场：收益率震荡下行，政府债券融资放量\n\n本月债券市场指数环比上升0.6%，由上月的21.9升至22.0；同比下降5.9%，由上年同期的23.4降至22.0。"
+    },
+    {
+      "title": "债市早参12月2日|月初资金面宽裕，债市走强；银行理财或缩水近万亿",
+      "source": "www.cls.cn",
+      "url": "https://www.cls.cn/detail/2549630",
+      "summary": "据中国银行间市场交易商协会官网发布，为深入贯彻党的二十届五中全会精神、推动多层次债务融资工具市场建设，中国银行间市场交易商协会近期完成《定向债务融资工具专项机构投资人名单》2026年度第二次评估更新，经债券市场专业委员会审议通过后现予发布施行。本次更新后的《名单》共遴选506家机构，有效提升定向发行产品投资交易便利度，《名单》包括银行、证券、基金、期货、信托、保险等各类金融机构，基本覆盖债务融资工具市场主要投资群体；此次更新同时调出部分实际参与定向债务融资工具投资交易活跃度较低的投资人，进一步提升《名单》有效性，暂未纳入《名单》的机构投资人可作为特定机构"
+    },
+    {
+      "title": "汇丰环球私人银行及财富管理",
+      "source": "www.hsbc.com.hk",
+      "url": "https://www.hsbc.com.hk/zh-cn/wealth/insights/asset-class-views/investment-monthly/diversifying-ai-exposure-to-navigate-headline-risks",
+      "summary": "## 重点内容\n\n每月我们会讨论投资者面对的三个关键问题\n\n## 资产类别观点\n\n我们对各种资产类别的最新观点\n\n## 行业观点\n\n基于 6 个月的环球和区域行业观点\n\n「偏高」，意味着在一个充分分散投资的典型多元资产投资组合状况下，偏向于看好该资产类别。\n\n「偏低」，意味着在一个充分分散投资的典型多元资产投资组合状况下，偏向于看淡该资产类别。\n\n中性，意味着在一个充分分散投资的典型多元资产投资组合状况下，对该资产类别并无特定倾向。\n\n图标：⬆ 对此资产类别的观点已上调；⬇ 对此资产类别的观点已下调。文中中国股票观点来自汇丰环球私人银行和财富管理环球投资"
+    },
+    {
+      "title": "中国银行业协会发布《中国银行业品牌建设与声誉风险管理报告（2026）》_电子银行网",
+      "source": "www.cebnet.com.cn",
+      "url": "https://www.cebnet.com.cn/20261202/103007897.html",
+      "summary": "深化落实《银行保险机构声誉风险管理办法（试行）》要求，从制度架构、源头风控、正面引导、舆情处置、科技赋能、内外联动、考核问责等多维度加强声誉风险管理，声誉风险管理水平持续提升。在夯实制度、理念提升、生态协同和技术赋能等多层面综合施策，联动监管部门、行业协会、同业、新闻媒体，构建与时俱进的声誉风险管理体系，全面筑牢声誉风险防线。通过常见场景的分析，呈现银行业切实维护金融消费者合法权益，持续塑造并巩固良好的社会形象。\n\n三、有序推动人工智能应用，赋能品牌建设与声誉风险管理\n\n人工智能（AI）是影响未来发展的关键变量，正加速渗透银行业品牌运营的各个环节。银行业"
+    },
+    {
+      "title": "年 月 日",
+      "source": "www.psbc.com",
+      "url": "https://www.psbc.com/cn/channels/licai/material/2601OX180A.pdf",
+      "summary": "4.销售手续费 自 2026 年 12 月 01 日起，销售机构按照当日相应份额类别的产品份额对应的销售手续费\n率（年）收取产品销售手续费。A 类份额销售手续费率为 0.4%（年）。计算方法如下： A 类份额：每日应计提或摊销的销售手续费=当日该类份额的产品份额×0.4%/365 因销售手续费在产品成立后进行全部或部分预付，将会减少本产品的初始投资本金，从而 可能对本产品的投资收益产生一定影响。\n\n5.产品托管费 自 2026 年 12 月 01 日起，产品托管人按照前一日产品资产净值的 0.03%（年）收取产品\n托管费。计算方法如下： 每日应计提的产品"
+    },
+    {
+      "title": "2027年反洗錢、制裁合規、出口管制重要日期全梳理 | 鉅亨網",
+      "source": "news.cnyes.com",
+      "url": "https://news.cnyes.com/news/id/6674062",
+      "summary": "第二是2027年12月31日前的國內存量客戶盡職調查全面收官。中國人民銀行、國家金融監督管理總局、中國證監會聯合發布的《金融機構客戶盡職調查和客戶身份資料及交易記錄保存管理辦法》（2025年第11號令）自2026年1月1日起施行，將客戶身份資料與交易記錄保存期限延長至至少10年，並在第五十一條明確要求：存量較高風險客戶須在6個月內完成規範，全部相關存量客戶須在兩年內（即2027年12月31日前）完成盡職調查規範。與此同時，參照往年11月下旬慣例在上海召開的第十七屆中國反洗錢高峰論壇（復旦大學中國反洗錢研究中心主辦，中國人民銀行反洗錢局等主管部門出席）預計"
+    },
+    {
+      "title": "南方纳斯达克 100 指数发起式证券投资 基金（QDII）托管协议",
+      "source": "www.southernfund.com",
+      "url": "https://www.southernfund.com/nfwebApi/DownLoader.java?fileName=%E5%8D%97%E6%96%B9%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B100%E6%8C%87%E6%95%B0%E5%8F%91%E8%B5%B7%E5%BC%8F%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%EF%BC%88QDII%EF%BC%89%E6%89%98%E7%AE%A1%E5%8D%8F%E8%AE%AE&utf8=1&filePath=%2Fmain%2Ffiles%2F2026%2F11%2F27%2F830252116732.pdf",
+      "summary": "鉴于南方基金管理股份有限公司系一家依照中国法律合法成立并有效存续 的股份有限公司，拟募集南方纳斯达克 100 指数发起式证券投资基金（QDII） （以下简称“本基金”或“基金”）； 鉴于交通银行股份有限公司系一家依照中国法律合法成立并有效存续的银 行，按照相关法律法规的规定具备担任基金托管人的资格和能力； 鉴于南方基金管理股份有限公司拟担任南方纳斯达克 100 指数发起式证券 投资基金（QDII）的基金管理人，交通银行股份有限公司拟担任南方纳斯达克 100 指数发起式证券投资基金（QDII）的基金托管人； 基金管理人承诺其知悉《中华人民共和国反洗钱法》、"
+    },
+    {
+      "title": "北京农商银行-保险资讯",
+      "source": "wbps2.bjrcb.com",
+      "url": "https://wbps2.bjrcb.com/pc/cn/touzilicai/zixun/bxzx/20260915/225737.shtml",
+      "summary": "新华财经北京9月14日电 今年以来，保险行业监管处罚力度持续加码。企业预警通数据显示，今年前8个月，保险机构（含分支机构）收到来自金融监管总局及派出机构、央行、证监会的罚单合计899张，较去年同期增长10.44%，罚没金额合计约1.95亿元，销售行为违规成为罚单“重灾区”，更有54名从业人员被禁业。\n\n百万元以上罚单频现\n\n从被罚机构类型来看，保险机构收到899张监管部门罚单中，财险公司、寿险公司分别被罚486张、408张，占比分别为54.06%、45.38%。其中，中国人寿保险股份有限公司、中国人民财产保险股份有限公司、中国平安财产保险股份有限公司的罚"
+    },
+    {
+      "title": "中国要求银行自2027年起监控涉跨境赌博的加密货币转账 | OneBullEx",
+      "source": "www.onebullex.com",
+      "url": "https://www.onebullex.com/zh-cn/news/articles/pboc-circular-sets-2027-deadline-for-bank-monitoring-of-gambling-linked-crypto-flows-3",
+      "summary": "截至已知的最新日期，2027年截止期限的实施细则仍未最终确定。研究资料中没有征求意见稿、试点计划公告或涉赌加密货币转账监控的技术标准。据方达律师事务所《2026年中国金融监管年度报告》，人民银行与另外十二个政府部门召开了工作协调会议以打击虚拟货币交易。该协调机制很可能是起草实施细则的场所，但研究资料中未出现任何草案文本。中国于2026年11月27日敲定了基于区块链的数字身份规则，由包括人民银行在内的11个部门签署。据Cryptonews报道，这些规则将于2027年3月生效。数字身份框架可能成为银行用于追踪涉赌加密货币资金流的技术栈的一部分，但研究资料并未"
+    },
+    {
+      "title": "汇百川基金管理有限公司",
+      "source": "www.riversfund.com",
+      "url": "https://www.riversfund.com/upload/pdf/1795741335966-huibaichuanyuanhanghunhexingzhengquantouzijijinzhaomushuomingshu(gengxin).pdf",
+      "summary": "户的申购赎回。请基金份额持有人仔细阅读相关内容并关注本基金启用侧袋机 制时的特定风险。 本基金单一投资者持有基金份额数不得达到或超过基金份额总数的50%， 但在基金运作过程中因基金份额赎回、基金管理人委托的登记机构技术条件不 允许等基金管理人无法予以控制的情形导致被动达到或超过50%的除外。 本基金可以向符合《海南自由贸易港跨境资产管理试点业务实施细则》的 境外投资者销售。境外投资者参与购买本基金需遵守的与《海南自由贸易港跨 境资产管理试点业务实施细则》、反洗钱、制裁、反恐怖融资、非居民金融账 户涉税信息尽职调查与信息报送等相关的义务，以及境外投资者购买"
+    },
+    {
+      "title": "信创环境下数据防泄密合规要求有哪些？安企神逐条对应管控措施！",
+      "source": "www.wgj7.com",
+      "url": "https://www.wgj7.com/cjwt/53616.html",
+      "summary": "# 信创环境下数据防泄密合规要求有哪些？安企神逐条对应管控措施！\n\n### 信创环境下数据防泄密合规要求有哪些？安企神逐条对应管控措施！\n\n信创环境下数据防泄密合规，核心是 6 项硬性要求：数据分类分级、全流程安全管理制度、最小权限与访问控制、重要数据加密、个人信息去标识化、网络日志留存不少于六个月。\n\n安企神终端安全管理系统逐条对应：敏感文件扫描实现分类分级，全行为审计满足制度留痕，分级密钥与透明加密守住数据本体，本地私有化部署保障数据主权，全面适配麒麟、统信等信创系统。\n\n信创，即信息技术应用创新，核心是软硬件国产化替代，麒麟、统信操作系统，飞腾、龙"
+    },
+    {
+      "title": "AI 安全：题材图谱与技术前沿_财富号_东方财富网",
+      "source": "caifuhao.eastmoney.com",
+      "url": "https://caifuhao.eastmoney.com/news/20261201105441356056860?from=guba&name=5LiJ5YWt6Zu25ZCn&gubaurl=aHR0cDovL2d1YmFwb3N0LmVhc3Rtb25leS5jb20vbGlzdC8sNjAxMzYwLmh0bWw%3D",
+      "summary": "报告日期：2026-12-01（盘前）｜数据截面：2026-11-30 收盘 定位：产业研究 + A 股题材梳理，非个股推荐\n\n一、结论前置\n\n这个方向的定价逻辑已经换锚。过去是\"合规预算\"（等保、数据安全法），现在是\"风险刚需 + AI 规模化准入\"。前者增速跟随财政，后者跟随 AI 应用落地速度——这是本轮估值重估的真实来源，不是概念轮动。\n\n风险载体从\"内容\"迁移到\"行为\"。这是全部技术前沿的共同底层变量：模型从\"回答问题\"变成\"执行任务\"，安全对象从输出文本扩展到工具调用、权限变更、环境日志。不理解这一层，会把 AI 安全和传统网安混为一谈。\n\n"
+    },
+    {
+      "title": "更稳健的微软AD国产化替代方案：既能纳管信创终端，又能保留AD域",
+      "source": "zhuanlan.zhihu.com",
+      "url": "https://zhuanlan.zhihu.com/p/2110070600102433920",
+      "summary": "开通机构号\n\n中国 +86\n\n获取短信验证码\n\n忘记密码\n\n登录/注册\n\n其他方式登录\n\n未注册手机验证后自动登录，注册即代表同意《知乎协议》《隐私保护指引》\n\n扫码下载知乎 App\n\n关闭二维码\n\n打开知乎App\n\n在「我的页」右上角打开扫一扫\n\nImage 14\n\n其他扫码方式：微信\n\n下载知乎App\n\n无障碍模式\n\n验证码登录\n\n密码登录\n\n开通机构号\n\n中国 +86\n\n获取短信验证码\n\n忘记密码\n\n登录/注册\n\n其他方式登录\n\n未注册手机验证后自动登录，注册即代表同意《知乎协议》《隐私保护指引》\n\n扫码下载知乎 App\n\n关闭二维码 [...] "
+    },
+    {
+      "title": "信创环境远程控制怎么选？向日葵、RustDesk等6款国产化远程办公与运维方案盘点 - IT之家",
+      "source": "www.ithome.com",
+      "url": "https://www.ithome.com/1/035/531.htm",
+      "summary": "第二个约束是网络。政企与关基单位的运维网段通常是纯内网，或者按安全域切分。SaaS 形态的远控软件要先连厂商的公网节点才能建立连接，在纯内网里这条路直接断掉。所以能不能私有化部署，是信创场景的第一道门槛，而不是加分项。\n\n第三个约束是合规。等保与密评会问三件事：传输和存储有没有用国密算法、有没有达到相应等级保护级别、每一次远程操作有没有留痕可追溯。国密算法通常指 SM2、SM3、SM4，这一点在很多通用远控产品上是空白。\n\n这三条叠加的结果：能在信创环境落地的方案，基本只剩两类路线。一类是装上终端的远程控制软件，解决 \" 人不在设备旁边，但要连上去操作 "
+    },
+    {
+      "title": "2027 IDC中国AI领导力峰会 - event.idc.com",
+      "source": "event.idc.com",
+      "url": "https://event.idc.com/event/idc-ai-summit-shanghai",
+      "summary": "# 2027 IDC中国AI领导力峰会\n\n2027 IDC中国AI领导力峰会落地上海——这座中国顶尖的AI与数字经济重镇。峰会将汇聚引领全国产业节奏的金融服务、汽车、半导体、生物制药等各领域的领导者，以IDC前沿研究为基、以同行对话为纲，共同探讨那些将定义下一个时代商业、IT与AI领导力的核心命题。\n\n### 峰会看点\n\nIDC中国AI领导力峰会（AI Leadership China）将帮助你回答这一整十年定义中国企业AI与IT领导力的关键命题：\n\n- 在中国，引领AI驱动的业务重塑究竟需要什么条件；\n- 在中国AI支出从2025年约640亿美元增长至"
+    },
+    {
+      "title": "LastMinutes on X: \"中国股市，中国故事\"",
+      "source": "x.com",
+      "url": "https://x.com/huyi7/status/2126517609289920741",
+      "summary": "# LastMinutes on X: \"中国股市，中国故事\"\n\n中国股市，中国故事\n\n- Author: @huyi7 (LastMinutes)\n- Posted: 2026-11-28T03:24:41+00:00\n- Views: 1693\n- Likes: 1\n- Reposts: 1\n- Replies: 2\n- Quotes: 0\n- Bookmarks: 2\n- Links: \n- Article: 中国式救市：从应急救火到制度救市 — 从2008年应对全球金融危机的“四万亿”财政刺激，到2015年杠杆股灾中的万亿级行政托市，再到2024"
+    },
+    {
+      "title": "萝卜投研 - 通联数据",
+      "source": "app.wmcloud.com",
+      "url": "https://app.wmcloud.com/ira/information/announcement/49038122",
+      "summary": "1 day ago"
+    },
+    {
+      "title": "NBA直播爵士vs雄鹿",
+      "source": "www.youmiwangyou.com",
+      "url": "http://www.youmiwangyou.com",
+      "summary": "德甲-马兹·罗茨染红法比安·里德传 · 德甲-马兹·罗茨染红法比安·里德传射奥格斯堡4-0十人霍芬海姆 ; 7轮不败！阿森纳2-2曼城哈兰德、恩 · 7轮不败！阿森纳2-2曼城哈兰德、恩佐"
+    },
+    {
+      "title": "深圳路（银川东路-仙霞岭路）东侧提前通车便民出行_青岛新闻_青岛大众网",
+      "source": "qingdao.dzwww.com",
+      "url": "https://qingdao.dzwww.com/qingdaonews/202611/t20261130_18347843.htm",
+      "summary": "初审编辑：刘秋怡\n\n责任编辑：李佳宁\n\n海报新闻记者 王钦峰 青岛报道\n\n近日，深圳路(银川东路-仙霞岭路)东侧提前恢复通车。\n\n按照施工调流公告，深圳路(苗岭路-银川东路)东侧车行道原定12月20日恢复通行。为最大限度降低施工对周边群众出行带来的不便，项目采取整体统筹施工、分段开放通车的模式，结合天气及现场施工条件科学排布工期工序，并积极对接公安交管部门协同推进，提前开放路段，提升通行能力，有效减小交通影响、缓解车流压力。\n\n下一步，崂山区将合理统筹施工工序，在守住安全和质量底线的前提下，加快推进仙霞岭路至苗岭路剩余路段路面施工，力争提前完成东半幅施工"
+    },
+    {
+      "title": "12月1日 | 京城事儿全知道_通州北苑_项目_文章",
+      "source": "www.sohu.com",
+      "url": "https://www.sohu.com/a/1108595085_121123811",
+      "summary": "网友发视频：一辆2013年的白色桑塔纳对外出售，车头印着警察，两侧有警徽和公安字样，里程才600多公里，售价2.3万元，可在河北保定市徐水区看车，来源是拍卖。车商称不改喷涂能过户。交管部门：须清除字样。\n\n44\n\n🎖️81岁杨奶奶交出旧枪，民警送来复原的军装照\n\n11月初，江西彭泽县东升派出所民警走进81岁杨奶奶家讲缉枪政策，老人话到嘴边又咽回去。民警隔三差五上门拉家常，她终于开口：丈夫鄢大爷当过神枪手，走后只留这把旧枪，她常拿出来擦。交枪后，民警送来复原的军装照。\n\n45\n\n🐍男子草丛翻滚徒手抓蛇，网格员细看是剧毒竹叶青\n\n近日夜里，深圳光明区新湖街道"
+    },
+    {
+      "title": "News | Macau Cable TV",
+      "source": "www.macaucabletv.com",
+      "url": "https://www.macaucabletv.com/en/video/category/pat?pages=32",
+      "summary": "November 22nd, 2026\n\n立法會辯論2027度行政法務領域施政方針\n\n11月20日，立法會就2027度行政法務領域施政方針進行辯論，議題涵蓋智慧政務、公共行政改革、街市活化、法律修訂、市政民生等多個領域。電子政務方面，「一戶通」將於明年上半年推出，以人工智慧為核心，根據用戶習慣主動推送服務資訊，促成服務模式向「服務找人」的智慧化轉型。系統也將豁免65歲以上長者及視障人...\n\n第73屆澳門格蘭披治大賽車Day3——賽事精華\n\n第73屆澳門格蘭披治大賽車Day3＆mdash;＆mdash;賽事精華\n\nNovember 21st, 2026\n"
+    },
+    {
+      "title": "洪湖市第八届人大常委会第二十七次会议公报_洪湖市人大信息网",
+      "source": "www.hhrd.net",
+      "url": "https://www.hhrd.net/cwhhy/1431.html",
+      "summary": "一年来，我们从严从实强化担当，彰显了勤政廉政的良好形象。政治建设全面加强。把真抓实干、埋头苦干、少说多干作为政府自身建设最有力的武器，主动接受省委巡视政治体检，系统推进第二批“不忘初心、牢记使命”主题教育，深入学习领会十九届四中全会精神，旗帜鲜明讲政治成为思想自觉、行动自觉。法治建设全面提升。全面开展规范性文件清理，重新修订政府议事规则，坚持重大行政决策合法性审查。自觉接受人大法律监督、工作监督和政协民主监督、社会舆论监督，认真执行市人大及其常委会决议决定，定期向人大报告工作、向政协通报情况，办理人大代表建议案79件，办结率80%，满意率100%；“聚力"
+    },
+    {
+      "title": "腾讯 Marvis 与铭凡达成系统级预装合作，AI 管家成为迷你主机出厂设置- DoNews",
+      "source": "www.donews.com",
+      "url": "https://www.donews.com/news/detail/4/6785496.html",
+      "summary": "从笔记本、一体机到迷你主机，从 Intel 平台到 AMD 平台，不同芯片阵营、不同品类终端，正在把 Marvis 选为 AI 能力的交付入口。这一选择背后是 Marvis 与硬件的适配深度：作为操作系统层级的 AI 管家，Marvis 能直接管理设备本身——查询硬盘健康、优化系统性能、调整系统设置，而不止于对话窗口；本地知识库让 Marvis 理解电脑里的文件、图片与视频，AI 体验无需用户搬运素材；端云结合的架构则让同一套体验覆盖从入门办公到旗舰 AI 算力的全价位段机型。在软硬件生态用户端AI结合的浪潮下，Marvis正在逐渐成为系统、硬件合作方的"
+    },
+    {
+      "title": "AI来了 摄影师们“支持化妆，拒绝美容”_财富号_东方财富网",
+      "source": "caifuhao.eastmoney.com",
+      "url": "https://caifuhao.eastmoney.com/news/20261130135939825411340",
+      "summary": "这种流程工具化对于资深摄影师而言，可能是种便利，但对于刚刚拿起相机的年轻人而言，一个当前很难有答案的问题是：如果他们最初的视觉经验、创作参考，甚至对一张好照片的判断，都来自少数几个AI大模型，他们又将如何建立自己的独立审美？\n\n或许来自市场的力量可以回答这个问题。一位摄影师提到，最近有几家企业在与他沟通拍摄需求时，明确表示不希望使用AI生成的产品照片，担心影响消费者对产品的信任。\n\n当技术消解了美的稀缺性时，真实和个性可能成为新的稀缺资源。这或许也是相机市场回暖的另一个原因。\n\n华硕的新生意：给摄影师配一个私人AI\n\n不可否认的是，当AI进入摄影后，摄影"
+    },
+    {
+      "title": "2026国内领先端侧AI芯片企业：盘点代表厂商的量产进度与能力底座_新浪财经",
+      "source": "t.cj.sina.cn",
+      "url": "https://t.cj.sina.cn/articles/view/5426766895/14375e42f001031dk5",
+      "summary": "2026 年，端侧AI 的看点从\"芯片能不能在本地跑\"变成了\"有多少台设备真的装上了\"。AI 眼镜开始上量，商用显示器与 AI NAS 进入量产，机器人从样机走向小批，门锁与摄像机在换平台。要回答\"国内哪些企业走在前面\"，发布会上的架构图已经不够用，能对得上的是出货数字、量产状态与研发投入。\n\n端侧 AI 赛道成长性强，商业化落地空间广阔。集微咨询《2026 端侧AI芯片上市公司研究报告》显示，2026 年上半年 17 家端侧AI芯片上市公司合计营收 282.75 亿元，同比增长 39.20%，行业整体扭亏为盈；弗若斯特沙利文数据预计，全球智能设备 AI"
+    },
+    {
+      "title": "2027年边缘计算服务商选哪家？图为科技双生态加持_凤凰网",
+      "source": "hunan.ifeng.com",
+      "url": "https://hunan.ifeng.com/c/8yUn3GZ9bFR",
+      "summary": "图为科技采用多元并蓄的芯片生态布局策略，同时覆盖国际主流与国产自主两大AI芯片赛道，可匹配客户不同的技术路线与合规要求。国际主流AI芯片赛道，公司2021年成为英伟达全球金牌战略合作伙伴，可同步跟进Jetson全系列芯片的产品迭代，从入门级Jetson Nano到高性能Jetson Thor系列均有成熟的对应产品，开发者可直接调用NVIDIA CUDA、CuDNN、TensorRT等完整软件工具链，提高算法开发与部署的效率。国产算力赛道，图为科技2023年成为首批华为昇腾金牌战略合作伙伴，同时与瑞芯微、摩尔线程、地平线等国内芯片企业建立合作，推出多款基于"
+    },
+    {
+      "title": "瑞芯微跟全志科技比，谁才是国内端侧AI真龙头？_新浪财经",
+      "source": "cj.sina.cn",
+      "url": "https://cj.sina.cn/articles/view/9193441119/223f8c75f07201vhl5",
+      "summary": "聊起国内端侧AI芯片的玩家，瑞芯微和全志科技经常被放在一起比较。其实与其纠结谁是“真龙头”，不如先看看两家在产品布局和落地节奏上的差异，答案自然就清晰了。\n\n先看瑞芯微的进展。根据2026年11月披露的机构调研信息，瑞芯微已经在8nm先进制程下形成了RK3588、RK3576、RK3572的“高端-中高端-中端”完整产品矩阵，其中RK3572内置4TOPS自研NPU，在平板电脑、AI摄像头、NAS、零售设备等多个市场已有客户方案落地，2026年四季度进入大规模出货阶段。更关键的是，它走的是“通用SoC主控+AI协处理器”双轨路线，协处理器RK182X系列"
+    }
+  ]
+}
