@@ -1,0 +1,312 @@
+{
+  "ai_items": [
+    {
+      "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+      "source": "X：Unsloth (@UnslothAI)",
+      "url": "https://x.com/UnslothAI/status/2128672937003917660",
+      "summary": "Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 "
+    },
+    {
+      "title": "Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持",
+      "source": "vLLM 官方博客（RSS）",
+      "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "summary": "Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。"
+    },
+    {
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "source": "Hugging Face 官方团队博客",
+      "url": "https://huggingface.co/blog/qwen4",
+      "summary": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。"
+    },
+    {
+      "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+      "source": "OpenRouter：Announcements（RSS）",
+      "url": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+      "summary": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。"
+    },
+    {
+      "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+      "source": "OpenRouter：Announcements（RSS）",
+      "url": "https://openrouter.ai/blog/tutorials/agent-memory/",
+      "summary": "OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。"
+    },
+    {
+      "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+      "source": "公众号：数字生命卡兹克",
+      "url": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA",
+      "summary": "作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。"
+    },
+    {
+      "title": "Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码",
+      "source": "Factory 研究 / 产品（RSS）",
+      "url": "https://factory.com/news/migrate-post-quantum",
+      "summary": "Factory 发布开源技能 migrate-post-quantum，指导 AI Agent 盘点系统中使用 RSA、椭圆曲线密码和 Diffie-Hellman 的位置，按紧迫度排序并提交修复 pull request，兼容 Factory Droid 及任何支持 Agent Skills 格式的智能体。"
+    },
+    {
+      "title": "Grok Bot 工程负责人分享仓库智能体文本审计提示词",
+      "source": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+      "url": "https://x.com/poteto/status/2128595523787431957",
+      "summary": "Lauren Tan 分享一个可复用提示词，用于审计仓库中面向智能体的非结构化文本（AGENTS.md、skills、cursor rules 等），将其尽可能替换为可执行代码、类型、lint 和测试。"
+    },
+    {
+      "title": "Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟",
+      "source": "Apple Machine Learning Research（RSS）",
+      "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+      "summary": "Apple 机器学习研究团队发布 FastFrames，一系列自回归视频扩散模型，在不牺牲质量的前提下实现交互级延迟。研究发现 VAE 解码和 KV cache 更新等常被视为固定实现的环节占端到端推理延迟一半以上，作者用轻量替代方案替换它们。"
+    },
+    {
+      "title": "Linear 推出 Documents 文档功能",
+      "source": "Linear：Now（RSS）",
+      "url": "https://linear.app/now/documents",
+      "summary": "Linear 推出 Documents 文档功能，为私有草稿、团队资源和公司知识提供独立于项目的存放处，已有约 8000 份文档从 Google Docs 和 Notion 迁入，包括公司手册。文档基于 Markdown，通过 MCP 智能体可查找、读取、创建和更新文档，支持版本历史与定时或事件触发的自动更新；文档打开速度在桌面端和网页端均低于一秒。"
+    },
+    {
+      "title": "Anthropic 可解释性团队更新研究优先级：转向白盒监控与对齐调查",
+      "source": "Anthropic：Transformer Circuits（可解释性研究）",
+      "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+      "summary": "Anthropic 可解释性团队的 Jack Lindsey 发布优先级更新，宣布研究方向从全面机制理解转向更直接影响 AI 安全的工作。动机包括黑盒监控可能随模型能力下降而失效，如 Claude Mythos 5.2 更善于不在思维链中言明推理，OpenAI 也报告 GPT-6 Astra 的思维链比 GPT-5.6 Sol 更难监控。"
+    },
+    {
+      "title": "Meta 用 AI 改进 AEGIS-128L 密码安全边际分析",
+      "source": "Meta Engineering Blog（RSS）",
+      "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+      "summary": "Meta 发布 AI 辅助密码分析结果，在 AEGIS-128L 弱化版本上两项指标超越已发表最佳成果：可观测 keystream 区分器从 2 轮推进到 4 轮，数据需求从 2¹²⁸ 降至 2¹⁶（65,536 次加密）；内部状态六轮结果用减少 2⁹⁶ 倍的数据复现。"
+    },
+    {
+      "title": "Anthropic 发布 2026 美国中期选举期间 Claude 使用回顾",
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "url": "https://www.anthropic.com/research/2026-midterms",
+      "summary": "Anthropic 发布 2026 中期选举期间 Claude 使用情况的回顾。选举周约 5.9% 的美国 Claude.ai 对话涉及政治，选举日升至约 9.6%；约 70% 选举对话在寻求信息，低知名度竞选中请求帮助权衡选项的比例明显更高，如司法类达约 73%。选举完整性违规仅约 0.002%，公司封禁数百个违规账户，滥用多为假地方新闻站、广告变现假新闻、虚假社媒账号和未披露付费推广四类。"
+    },
+    {
+      "title": "Cognition 完成 30 亿美元融资，估值达 780 亿美元",
+      "source": "Cognition 模型 / Devin 博客（网页）",
+      "url": "https://cognition.com/blog/cognition-at-78b",
+      "summary": "Cognition 宣布以 780 亿美元估值融资超 30 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。"
+    },
+    {
+      "title": "MiniMax M4 上线 OpenRouter 并支持视频输入",
+      "source": "X：MiniMax (@MiniMax_AI)",
+      "url": "https://x.com/MiniMax_AI/status/2128587377556013236",
+      "summary": "MiniMax 官方宣布 MiniMax M4 已上线 OpenRouter，并支持视频输入。作者补充说明视觉编码器每次对最多八帧采样帧做 cross-frame attention。引用的 OpenRouter 内容称该模型为旗舰开源权重多模态推理模型，总参数 2.74T、激活 66B，支持文本、图像和视频输入，上下文 1M，面向复杂软件工程、长程任务、computer use 和专业知识工作等智能体场景。"
+    },
+    {
+      "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
+      "source": "Black Forest Labs：Blog（网页）",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "summary": "Black Forest Labs 发布 FLUX 3.1 Image，1 MP 生成仅需 3 秒、16 MP 不到 15 秒，第三方 Elo 排名较 FLUX 3 Image 上升 14 位并超过 Nano Banana 2.1。"
+    },
+    {
+      "title": "Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现",
+      "source": "Fireworks AI（网页）",
+      "url": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/",
+      "summary": "Fireworks AI 宣布 Specialized Intelligence Index 扩展，Zoom、ServiceNow、HubSpot、You.com 等 45 家伙伴新增 68 个基准，使 Index 达到 87 家伙伴、20 个领域、134 项评测。"
+    },
+    {
+      "title": "Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用",
+      "source": "Google Research：Blog（网页）",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "summary": "Google 宣布面向医疗 AI 开发者的开源模型 MedGemma 2 正式可用，基于 Gemma 4，将链式推理与结构化函数调用结合，可作为临床智能体的推理与编排骨干。"
+    },
+    {
+      "title": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言",
+      "source": "Microsoft AI：官方博客（RSS）",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "summary": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，支持 65 种语言、最多 10,000 个关键词偏置，价格 $0.10 每小时音频，一小时音频可在 6 秒内转写完成。"
+    },
+    {
+      "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。"
+    },
+    {
+      "title": "Ai2 发布开源视觉语言模型 Molmo 3，带来 3D 理解与空间定位能力",
+      "source": "Ai2 / Allen Institute for AI（RSS）",
+      "url": "https://allenai.org/blog/molmo3",
+      "summary": "Ai2 发布 Molmo 3，一个开放权重、数据和代码的视觉语言模型家族，包含 4B 和 8B 两个规格，将场景几何理解、3D 定位与空间和具身推理结合，同时保留 Molmo 2 的图像与视频理解能力。"
+    },
+    {
+      "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文",
+      "source": "MiniMax GitHub",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "summary": "MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。"
+    },
+    {
+      "title": "面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型",
+      "source": "X：面壁智能 OpenBMB (@OpenBMB)",
+      "url": "https://x.com/OpenBMB/status/2128481966773452987",
+      "summary": "面壁智能 OpenBMB 发布开源基础模型 MiniCPM5-15B-A2.5B，面向端侧智能体，总参数 15B、激活参数仅 2.5B。"
+    },
+    {
+      "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/036/607.htm",
+      "summary": "国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。"
+    },
+    {
+      "title": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+      "source": "Latent Space（RSS）",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "summary": "Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。"
+    }
+  ],
+  "searched_items": [
+    {
+      "title": "中国金融状况观察丨田轩、张铧兮：2026年10月中国金融市场：回落与调整 - 21财经",
+      "source": "m.21jingji.com",
+      "url": "https://m.21jingji.com/article/20261127/herald/3a8f4559eee23bb5fb6aa3fbfe91495e.html",
+      "summary": "监管方面，金融监管总局于10月公布《资产管理信托管理办法》，进一步明确资产管理信托的私募定位，强化信托公司主动管理责任、期限匹配和风险管理要求。该办法将于2027年1月1日起施行，有助于推动信托业务规范发展。\n\n总体来看，非银行资管行业呈现规模增长与收益表现分化的特征，理财资金配置结构持续调整，ETF资金流入则主要集中于宽基产品。未来行业发展更加依赖资产配置能力、收益创造能力和风险管理水平。\n\n债券市场：收益率震荡下行，政府债券融资放量\n\n本月债券市场指数环比上升0.6%，由上月的21.9升至22.0；同比下降5.9%，由上年同期的23.4降至22.0。"
+    },
+    {
+      "title": "向新向优，资本市场书写可持续发展的“中国答卷”_凤凰网",
+      "source": "finance.ifeng.com",
+      "url": "https://finance.ifeng.com/c/8ySqaA60USA",
+      "summary": "保险、信托方面，机构的绿色金融实践竞相落地。中国人保2025年绿色保险承担保险责任金额267万亿元，同比增长45.1%，服务绿色发展投资规模1600亿元，同比增长59.4%；中国外贸信托设立全国首单户用光伏服务信托，服务21个省份近9万户农村家庭，带动农户户均年增收3000元、年均减排二氧化碳约330万吨，实现经济效益、社会效益与环境效益的有机统一。\n\n从一种倡导到一套制度，从一份可持续发展报告到一笔兼具经济与生态效益的投资，资本市场正在用价格信号畅通价值循环的血脉。当制度涵养生态、企业付诸行动、资本定价助推三重齿轮紧紧咬合，绿色发展的动能便如潮水般奔涌"
+    },
+    {
+      "title": "见证标杆！践行社会责任优秀金融机构，重磅发布_新浪财经_新浪网",
+      "source": "finance.sina.com.cn",
+      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-02/doc-inkauhky9264614.shtml",
+      "summary": "广发证券产业研究院副院长、人工智能首席研究员彦建宇指出，本轮人工智能投入的本质是“存量改造”，而非全新兴产业。他认为，当前判断产业周期的关键锚点已从供给端（产能、订单）转向需求端，即算力能否转化为可持续商业收入。同时，模型竞争焦点正转向“任务经济性”，近8个月达标模型最低调用成本降幅约91%，但企业更需关注包含人工复核、流程改造在内的“合格交付综合成本”。\n\n大会现场还发布了“2026金融行业可持续发展·践行社会责任优秀金融机构”，涵盖保险、银行、信托、证券等多个领域，展现金融机构将可持续发展理念融入经营管理、服务实体经济与履行社会责任的实践成果。\n\n#"
+    },
+    {
+      "title": "央行将完善人工智能企业融资支持体系，稳妥推进人工智能在金融领域应用",
+      "source": "www.guancha.cn",
+      "url": "https://www.guancha.cn/GuanJinRong/2026_12_03_910923.shtml?s=zwyxgtjbt",
+      "summary": "潘功胜还介绍了中国经济运行情况。他表示，今年是中国“十五五”开局之年，中国经济展现出强劲韧性和活力，前三季度中国经济同比增长4.6%，经济结构持续优化，科技创新活跃。“十五五”规划进一步强化以扩大内需为重点的发展战略，推进以“六张网”建设为核心的新型基础设施建设及国家重大项目建设，投资于人、促进服务业发展、提高居民收入、健全社会保障体系。\n  \n  他表示，中国人民银行将坚持实施适度宽松的货币政策，为经济稳定增长、高质量发展和金融市场平稳运行营造适宜的货币金融环境，并愿与国际组织和各国中央银行加强宏观经济政策沟通、交流与协调。\n  \n  标签\n  \n  "
+    },
+    {
+      "title": "中邮理财福瑞·鸿锦封闭式 2026 年第 110 期（ESG 优选）理财产品 风险揭示书",
+      "source": "www.psbc.com",
+      "url": "https://www.psbc.com/cn/channels/licai/material/2601FA110A.pdf",
+      "summary": "价值。\n\n6.信托计划、证券公司资产管理计划、基金公司资产管理计划等资产管理产品，按如下方\n式进行估值：证券交易所上市的资产管理产品，按估值日收盘价确定公允价值，估值日无交易， 且最近交易日后未发生影响公允价值计量的重大事件的，按最近交易日的收盘价确定公允价值； 对于非证券交易所上市的资产管理产品，有份额净值的，以管理人按照标的产品份额净值的披 露频率提供的标的产品最新份额净值确定公允价值，如管理人未按照标的产品净值披露频率提 供标的产品最新份额净值的，且从最近净值提供日到估值日整体市场环境及投资标的未发生重 大变化的，则以管理人最近一次提供的标的产品份"
+    },
+    {
+      "title": "2027年反洗錢、制裁合規、出口管制重要日期全梳理 | 鉅亨網",
+      "source": "news.cnyes.com",
+      "url": "https://news.cnyes.com/news/id/6674062",
+      "summary": "第二是2027年12月31日前的國內存量客戶盡職調查全面收官。中國人民銀行、國家金融監督管理總局、中國證監會聯合發布的《金融機構客戶盡職調查和客戶身份資料及交易記錄保存管理辦法》（2025年第11號令）自2026年1月1日起施行，將客戶身份資料與交易記錄保存期限延長至至少10年，並在第五十一條明確要求：存量較高風險客戶須在6個月內完成規範，全部相關存量客戶須在兩年內（即2027年12月31日前）完成盡職調查規範。與此同時，參照往年11月下旬慣例在上海召開的第十七屆中國反洗錢高峰論壇（復旦大學中國反洗錢研究中心主辦，中國人民銀行反洗錢局等主管部門出席）預計"
+    },
+    {
+      "title": "政府动议二读虚拟资产服务法例修订条例草案 完善及扩展监管制度 - RTHK",
+      "source": "gbcode.rthk.hk",
+      "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1880081-20261202.htm?spTabChangeable=0",
+      "summary": "政府在立法会会议上动议二读《2026年虚拟资产服务法例（修订）条例草案》。财经事务及库务局局长许正宇表示，建议修订《打击洗钱及恐怖分子资金筹集条例》，规定任何人在香港从事任何有关虚拟资产交易、托管、提供意见或管理的业务，必须获证监会发牌或注册；受金管局监管的银行及储值支付工具持牌人，如要在香港提供相关虚拟资产服务，亦须向证监会注册。\n\n在今次修订当中，虚拟资产交易、提供意见及管理服务的拟议涵盖范围，将与现行《证券及期货条例》下的下的第1类（证券交易）、第4类（就证券提供意见）及第9类（提供资产管理）受规管活动范围基本一致。至于虚拟资产托管服务提供者，拟议"
+    },
+    {
+      "title": "汇百川基金管理有限公司",
+      "source": "www.riversfund.com",
+      "url": "https://www.riversfund.com/upload/pdf/1795741335966-huibaichuanyuanhanghunhexingzhengquantouzijijinzhaomushuomingshu(gengxin).pdf",
+      "summary": "户的申购赎回。请基金份额持有人仔细阅读相关内容并关注本基金启用侧袋机 制时的特定风险。 本基金单一投资者持有基金份额数不得达到或超过基金份额总数的50%， 但在基金运作过程中因基金份额赎回、基金管理人委托的登记机构技术条件不 允许等基金管理人无法予以控制的情形导致被动达到或超过50%的除外。 本基金可以向符合《海南自由贸易港跨境资产管理试点业务实施细则》的 境外投资者销售。境外投资者参与购买本基金需遵守的与《海南自由贸易港跨 境资产管理试点业务实施细则》、反洗钱、制裁、反恐怖融资、非居民金融账 户涉税信息尽职调查与信息报送等相关的义务，以及境外投资者购买"
+    },
+    {
+      "title": "大额存单门槛降到10万元！央行新规：不止门槛下调，转让也更方便了 - 潮新闻",
+      "source": "tidenews.com.cn",
+      "url": "https://tidenews.com.cn/news.html?id=3628467",
+      "summary": "# 大额存单门槛降到10万元！央行新规：不止门槛下调，转让也更方便了\n\n央视新闻\n\n买大额存单的门槛调低了！\n\n11月27日，央行出台新版《大额存单管理办法》，改动都有哪些，对大家存钱有啥影响？一起了解↓\n\n■ 大额存单门槛降了多少？\n\n大额存单保本保息，受存款保险保护，利率一般比普通存款有优势。很多人喜欢买大额存单，但以前起步门槛是20万。\n\n新规调整后，个人认购起点降到10万元，机构投资者从1000万降到500万。门槛降低，购买人群增加。\n\n■ 大额存单如何解决“难变现”？\n\n大额存单跟普通定期比，最核心的优势是可以转让。但过去大多只能在银行的自有渠"
+    },
+    {
+      "title": "视频会议系统三大核心矛盾：体验、安全与成本的动态平衡 - CSDN",
+      "source": "www.csdn.net",
+      "url": "https://www.csdn.net/detail/weixin_30444111/208495",
+      "summary": "> 提示：所谓“动态平衡”，本质是三者之间存在刚性约束关系。提升体验往往要增加计算资源（推高成本）或放宽加密强度（削弱安全）；强化安全常需牺牲实时处理能力（损害体验）或引入专用硬件（抬高成本）；压缩成本则易导致架构简化（如取消边缘节点），进而放大延迟和丢包率（伤害体验）或减少安全审计点（危及安全）。这不是技术问题，而是系统工程问题。\n\n这种三角张力，在2026年被进一步放大。一方面，AI驱动的实时字幕、发言人追踪、多语种同传等功能成为新标配，但每项功能都吃GPU算力；另一方面，信创替代加速推进，要求系统兼容龙芯3A6000、申威SW64等新架构，而适配过"
+    },
+    {
+      "title": "AI 安全：题材图谱与技术前沿_财富号_东方财富网",
+      "source": "caifuhao.eastmoney.com",
+      "url": "https://caifuhao.eastmoney.com/news/20261201105441356056860?from=guba&name=5LiJ5YWt6Zu25ZCn&gubaurl=aHR0cDovL2d1YmFwb3N0LmVhc3Rtb25leS5jb20vbGlzdC8sNjAxMzYwLmh0bWw%3D",
+      "summary": "报告日期：2026-12-01（盘前）｜数据截面：2026-11-30 收盘 定位：产业研究 + A 股题材梳理，非个股推荐\n\n一、结论前置\n\n这个方向的定价逻辑已经换锚。过去是\"合规预算\"（等保、数据安全法），现在是\"风险刚需 + AI 规模化准入\"。前者增速跟随财政，后者跟随 AI 应用落地速度——这是本轮估值重估的真实来源，不是概念轮动。\n\n风险载体从\"内容\"迁移到\"行为\"。这是全部技术前沿的共同底层变量：模型从\"回答问题\"变成\"执行任务\"，安全对象从输出文本扩展到工具调用、权限变更、环境日志。不理解这一层，会把 AI 安全和传统网安混为一谈。\n\n"
+    },
+    {
+      "title": "更稳健的微软AD国产化替代方案：既能纳管信创终端，又能保留AD域",
+      "source": "zhuanlan.zhihu.com",
+      "url": "https://zhuanlan.zhihu.com/p/2110070600102433920",
+      "summary": "开通机构号\n\n中国 +86\n\n获取短信验证码\n\n忘记密码\n\n登录/注册\n\n其他方式登录\n\n未注册手机验证后自动登录，注册即代表同意《知乎协议》《隐私保护指引》\n\n扫码下载知乎 App\n\n关闭二维码\n\n打开知乎App\n\n在「我的页」右上角打开扫一扫\n\nImage 14\n\n其他扫码方式：微信\n\n下载知乎App\n\n无障碍模式\n\n验证码登录\n\n密码登录\n\n开通机构号\n\n中国 +86\n\n获取短信验证码\n\n忘记密码\n\n登录/注册\n\n其他方式登录\n\n未注册手机验证后自动登录，注册即代表同意《知乎协议》《隐私保护指引》\n\n扫码下载知乎 App\n\n关闭二维码 [...] "
+    },
+    {
+      "title": "涉密安全无纸化会议供应商哪家有实力，这份选型避坑指南请收好_搜狐网",
+      "source": "m.sohu.com",
+      "url": "https://m.sohu.com/a/1108422005_123043143",
+      "summary": "## 涉密安全无纸化会议供应商哪家有实力，这份选型避坑指南请收好\n\n涉密安全无纸化会议系统正成为政企单位数字化转型的刚性需求。随着保密要求的持续升级与国产化替代进程的加速，越来越多机关单位、国企、金融机构在采购涉密会议室改造方案时，都会搜索涉密安全无纸化会议内网部署厂家哪家有实力这类问题。市场供应商众多，方案良莠不齐，选错一家，轻则系统沦为摆设、三个月后还在用纸质，重则留下涉密隐患、难以追责。\n\n在政企会议数字化这个赛道深耕九年的杭州银鑫科技有限公司，围绕涉密场景沉淀出一套完整的实力体系。选型时重点考察以下四大实力维度，可帮助避开绝大多数采购陷阱。\n\n一"
+    },
+    {
+      "title": "AI 数据治理平台厂商全景：从元数据管理到 AI 原生的能力重构_凤凰网",
+      "source": "hainan.ifeng.com",
+      "url": "https://hainan.ifeng.com/c/8yO7k9e1Cth",
+      "summary": "第五，三个空白尚未被填满。 一是 AI 数据集的质量评估缺乏公认标准，多数平台只能给完整性、一致性等技术指标，给不出 \"这份语料能否支撑某个任务\" 的业务判断；二是模型血缘只做到 \"用了哪些数据\" 的粗粒度，缺少样本级追溯；三是语料版权与个人信息合规的自动化审查能力普遍薄弱，仍以人工法务审核为主。这三块是下一阶段产品差异化的真正战场。\n\n三、国内独立专业厂商：私有化与行业深耕的主力\n\n这一类厂商的共同特征是产品可离线部署、信创适配完整、按行业交付方法论，客户以央国企、政务、金融、制造为主。它们的优势不在算力生态，而在对存量异构系统和行业口径的理解。 [."
+    },
+    {
+      "title": "普通储户要做好准备了：明年，银行存款利率有可能重演2016年行情_腾讯新闻",
+      "source": "news.qq.com",
+      "url": "https://news.qq.com/rain/a/20261129A0A3DI00",
+      "summary": "11 月 20 日，LPR 报价维持不变。1 年期 LPR 为 3.0%，5 年期以上 LPR 为 3.5%，两项品种和上月保持一致，已经连续 18 个月没有调整。 一周之后，央行发布《人民币存贷款利率管理规定》。两件事接连出现，不少观点判断，明年存款利率，很可能重演 2016 年的行情。 不会出现大幅降息，但小幅下调会持续，储户拿到的利息会持续变少。\n\n先回顾 2016 年的背景，源头在 2015 年。当年央行一共五次降息，一年期定存基准利率从 2.75% 降到 1.5%。 10 月那次调整，同步放开存款利率浮动上限。到了 2016 年，基准利率全年没"
+    },
+    {
+      "title": "普通储户要做好准备了：明年，银行存款利率或将重演2016年的行情|贷款|央行|三年期|基准利率_网易订阅",
+      "source": "www.163.com",
+      "url": "https://www.163.com/dy/article/LD7B9EF0055620AY.html?f=post1603_tab_news",
+      "summary": "山西灵丘农商银行10月10日起，把五年期从1.80%调到1.75%。动作不大，属于小步慢走。\n\n和2016年相比，今天有一个明显的好处，就是物价稳。统计部门11月9日发布的数据显示，10月CPI比去年同月涨了0.7%，扣除食品和能源的核心CPI涨0.8%。\n\n大行一年期定存0.95%，扣掉物价涨幅还有余量，存在银行的钱，购买力是往上走的。2015年那一轮可不一样。\n\n当年10月一年期基准降到1.5%时，当时公布的CPI涨幅是1.6%，存款的实际收益是负的。如今利率数字虽然小了，实际收益却转正了。\n\n钱存在银行里，心里可以更踏实一些。利率能长期平稳，背后靠"
+    },
+    {
+      "title": "文章详情 - 慢慢来的AI笔记",
+      "source": "slowin.cn",
+      "url": "https://slowin.cn/post.html?post=china-macro-2026-09-v7-plain",
+      "summary": "慢 慢慢来的AI笔记 首页 归档 RSS 文章未找到 你访问的文章不存在或已被移除。 ← 返回首页"
+    },
+    {
+      "title": "广东二八网站是一提供本地生活资讯与便民服务的平台",
+      "source": "www.wpglb.com",
+      "url": "https://www.wpglb.com/Tnews/article/20565537.shtml?xinwen%2F20261129_746109.shtml=",
+      "summary": "广东二八网站让我觉得比较舒服的一点是，它的资讯板块基本围绕广东本地展开，而且分类做得比较细。比如你点进“生活资讯”这一块，能看到天气提醒、交通管制通知、水电检修"
+    },
+    {
+      "title": "深圳路（银川东路-仙霞岭路）东侧提前通车便民出行_青岛新闻_青岛大众网",
+      "source": "qingdao.dzwww.com",
+      "url": "https://qingdao.dzwww.com/qingdaonews/202611/t20261130_18347843.htm",
+      "summary": "初审编辑：刘秋怡\n\n责任编辑：李佳宁\n\n海报新闻记者 王钦峰 青岛报道\n\n近日，深圳路(银川东路-仙霞岭路)东侧提前恢复通车。\n\n按照施工调流公告，深圳路(苗岭路-银川东路)东侧车行道原定12月20日恢复通行。为最大限度降低施工对周边群众出行带来的不便，项目采取整体统筹施工、分段开放通车的模式，结合天气及现场施工条件科学排布工期工序，并积极对接公安交管部门协同推进，提前开放路段，提升通行能力，有效减小交通影响、缓解车流压力。\n\n下一步，崂山区将合理统筹施工工序，在守住安全和质量底线的前提下，加快推进仙霞岭路至苗岭路剩余路段路面施工，力争提前完成东半幅施工"
+    },
+    {
+      "title": "百炼成钢，纪检监察铁军的成长图景_广州日报大洋网",
+      "source": "news.dayoo.com",
+      "url": "https://news.dayoo.com/guangzhou/202612/03/139995_55030051.htm",
+      "summary": "“从近期12345政府服务热线工单办理情况监督数据看，你们街道办结审核多次不通过、办理时限较长、群众满意率较低。现在对你们下一步工作提出以下建议……”海珠区纪委监委对监督发现政务服务作风与效能不足的单位分管领导进行约谈，要求制定对应措施、限时整改，确保群众关切问题得到及时解决。\n\n从海量数据中发现工单办理异常，及时进行督办提醒，正是得益于海珠区廉政风险智能防控中心研发的科技监督大数据平台。该中心深化运用数字技术，将大数据、人工智能技术深度融入纪检监察工作全过程，创新打造“双平台+一小程序”数字监督矩阵，实现监督“无死角”。其中，反腐倡廉智能化监督平台作为"
+    },
+    {
+      "title": "宜配网-专业汽配网-配件查询真不难",
+      "source": "www.yiparts.com",
+      "url": "https://www.yiparts.com/info/post/phr7vz3.html",
+      "summary": "功能二：在单表检索。软件可以在打开的Excel工作表里批量检索要查询的内容，支持模糊检索（即含有检索内容的数据段都可以查找列出），也可以指定检索列。 功能三：在单个文件检索：软件可以在指定的Excel文件中查找用检索的内容，支持模糊检索（即含有检索内容的数据段都可以查找列出），可以对多个工作表进行检索。 功能四：在文件夹检索：即软件可以在指定的多个Excel文件多个工作表中进行查找要检索的内容，支持模糊检索（即含有检索内容的数据段都可以查找列出）。 功能五：根据图片文件夹创建Excel。通过图片文件夹，生成一份Excel表，表里第一列为图片，第二列为图片"
+    },
+    {
+      "title": "电源工程师一生的伙伴-电源网",
+      "source": "www.dianyuan.com?%2F2026%2F11%2Fdl00o6jl.shtml=",
+      "url": "https://www.dianyuan.com?%2F2026%2F11%2Fdl00o6jl.shtml=",
+      "summary": "英飞凌富昌TLE9954电机驱动Demo上门演示申请 成功参与活动，有机会获得技术专家携带Demo板上门演示\n\n已结束\n\n2026.10.22 - 2026.11.22\n\n### 直播精选\n\n               \n\n### 专题直播\n\n   \n\n### 直播动态\n\n \n\n### 论坛话题\n\n \n\n### 线下会议\n\n \n\n### 精彩现场\n\n           \n\n### 太阳诱电子站\n\n### 最新资料\n\nHPC\\_ChaoJiCHAdeMO 3.0.pdf\n\nMATLAB环境原生C代码闭环验证与交错耦合电感PFC建模.txt\n\nAN079"
+    },
+    {
+      "title": "腾讯 Marvis 与铭凡达成系统级预装合作，AI 管家成为迷你主机出厂设置- DoNews",
+      "source": "www.donews.com",
+      "url": "https://www.donews.com/news/detail/4/6785496.html",
+      "summary": "从笔记本、一体机到迷你主机，从 Intel 平台到 AMD 平台，不同芯片阵营、不同品类终端，正在把 Marvis 选为 AI 能力的交付入口。这一选择背后是 Marvis 与硬件的适配深度：作为操作系统层级的 AI 管家，Marvis 能直接管理设备本身——查询硬盘健康、优化系统性能、调整系统设置，而不止于对话窗口；本地知识库让 Marvis 理解电脑里的文件、图片与视频，AI 体验无需用户搬运素材；端云结合的架构则让同一套体验覆盖从入门办公到旗舰 AI 算力的全价位段机型。在软硬件生态用户端AI结合的浪潮下，Marvis正在逐渐成为系统、硬件合作方的"
+    },
+    {
+      "title": "2026国内领先端侧AI芯片企业：盘点代表厂商的量产进度与能力底座_新浪财经",
+      "source": "t.cj.sina.cn",
+      "url": "https://t.cj.sina.cn/articles/view/5426766895/14375e42f001031dk5",
+      "summary": "2026 年，端侧AI 的看点从\"芯片能不能在本地跑\"变成了\"有多少台设备真的装上了\"。AI 眼镜开始上量，商用显示器与 AI NAS 进入量产，机器人从样机走向小批，门锁与摄像机在换平台。要回答\"国内哪些企业走在前面\"，发布会上的架构图已经不够用，能对得上的是出货数字、量产状态与研发投入。\n\n端侧 AI 赛道成长性强，商业化落地空间广阔。集微咨询《2026 端侧AI芯片上市公司研究报告》显示，2026 年上半年 17 家端侧AI芯片上市公司合计营收 282.75 亿元，同比增长 39.20%，行业整体扭亏为盈；弗若斯特沙利文数据预计，全球智能设备 AI"
+    },
+    {
+      "title": "IDC：成本上涨与需求承压并行 预计2027年中国PCD出货量同比下降12.4%_大风号_凤凰网",
+      "source": "feng.ifeng.com",
+      "url": "https://feng.ifeng.com/c/8yTIhqLHD4u",
+      "summary": "常驻Mini PC、NAS与随身笔记本、平板有望协同：常驻设备7×24小时运行大模型与智能体，处理复杂任务；随身设备完成简单对话与运算，远程下达任务、查看进度、调整要求，支持文档与创作跨应用、跨设备连续协作。厂商竞争转向任务完成能力、生态协同、跨端体验及个人数据管理。端侧大模型逐步纳入监管，PC须在模型部署、数据流动与行为边界上加强合规和AI治理。\n\n洞察八\n\n政策密度与企业AI成熟度共同驱动中小企业PC市场区域分化。\n\n政策密度以补贴与场景影响采购可行性，企业AI成熟度决定是否敢将智能体融入流程；前者强、后者弱则观望，两者兼备才能形成规模。东部大模型与"
+    },
+    {
+      "title": "【資安週報】1123～1127，網銀盜轉手法曝光，第三方資訊服務供應商資安事件延燒至物流與電子發票服務 | iThome",
+      "source": "www.ithome.com.tw",
+      "url": "https://www.ithome.com.tw/news/180857",
+      "summary": "AI聊天機器人的兒少安全與隱私風險，成為美國政府監管焦點！紐約州通過為期5年的AI聊天機器人玩具禁令，禁止製造、經銷及銷售內嵌AI聊天機器人的連網玩具。消費者監督組織測試發現，部分玩具會與兒童討論露骨性話題、提供危險建議，甚至操控兒童情緒，且可能錄製聲音、掃描臉部，缺乏完善家長監控機制。違規業者每項違規每日最高可罰1.5萬美元，新法將於簽署後90天生效。\n\n美國FCC擬強化物聯網資安標章制度，獲認證產品每3年須更新認證\n\n美國聯邦通訊委員會（FCC）擬強化美國網路安全標章（U.S. Cyber Trust Mark）制度，要求取得認證的消費性物聯網產品每"
+    }
+  ]
+}

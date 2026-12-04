@@ -1,0 +1,134 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "模型发布",
+          "source": "Hugging Face 官方团队博客",
+          "url": "https://huggingface.co/blog/qwen4",
+          "title": "千问发布 Qwen4-35B-A3B 多模态 MoE 模型",
+          "summary": "阿里千问发布 Qwen4-35B-A3B，原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，支持 1M token 上下文，Apache-2.0 许可。"
+        },
+        {
+          "tag": "模型发布",
+          "source": "MiniMax GitHub",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "title": "MiniMax 发布开源多模态 MoE 模型 MiniMax-M4",
+          "summary": "MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文，权重即将开放。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "Google Research：Blog（网页）",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "title": "Google 发布开源医疗模型 MedGemma 2",
+          "summary": "Google 宣布面向医疗 AI 开发者的开源模型 MedGemma 2 正式可用，基于 Gemma 4，结合链式推理与结构化函数调用。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "Cognition 模型 / Devin 博客（网页）",
+          "url": "https://cognition.com/blog/cognition-at-78b",
+          "title": "Cognition 完成超 30 亿美元融资，估值 780 亿美元",
+          "summary": "Cognition 宣布以 780 亿美元估值融资超 30 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "Latent Space（RSS）",
+          "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+          "title": "NSA 要求国家安全系统立即迁移后量子密码",
+          "summary": "Latent Space 报道 NSA 要求美国国家安全系统所有者与供应商立即加速迁移后量子密码，理由为前沿 AI 实验室披露的密码学发现。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "信托资管",
+          "source": "m.21jingji.com",
+          "url": "https://m.21jingji.com/article/20261127/herald/3a8f4559eee23bb5fb6aa3fbfe91495e.html",
+          "title": "金融监管总局公布《资产管理信托管理办法》",
+          "summary": "金融监管总局 10 月公布《资产管理信托管理办法》，明确资产管理信托私募定位，强化主动管理责任与风险管理，2027 年 1 月 1 日施行。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "news.cnyes.com",
+          "url": "https://news.cnyes.com/news/id/6674062",
+          "title": "央行等三部门客户尽职调查办法明确存量客户规范时限",
+          "summary": "央行、金融监管总局、证监会联合发布客户尽职调查办法，2026 年 1 月 1 日施行，保存期限延至至少 10 年，存量客户须 2027 年底前完成规范。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "gbcode.rthk.hk",
+          "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1880081-20261202.htm?spTabChangeable=0",
+          "title": "香港动议二读虚拟资产服务法例修订草案",
+          "summary": "香港立法会动议二读修订草案，拟规定从事虚拟资产交易、托管、提供意见或管理业务须获证监会发牌或注册，银行等亦须注册。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.guancha.cn",
+          "url": "https://www.guancha.cn/GuanJinRong/2026_12_03_910923.shtml?s=zwyxgtjbt",
+          "title": "央行将完善人工智能企业融资支持体系",
+          "summary": "央行表示将完善人工智能企业融资支持体系，稳妥推进人工智能在金融领域应用，并坚持实施适度宽松的货币政策。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "www.guancha.cn",
+          "url": "https://www.guancha.cn/GuanJinRong/2026_12_03_910923.shtml?s=zwyxgtjbt",
+          "title": "央行介绍中国经济运行情况",
+          "summary": "央行表示前三季度中国经济同比增长 4.6%，经济结构持续优化，科技创新活跃，“十五五”规划强化扩大内需与新型基础设施建设。"
+        },
+        {
+          "tag": "个人理财",
+          "source": "tidenews.com.cn",
+          "url": "https://tidenews.com.cn/news.html?id=3628467",
+          "title": "央行新版大额存单管理办法下调认购门槛",
+          "summary": "央行 11 月 27 日出台新版《大额存单管理办法》，个人认购起点由 20 万元降至 10 万元，机构由 1000 万元降至 500 万元。"
+        },
+        {
+          "tag": "货币政策",
+          "source": "news.qq.com",
+          "url": "https://news.qq.com/rain/a/20261129A0A3DI00",
+          "title": "LPR 连续 18 个月未调整",
+          "summary": "11 月 20 日 LPR 报价维持不变，1 年期 3.0%、5 年期以上 3.5%，已连续 18 个月未调整；央行随后发布人民币存贷款利率管理规定。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "科技数码",
+          "source": "www.donews.com",
+          "url": "https://www.donews.com/news/detail/4/6785496.html",
+          "title": "腾讯 Marvis 与铭凡达成系统级预装合作",
+          "summary": "腾讯 Marvis 与铭凡达成系统级预装合作，作为操作系统层级 AI 管家可管理硬盘健康、优化性能与调整设置，覆盖多平台迷你主机。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "feng.ifeng.com",
+          "url": "https://feng.ifeng.com/c/8yTIhqLHD4u",
+          "title": "IDC 预计 2027 年中国 PC 出货量同比下降 12.4%",
+          "summary": "IDC 报告称成本上涨与需求承压并行，预计 2027 年中国 PC 出货量同比下降 12.4%，厂商竞争转向任务完成能力与跨端体验。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
