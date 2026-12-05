@@ -1,0 +1,252 @@
+{
+  "ai_items": [
+    {
+      "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。"
+    },
+    {
+      "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+      "source": "Replit：Blog（RSS）",
+      "url": "https://replit.com/blog/encryption-y2k-moment",
+      "summary": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。"
+    },
+    {
+      "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/037/328.htm",
+      "summary": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。"
+    },
+    {
+      "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+      "source": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+      "summary": "SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。文章梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。"
+    },
+    {
+      "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2128985231051120656",
+      "summary": "Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。"
+    },
+    {
+      "title": "UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力",
+      "source": "Berkeley RDI：Blog（AI 安全与评测）",
+      "url": "https://rdi.berkeley.edu/blog/fantasticml",
+      "summary": "Berkeley RDI 团队发布 FantasticML 基准，包含 48 个专家验证的 ML 研究任务，覆盖预训练、机器人、AI for Science 等 7 个方向，每个任务中位复现 10 个参考方法，并用独立验证器隔离评分规则以防作弊。"
+    },
+    {
+      "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
+      "source": "Amazon Science（RSS）",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "summary": "Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 (Large) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。"
+    },
+    {
+      "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "url": "https://x.com/ArtificialAnlys/status/2128949346867843393",
+      "summary": "Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。"
+    },
+    {
+      "title": "Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比",
+      "source": "Recraft 自有模型与设计产品",
+      "url": "https://www.recraft.ai/blog/flux-3-1-image",
+      "summary": "Black Forest Labs 的 FLUX 3.1 Image 已上线 Recraft Studio，Recraft 用八个新提示词将其与 FLUX 3 Image 和 Recraft V4.1 Pro 并排对比，并测试了官方主打的编辑功能。"
+    },
+    {
+      "title": "Anthropic 首席科学家回应 OpenAI 前沿限速提案，公开预训练损失曲线并指出损失指标的三个缺陷",
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "summary": "Anthropic 联合创始人 Jared Kaplan 回应 OpenAI 首席科学家 Jakub Pachocki 以预训练损失作为前沿限速度量的提案，并公开 Anthropic 自家的预训练损失曲线与内部 AECI 数据。"
+    },
+    {
+      "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2128928384361394413",
+      "summary": "Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。"
+    },
+    {
+      "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+      "source": "X：Satya Nadella (@satyanadella)",
+      "url": "https://x.com/satyanadella/status/2128913324612219128",
+      "summary": "Satya Nadella 宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数，在受测编码智能体中质量最高，单任务成本最多低 67%。引用的评测显示其在 Claude Code CLI 中得分 60、每任务成本 $4.13，Token 用量 7.7M 约为 Claude Opus 5.5（max）15.9M 的一半，并通过多模型家族编排请求。"
+    },
+    {
+      "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+      "source": "Comfy Blog",
+      "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+      "summary": "Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。"
+    },
+    {
+      "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "OpenAI for Government 宣布与加州州政府达成全州协议，向州和地方政府的约 4000 万居民服务机构开放 AI 工具。符合条件的机构可免每用户月度平台费使用 ChatGPT Enterprise，用量享 50% 折扣，无最低席位数或消费承诺，接入需通过加州的 OpenAI 清单提交 Form 20A；该合作属于 OneGov 2.0 计划的一部分。"
+    },
+    {
+      "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+      "source": "公众号：腾讯混元",
+      "url": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A",
+      "summary": "腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。"
+    },
+    {
+      "title": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+      "source": "The Decoder：AI News（RSS）",
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "summary": "据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。"
+    },
+    {
+      "title": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
+      "source": "X：通义千问 / Qwen (@Alibaba_Qwen)",
+      "url": "https://x.com/Alibaba_Qwen/status/2128684188610261276",
+      "summary": "千问官方转发 SGLang 的支持公告，确认 Qwen4-35B-A3B 继承 Qwen3.8-Flash-Next 的 QSA + HC + PLE 架构，可本地运行。SGLang 在 cc=1 下实测解码速度为 RTX 5090 512.1 tok/s、RTX PRO 6000 435.7 tok/s、DGX Spark 104.1 tok/s；另通过 Paged Experts 让 16 GB NVIDIA GPU 也能运行，16 GB Blackwell 上达 102 tok/s，建议搭配 64 GB 主机内存。"
+    },
+    {
+      "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
+      "source": "X：通义千问 / Qwen (@Alibaba_Qwen)",
+      "url": "https://x.com/Alibaba_Qwen/status/2128689014370918506",
+      "summary": "Qwen 官方转发 Artificial Analysis 对 Qwen4-35B-A3B 的评测，称其为 150B 参数以下最智能的模型。该模型是 Qwen4 家族首个小尺寸开放权重 MoE 模型，Apache 2.0 协议，35B 总参数、3B 激活，含 20B n-gram embedding 和 2B MTP，总计 57B。Intelligence Index 得分 25，领先同尺寸的 Inkling 2 Mini（20）5 分；每任务成本 $0.55，约为 Qwen3.8 27B（$3.53）的 1/6；上下文窗口 1M tokens，定价 $"
+    }
+  ],
+  "searched_items": [
+    {
+      "title": "Investment Monthly Dec 2026",
+      "source": "www.hsbc.com.cn",
+      "url": "https://www.hsbc.com.cn/content/dam/hsbc/cn/wealth-insight/pdf/asset-class-views/investment-monthly/im-sc-202612.pdf",
+      "summary": "本文件或影片就近期经济环境提供基本概要，仅供参考。文章或影片代表 HBAP 的观点，并以 HBAP 的环球观点为依据， 未必与分发方的当地观点一致。其内容并非按照旨在促进投资研究独立性的法律规定编制，并且分发前不受任何禁止交 易规定的约束。其内容不拟提供且投资者不应加以依赖以作会计、法律或税务意见。作出任何投资决策之前，应咨询独 立的财务顾问。如选择不咨询财务顾问，则须审慎考虑投资产品是否适合。建议您在必要时寻求适当的专业意见。\n\n有关第三方资料乃取自我们相信可靠的资料来源，我们对于有关资料的准确性及╱或完整性并无作出独立查证。 因此您 必须在作出投资决"
+    },
+    {
+      "title": "2026年10月金融统计数据报告",
+      "source": "www.cnafc.org",
+      "url": "https://www.cnafc.org/cnafc/front/detail.action?id=619D600AC64C43BD8C854ED20E4689BF&tag=",
+      "summary": "时间：2026-12-03\n\n来源：中国人民银行\n\n作者：中国人民银行\n\n浏览量：199\n\n字号： \\[ 大 ] \\[ 中 ] \\[ 小 ]\n\n|  |  |  |  |  |  |  |\n---------\n| 2024年1月 | 2024年2月 | 2024年3月 | 2024年4月 | 2024年5月 | 2024年6月 |  |\n| 余额（亿元） | 1120120 | 1093158 | 1117433 | 1075084 | 1064391 | 1089170 |\n| 同比增速 | 3.3% | 2.6% | 2.3% | 0.6% | -0"
+    },
+    {
+      "title": "国元证券年内屡收罚单，投行、经纪、反洗钱均被点名，合规防线为何频频亮灯？_新浪财经_新浪网",
+      "source": "finance.sina.com.cn",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatmfk9407717.shtml",
+      "summary": "3月，证监会官网披露，国元证券青岛四流中路证券营业部因未及时报送内部惩戒信息，被青岛证监局出具警示函。\n\n7月，证监会披露对国元证券采取责令改正措施的决定，问题集中在投行业务环节。经查，公司存在承销保荐项目尽职调查不充分、质控与内核把关不严格、廉洁从业问题排查整改不到位等问题。证监会要求公司建立健全投行业务内控制度、工作流程和操作规范，并向安徽证监局提交书面问责报告。同日，证监会还对国元证券时任投行业务负责人李洲峰采取出具警示函的监管措施。\n\n在反洗钱领域，10月，中国人民银行安徽省分行公布的行政处罚决定信息公示表显示，国元证券因未按规定开展客户尽职调查"
+    },
+    {
+      "title": "招商沪深300增强策略交易型开放式指数证券投资基金更新的招募说明书（二零二六年第一号）",
+      "source": "static.cmfchina.com",
+      "url": "https://static.cmfchina.com/fundarticle/20261201/20027450287426.pdf",
+      "summary": "|基金份额持有人投资于本基金的资金应当来源合法，不得利用本基金开展洗钱、恐怖融|\n|资等违法犯罪活动。中国有权机关发布或认可的制裁名单内的企业、组织或个人，以及位于|\n|中国有权机关发布或认可的制裁的国家和地区的企业、组织或个人，不得投资于本基金。|\n|本基金的标的指数为沪深 300 指数，编制方案如下：|\n|（1）样本空间|\n|指数样本空间由同时满足以下条件的非 ST、ST 沪深 A 股和红筹企业发行的存托凭证|\n|组成：| [...] |开募集证券投资基金运作指引第 3 号——指数基金指引》及颁布机关对其不时做出的修订|\n|17、交易型开放式指数证券"
+    },
+    {
+      "title": "汇百川基金管理有限公司",
+      "source": "www.riversfund.com",
+      "url": "https://www.riversfund.com/upload/pdf/1795741335966-huibaichuanyuanhanghunhexingzhengquantouzijijinzhaomushuomingshu(gengxin).pdf",
+      "summary": "户的申购赎回。请基金份额持有人仔细阅读相关内容并关注本基金启用侧袋机 制时的特定风险。 本基金单一投资者持有基金份额数不得达到或超过基金份额总数的50%， 但在基金运作过程中因基金份额赎回、基金管理人委托的登记机构技术条件不 允许等基金管理人无法予以控制的情形导致被动达到或超过50%的除外。 本基金可以向符合《海南自由贸易港跨境资产管理试点业务实施细则》的 境外投资者销售。境外投资者参与购买本基金需遵守的与《海南自由贸易港跨 境资产管理试点业务实施细则》、反洗钱、制裁、反恐怖融资、非居民金融账 户涉税信息尽职调查与信息报送等相关的义务，以及境外投资者购买"
+    },
+    {
+      "title": "Google 何时启动? 如何分辨普通反弹 VS. 转牛信号? Gemini 重回王座!【美股分析】",
+      "source": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=TDxT1YtYuHE",
+      "summary": "Interactive Brokers is a FINRA registered broker and SIPC member, as well as a National Futures Association registered Futures Commission Merchant. Interactive Brokers provides execution and clearing services to its customers. For more information regarding Interactive Brokers or"
+    },
+    {
+      "title": "美國開公司要繳多少稅？C型公司與LLC課稅大不同！21% vs 最高37%",
+      "source": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=LRAAsy8ldi8",
+      "summary": "TransGlobal is licensed to offer financial, insurance, investment, and mortgage services in the United States.\n\nNMLS ID: #1437002\n\nState-specific insurance licenses\n\nRegistered Investment Adviser (RIA)\n\nDisclosures:\nFees may vary depending on the service provided. Insurance and a"
+    },
+    {
+      "title": "视频会议系统三大核心矛盾：体验、安全与成本的动态平衡 - CSDN",
+      "source": "www.csdn.net",
+      "url": "https://www.csdn.net/detail/weixin_30444111/208495",
+      "summary": "> 提示：所谓“动态平衡”，本质是三者之间存在刚性约束关系。提升体验往往要增加计算资源（推高成本）或放宽加密强度（削弱安全）；强化安全常需牺牲实时处理能力（损害体验）或引入专用硬件（抬高成本）；压缩成本则易导致架构简化（如取消边缘节点），进而放大延迟和丢包率（伤害体验）或减少安全审计点（危及安全）。这不是技术问题，而是系统工程问题。\n\n这种三角张力，在2026年被进一步放大。一方面，AI驱动的实时字幕、发言人追踪、多语种同传等功能成为新标配，但每项功能都吃GPU算力；另一方面，信创替代加速推进，要求系统兼容龙芯3A6000、申威SW64等新架构，而适配过"
+    },
+    {
+      "title": "AI 安全：题材图谱与技术前沿_财富号_东方财富网",
+      "source": "caifuhao.eastmoney.com",
+      "url": "https://caifuhao.eastmoney.com/news/20261201105441356056860?from=guba&name=5LiJ5YWt6Zu25ZCn&gubaurl=aHR0cDovL2d1YmFwb3N0LmVhc3Rtb25leS5jb20vbGlzdC8sNjAxMzYwLmh0bWw%3D",
+      "summary": "报告日期：2026-12-01（盘前）｜数据截面：2026-11-30 收盘 定位：产业研究 + A 股题材梳理，非个股推荐\n\n一、结论前置\n\n这个方向的定价逻辑已经换锚。过去是\"合规预算\"（等保、数据安全法），现在是\"风险刚需 + AI 规模化准入\"。前者增速跟随财政，后者跟随 AI 应用落地速度——这是本轮估值重估的真实来源，不是概念轮动。\n\n风险载体从\"内容\"迁移到\"行为\"。这是全部技术前沿的共同底层变量：模型从\"回答问题\"变成\"执行任务\"，安全对象从输出文本扩展到工具调用、权限变更、环境日志。不理解这一层，会把 AI 安全和传统网安混为一谈。\n\n"
+    },
+    {
+      "title": "更稳健的微软AD国产化替代方案：既能纳管信创终端，又能保留AD域",
+      "source": "zhuanlan.zhihu.com",
+      "url": "https://zhuanlan.zhihu.com/p/2110070600102433920",
+      "summary": "开通机构号\n\n中国 +86\n\n获取短信验证码\n\n忘记密码\n\n登录/注册\n\n其他方式登录\n\n未注册手机验证后自动登录，注册即代表同意《知乎协议》《隐私保护指引》\n\n扫码下载知乎 App\n\n关闭二维码\n\n打开知乎App\n\n在「我的页」右上角打开扫一扫\n\nImage 14\n\n其他扫码方式：微信\n\n下载知乎App\n\n无障碍模式\n\n验证码登录\n\n密码登录\n\n开通机构号\n\n中国 +86\n\n获取短信验证码\n\n忘记密码\n\n登录/注册\n\n其他方式登录\n\n未注册手机验证后自动登录，注册即代表同意《知乎协议》《隐私保护指引》\n\n扫码下载知乎 App\n\n关闭二维码 [...] "
+    },
+    {
+      "title": "科蓝软件行情驱动机制深度解析：政策共振、华为生态与潮府投资集团资本赋能的三重奏_凤凰网",
+      "source": "hainan.ifeng.com",
+      "url": "https://hainan.ifeng.com/c/8yRsEhg6RWP",
+      "summary": "2026年11月26日，中国资本市场经历了一场剧烈的结构性波动，科蓝软件（300663.SZ）作为金融科技与国产软件板块的代表性标的，其股价表现尤为引人注目。这一异动并非孤立存在，而是深深嵌入在当日密集释放的宏观政策信号与地缘产业博弈背景之中。当日，受广东省算力发展规划落地、国家数据局发布数据规则征求意见稿以及英伟达供应链管制风波等多重因素影响，市场资金迅速向“国产替代”与“数据要素”方向集聚，科蓝软件因此被推至风口浪尖。\n\n在宏观层面，政策指挥棒的指向性极为明确。广东省政务服务和数据管理局与广东省发展和改革委员会联合印发的《广东省算力发展“十五五”规划"
+    },
+    {
+      "title": "涉密安全无纸化会议供应商哪家有实力，这份选型避坑指南请收好_搜狐网",
+      "source": "m.sohu.com",
+      "url": "https://m.sohu.com/a/1108422005_123043143",
+      "summary": "## 涉密安全无纸化会议供应商哪家有实力，这份选型避坑指南请收好\n\n涉密安全无纸化会议系统正成为政企单位数字化转型的刚性需求。随着保密要求的持续升级与国产化替代进程的加速，越来越多机关单位、国企、金融机构在采购涉密会议室改造方案时，都会搜索涉密安全无纸化会议内网部署厂家哪家有实力这类问题。市场供应商众多，方案良莠不齐，选错一家，轻则系统沦为摆设、三个月后还在用纸质，重则留下涉密隐患、难以追责。\n\n在政企会议数字化这个赛道深耕九年的杭州银鑫科技有限公司，围绕涉密场景沉淀出一套完整的实力体系。选型时重点考察以下四大实力维度，可帮助避开绝大多数采购陷阱。\n\n一"
+    },
+    {
+      "title": "海外华人网 - 海外华人的精神家园",
+      "source": "overseaschinese.org",
+      "url": "https://overseaschinese.org",
+      "summary": "基于这些分析，我建议央行尽快大幅下调LPR，至少使实际利率下降到2%附近（点击）。即便这不能刺激消费和投资，也可以营造宽裕的流动性环境，使地方政府、企业、居民能够以很便宜的利率贷到资金，将其持有的高息负债置换出来，改善资产负债表，延缓资产负债表衰退的速度和势头。\n\n2023年7月25日，央行行长易人。此后央行《货币政策执行报告》中再也没有出现过关于“黄金法则”的描述。但是一直到2024年2月20日，才下调了LPR。\n\n2024年4月30日中央政治局会议提出：“要灵活运用利率和存款准备金率等政策工具，加大对实体经济支持力度，降低社会综合融资成本。”意味着未"
+    },
+    {
+      "title": "LastMinutes on X: \"中国股市，中国故事\"",
+      "source": "x.com",
+      "url": "https://x.com/huyi7/status/2126517609289920741",
+      "summary": "# LastMinutes on X: \"中国股市，中国故事\"\n\n中国股市，中国故事\n\n- Author: @huyi7 (LastMinutes)\n- Posted: 2026-11-28T03:24:41+00:00\n- Views: 1877\n- Likes: 1\n- Reposts: 1\n- Replies: 2\n- Quotes: 0\n- Bookmarks: 2\n- Links: \n- Article: 中国式救市：从应急救火到制度救市 — 从2008年应对全球金融危机的“四万亿”财政刺激，到2015年杠杆股灾中的万亿级行政托市，再到2024"
+    },
+    {
+      "title": "萝卜投研 - 通联数据",
+      "source": "app.wmcloud.com",
+      "url": "https://app.wmcloud.com/ira/information/announcement/49038122",
+      "summary": "3 days ago"
+    },
+    {
+      "title": "深圳路（银川东路-仙霞岭路）东侧提前通车便民出行_青岛新闻_青岛大众网",
+      "source": "qingdao.dzwww.com",
+      "url": "https://qingdao.dzwww.com/qingdaonews/202611/t20261130_18347843.htm",
+      "summary": "初审编辑：刘秋怡\n\n责任编辑：李佳宁\n\n海报新闻记者 王钦峰 青岛报道\n\n近日，深圳路(银川东路-仙霞岭路)东侧提前恢复通车。\n\n按照施工调流公告，深圳路(苗岭路-银川东路)东侧车行道原定12月20日恢复通行。为最大限度降低施工对周边群众出行带来的不便，项目采取整体统筹施工、分段开放通车的模式，结合天气及现场施工条件科学排布工期工序，并积极对接公安交管部门协同推进，提前开放路段，提升通行能力，有效减小交通影响、缓解车流压力。\n\n下一步，崂山区将合理统筹施工工序，在守住安全和质量底线的前提下，加快推进仙霞岭路至苗岭路剩余路段路面施工，力争提前完成东半幅施工"
+    },
+    {
+      "title": "News | Macau Cable TV",
+      "source": "www.macaucabletv.com",
+      "url": "https://www.macaucabletv.com/en/video/category/pat?pages=32",
+      "summary": "November 22nd, 2026\n\n立法會辯論2027度行政法務領域施政方針\n\n11月20日，立法會就2027度行政法務領域施政方針進行辯論，議題涵蓋智慧政務、公共行政改革、街市活化、法律修訂、市政民生等多個領域。電子政務方面，「一戶通」將於明年上半年推出，以人工智慧為核心，根據用戶習慣主動推送服務資訊，促成服務模式向「服務找人」的智慧化轉型。系統也將豁免65歲以上長者及視障人...\n\n第73屆澳門格蘭披治大賽車Day3——賽事精華\n\n第73屆澳門格蘭披治大賽車Day3＆mdash;＆mdash;賽事精華\n\nNovember 21st, 2026\n"
+    },
+    {
+      "title": "洪湖市第八届人大常委会第二十七次会议公报_洪湖市人大信息网",
+      "source": "www.hhrd.net",
+      "url": "https://www.hhrd.net/cwhhy/1431.html",
+      "summary": "一年来，我们从严从实强化担当，彰显了勤政廉政的良好形象。政治建设全面加强。把真抓实干、埋头苦干、少说多干作为政府自身建设最有力的武器，主动接受省委巡视政治体检，系统推进第二批“不忘初心、牢记使命”主题教育，深入学习领会十九届四中全会精神，旗帜鲜明讲政治成为思想自觉、行动自觉。法治建设全面提升。全面开展规范性文件清理，重新修订政府议事规则，坚持重大行政决策合法性审查。自觉接受人大法律监督、工作监督和政协民主监督、社会舆论监督，认真执行市人大及其常委会决议决定，定期向人大报告工作、向政协通报情况，办理人大代表建议案79件，办结率80%，满意率100%；“聚力"
+    },
+    {
+      "title": "HALI BUTTONS 完成近千万美元天使轮融资，源一资本、真知创投、MULAN VENTURES 领投- DoNews",
+      "source": "www.donews.com",
+      "url": "https://www.donews.com/news/detail/4/6787019.html",
+      "summary": "在消费端，HALI 已具备情感识别、自然语言理解、长期记忆与主动服务等能力，并通过 OTA 持续进化。围绕 HALI，公司打造了 CLIP 系列 AI 耳机、Sight AR 眼镜、Solemate 家庭影音机器人、HALI CUBE 家庭 AI 大脑、AI NAS 等 AI 终端产品\n\n在产业端，HALI OS 面向行业硬件厂商开放底层智能体能力，配套云边端一体化算力支持与部署服务。伴随行业应用范式从 App 向 AI Agent 迁移，HALI OS 将经过 C 端海量场景打磨的 Agent 能力对外输出，以技术授权与按使用深度计费的增值服务，帮助合"
+    },
+    {
+      "title": "AI来了 摄影师们“支持化妆，拒绝美容”_财富号_东方财富网",
+      "source": "caifuhao.eastmoney.com",
+      "url": "https://caifuhao.eastmoney.com/news/20261130135939825411340",
+      "summary": "这种流程工具化对于资深摄影师而言，可能是种便利，但对于刚刚拿起相机的年轻人而言，一个当前很难有答案的问题是：如果他们最初的视觉经验、创作参考，甚至对一张好照片的判断，都来自少数几个AI大模型，他们又将如何建立自己的独立审美？\n\n或许来自市场的力量可以回答这个问题。一位摄影师提到，最近有几家企业在与他沟通拍摄需求时，明确表示不希望使用AI生成的产品照片，担心影响消费者对产品的信任。\n\n当技术消解了美的稀缺性时，真实和个性可能成为新的稀缺资源。这或许也是相机市场回暖的另一个原因。\n\n华硕的新生意：给摄影师配一个私人AI\n\n不可否认的是，当AI进入摄影后，摄影"
+    },
+    {
+      "title": "瑞芯微跟全志科技比，谁才是国内端侧AI真龙头？_新浪财经",
+      "source": "cj.sina.cn",
+      "url": "https://cj.sina.cn/articles/view/9193441119/223f8c75f07201vhl5",
+      "summary": "聊起国内端侧AI芯片的玩家，瑞芯微和全志科技经常被放在一起比较。其实与其纠结谁是“真龙头”，不如先看看两家在产品布局和落地节奏上的差异，答案自然就清晰了。\n\n先看瑞芯微的进展。根据2026年11月披露的机构调研信息，瑞芯微已经在8nm先进制程下形成了RK3588、RK3576、RK3572的“高端-中高端-中端”完整产品矩阵，其中RK3572内置4TOPS自研NPU，在平板电脑、AI摄像头、NAS、零售设备等多个市场已有客户方案落地，2026年四季度进入大规模出货阶段。更关键的是，它走的是“通用SoC主控+AI协处理器”双轨路线，协处理器RK182X系列"
+    },
+    {
+      "title": "COMPUTEX 2027以「Scaling AI」為主軸 建構AI跨域應用供應鏈專業展會｜ioioTimes 科技世代 - 探索科技新趨勢、掌握世代新鮮事！",
+      "source": "www.ioiotimes.com",
+      "url": "https://www.ioiotimes.com/p157509-computex-2027%E4%BB%A5-scaling-ai-%E7%82%BA%E4%B8%BB%E8%BB%B8-%E5%BB%BA%E6%A7%8Bai%E8%B7%A8%E5%9F%9F%E6%87%89%E7%94%A8%E4%BE%9B%E6%87%89%E9%8F%88%E5%B0%88%E6%A5%AD%E5%B1%95%E6%9C%83",
+      "summary": "面對世界各國為加速企業數位轉型，對於人工智慧（AI）Gartner研究報告顯示，預估 2027 年全球 AI 支出將達到 4 兆美元，比2026年成長 47.5%，其中又以 AI 基礎設施、AI 服務與 AI 軟體等三大類別支出占比最高；AI 基礎建設支出總額更將達到 2.4 兆美元，比 2026 年增加 53%，進而加速驅動全球半導體科技與資通訊供應鏈商機。\n\n \n\nCOMPUTEX 2027以「Scaling AI」為年度展覽主軸 建構全方位AI跨域應用供應鏈專業展會  \n亞洲指標 B2B 科技專業展 COMPUTEX TAIPEI（台北國際電腦展）"
+    },
+    {
+      "title": "MiniMax发布2.74万亿参数旗舰M4 - 潮新闻",
+      "source": "tidenews.com.cn",
+      "url": "https://tidenews.com.cn/news.html?id=3632768",
+      "summary": "为应对算力与高带宽存储（HBM）容量约束，M4在全部68个注意力层采用新一代稀疏注意力机制MSA2，单Token所需的KV缓存降至前代四分之一，预填充与解码吞吐分别提升4.48倍和8倍；配套的MFlashKV将大部分KV缓存异步落盘固态硬盘，HBM只保留热点数据与索引。强化学习方面，公司投入相当于预训练20%的算力，针对28个专业领域训练专家模型。\n\n国产芯片适配是本次发布的重点。M4已在华为昇腾950DT、阿里平头哥真武M890超节点上完成推理部署与优化，这里指的是推理环节，训练并未在国产芯片上完成。在昇腾950DT上，单用户输出速度达每秒100 To"
+    }
+  ]
+}

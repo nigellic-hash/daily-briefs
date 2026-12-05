@@ -1,0 +1,120 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "行业新闻",
+          "source": "TechCrunch：AI（RSS）",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "title": "英伟达延迟提交季报，披露内控重大缺陷",
+          "summary": "英伟达错过10-Q常规期限，CFO提交延迟申报通知，预计12月9日前提交。通知披露正调查高管关系及出口管制合规，承认内控存在重大缺陷。"
+        },
+        {
+          "tag": "模型发布",
+          "source": "Amazon Science（RSS）",
+          "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+          "title": "Amazon 发布 Chronos-3 时间序列基础模型",
+          "summary": "Chronos-3首次支持自然语言引导预测，Large版在fev-bench、GIFT-Eval和TIME三个基准排名第一，提供Tiny到Large五个尺寸。"
+        },
+        {
+          "tag": "模型发布",
+          "source": "X：通义千问 / Qwen (@Alibaba_Qwen)",
+          "url": "https://x.com/Alibaba_Qwen/status/2128689014370918506",
+          "title": "Qwen4-35B-A3B 成150B参数以下最智能模型",
+          "summary": "Artificial Analysis评测显示，该Apache 2.0开源MoE模型Intelligence Index得25分，领先同尺寸Inkling 2 Mini 5分，每任务成本$0.55。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "The Decoder：AI News（RSS）",
+          "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+          "title": "WSJ：OpenAI 年化收入500亿美元，低于内部预测近20%",
+          "summary": "据《华尔街日报》援引知情人士，OpenAI截至11月底年化收入500亿美元，与两个月前基本持平，主因GPT-6.2推出反响平淡。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "OpenAI 官网动态",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "title": "OpenAI 与加州政府达成全州合作协议",
+          "summary": "OpenAI for Government向加州州和地方政府机构开放ChatGPT Enterprise，免每用户月度平台费，用量享50%折扣，无最低席位承诺。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "监管合规",
+          "source": "finance.sina.com.cn",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatmfk9407717.shtml",
+          "title": "国元证券年内屡收罚单，投行、经纪、反洗钱均被点名",
+          "summary": "国元证券青岛营业部因未及时报送内部惩戒信息被警示；7月证监会责令改正投行业务问题；10月安徽人行处罚其未按规定开展客户尽职调查。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.csdn.net",
+          "url": "https://www.csdn.net/detail/weixin_30444111/208495",
+          "title": "视频会议系统面临体验、安全与成本三重约束",
+          "summary": "文章指出AI实时字幕等功能增加GPU算力消耗，信创替代要求兼容龙芯3A6000、申威SW64等新架构，三者存在刚性约束关系。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "hainan.ifeng.com",
+          "url": "https://hainan.ifeng.com/c/8yRsEhg6RWP",
+          "title": "科蓝软件异动背后：广东算力规划与数据规则征求意见",
+          "summary": "11月26日广东省算力发展“十五五”规划落地、国家数据局发布数据规则征求意见稿，叠加英伟达供应链管制，资金向国产替代与数据要素集聚。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "www.cnafc.org",
+          "url": "https://www.cnafc.org/cnafc/front/detail.action?id=619D600AC64C43BD8C854ED20E4689BF&tag=",
+          "title": "央行发布2026年10月金融统计数据报告",
+          "summary": "中国人民银行于12月3日发布2026年10月金融统计数据报告，报告含货币供应量余额及同比增速等数据。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "科技数码",
+          "source": "www.ioiotimes.com",
+          "url": "https://www.ioiotimes.com/p157509-computex-2027%E4%BB%A5-scaling-ai-%E7%82%BA%E4%B8%BB%E8%BB%B8-%E5%BB%BA%E6%A7%8Bai%E8%B7%A8%E5%9F%9F%E6%87%89%E7%94%A8%E4%BE%9B%E6%87%89%E9%8F%88%E5%B0%88%E6%A5%AD%E5%B1%95%E6%9C%83",
+          "title": "COMPUTEX 2027 以「Scaling AI」为主轴",
+          "summary": "Gartner报告预估2027年全球AI支出达4万亿美元，同比增长47.5%，其中AI基础设施支出2.4万亿美元，增长53%。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "cj.sina.cn",
+          "url": "https://cj.sina.cn/articles/view/9193441119/223f8c75f07201vhl5",
+          "title": "瑞芯微与全志科技端侧AI布局对比",
+          "summary": "瑞芯微已在8nm制程形成RK3588、RK3576、RK3572产品矩阵，RK3572内置4TOPS自研NPU，2026年四季度进入大规模出货。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.donews.com",
+          "url": "https://www.donews.com/news/detail/4/6787019.html",
+          "title": "HALI BUTTONS 完成近千万美元天使轮融资",
+          "summary": "源一资本、真知创投、MULAN VENTURES领投。公司已推出CLIP系列AI耳机、Sight AR眼镜、HALI CUBE家庭AI大脑等终端产品。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
