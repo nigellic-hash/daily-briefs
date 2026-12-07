@@ -1,0 +1,127 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "行业新闻",
+          "source": "OpenRouter：Announcements（RSS）",
+          "url": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+          "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+          "summary": "OpenRouter 基于真实会话对比 DeepSeek 与 Claude，10-49 轮会话中位成本 DeepSeek V4.1 Flash 为 $0.027，Claude Opus 5.5 为 $1.33，五个模型均通过全部 10 个隐藏测试。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "IT之家·人工智能",
+          "url": "https://www.ithome.com/1/037/798.htm",
+          "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+          "summary": "据路透社 12 月 6 日报道，NSA 拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "url": "https://x.com/adocomplete/status/2129687810810724826",
+          "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+          "summary": "Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "url": "https://x.com/adocomplete/status/2129653467438624817",
+          "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+          "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "监管合规",
+          "source": "caifuhao.eastmoney.com",
+          "url": "https://caifuhao.eastmoney.com/news/20261203211120849657470",
+          "title": "宁波银行被罚1793万！浙商银行918万、渝农商行600万，11月监管逻辑在变",
+          "summary": "2026年11月央行、金融监管总局、外汇管理局及证监会针对银行机构及从业人员共开出409张罚单，罚没金额合计2.22亿元，涉及受罚银行120家。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "finance.sina.com.cn",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatmfk9407717.shtml",
+          "title": "国元证券年内屡收罚单，投行、经纪、反洗钱均被点名，合规防线为何频频亮灯？",
+          "summary": "国元证券因投行业务尽职调查不充分、质控与内核把关不严格等问题被证监会责令改正；10月因未按规定开展客户尽职调查被央行安徽省分行处罚。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.cebnet.com.cn",
+          "url": "https://www.cebnet.com.cn/20261202/103007897.html",
+          "title": "中国银行业协会发布《中国银行业品牌建设与声誉风险管理报告（2026）》",
+          "summary": "报告指出银行业深化落实声誉风险管理办法，从制度架构、源头风控、舆情处置、科技赋能等多维度加强声誉风险管理，并有序推动人工智能应用赋能品牌建设。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.wgj7.com",
+          "url": "https://www.wgj7.com/cjwt/53616.html",
+          "title": "信创环境下数据防泄密合规要求有哪些？安企神逐条对应管控措施！",
+          "summary": "信创环境下数据防泄密合规核心包括数据分类分级、全流程安全管理制度、最小权限与访问控制、重要数据加密、个人信息去标识化、网络日志留存不少于六个月等六项要求。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "m.hibor.com.cn",
+          "url": "https://m.hibor.com.cn/wap_detail.aspx?id=a5ac9e276f707b690f6c58e7a8d66b94",
+          "title": "国盛证券-年度策略：守稳驭变—2027年经济与资产展望",
+          "summary": "国盛证券预计2027年延续中央加杠杆、松货币、宽财政，降准降息可期，LPR有望下调，扩内需必要性提升，社融增速有望提高。"
+        },
+        {
+          "tag": "货币政策",
+          "source": "x.com",
+          "url": "https://x.com/OneNneX/status/2129107691184529603",
+          "title": "鲁社长论「大通缩时代与老百姓对策」",
+          "summary": "文章指出贷款利率随LPR下调较快而存款利率调整较慢，近年国内商业银行净息差已降至约1.5%的历史低位，低于通常认为的合理水平约1.8%。"
+        },
+        {
+          "tag": "个人理财",
+          "source": "kuku.baidu.com",
+          "url": "https://kuku.baidu.com/landing/tscp_doc/66c53ccf92c0852bec270a29ee5d8d07",
+          "title": "存款利率进入1时代，2026年钱还存银行吗？3个现实原因分析",
+          "summary": "融360数字科技研究院数据显示，2026年7月银行整存整取3个月期平均利率为0.949%，6个月期平均利率为1.152%。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "深圳民生",
+          "source": "www.yantian.gov.cn",
+          "url": "https://www.yantian.gov.cn/cn/zwgk/ghjh/fzgh_189196/content/post_13096861.html",
+          "title": "盐田区2026年国民经济和社会发展计划",
+          "summary": "盐田区计划推进“高效办成一件事”，深化“秒批”“秒报”“免证办”等智慧政务改革，推进政务服务主动办、视频办，加大“网上办”“就近办”力度。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.ithome.com",
+          "url": "https://www.ithome.com/1/035/531.htm",
+          "title": "信创环境远程控制怎么选？向日葵、RustDesk等6款国产化远程办公与运维方案盘点",
+          "summary": "文章指出信创场景远程控制需满足私有化部署、国密算法（SM2/SM3/SM4）及操作留痕可追溯等合规要求，纯内网环境是首要门槛。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
