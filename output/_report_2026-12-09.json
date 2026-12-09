@@ -1,0 +1,134 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "模型发布",
+          "source": "Google DeepMind：Blog（RSS）",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "title": "Google DeepMind 发布图像模型 Nano Banana 3",
+          "summary": "主打精确编辑，可点击或提示词隔离单个物体编辑，将平面图拆为背景、物体、文字图层，支持透明背景与 hex 取色。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "公众号：MiniMax（稀宇科技）",
+          "url": "https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw",
+          "title": "MiniMax 发布 Agent 产品 MiniMax Code 并开源",
+          "summary": "230 个综合任务盲测得分 57.59%，与最高分 Claude Code 无显著差异，单任务 Token 减少 57.1%，加权成本降低 55.1%。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "公众号：面壁智能（MiniCPM）",
+          "url": "https://mp.weixin.qq.com/s/rIGmwMCyaZc5GLcfFw7J0g",
+          "title": "面壁端侧模型 MiniCPM5 获 CMO 2026 金牌",
+          "summary": "MiniCPM5-15B-A2.5B 在 CMO 2026 决赛限时 4.5 小时作答，以 123 分获官方金牌认定，全程完全离线完成。"
+        },
+        {
+          "tag": "论文观点",
+          "source": "Anthropic：Claude.dev 开发者博客（RSS）",
+          "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+          "title": "Anthropic 解析 Claude agent harness 反模式",
+          "summary": "总结验证仪式、冗余评审、强制子智能体分工等反模式，量化逐次工具调用评审使单票成本升约 89%。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "The Verge：AI（RSS）",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "title": "微软总裁称人类已失去对 AI 的控制并提出五步监管方案",
+          "summary": "Brad Smith 呼吁美国采取具法律约束力行动，五步计划含对最危险 AI 能力设法律限制、前沿模型政府评估、云商执行 KYC。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "监管合规",
+          "source": "www.163.com",
+          "url": "https://www.163.com/dy/article/LDLDLBSG0556CB3Q.html",
+          "title": "浙商证券因未按规定开展客户尽职调查被罚 44.6 万元",
+          "summary": "罚单案由为未按规定开展客户尽职调查，系新《金融机构客户尽职调查和客户身份资料及交易记录保存管理办法》施行首年券商再收同类罚单。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "caifuhao.eastmoney.com",
+          "url": "https://caifuhao.eastmoney.com/news/20261203211120849657470",
+          "title": "11 月银行业罚单 409 张、罚没 2.22 亿元",
+          "summary": "企业预警通统计，11 月央行、金融监管总局、外汇局及证监会针对银行机构及从业人员开出 409 张罚单，涉及受罚银行 120 家。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "news.qq.com",
+          "url": "https://news.qq.com/rain/a/20261207A02HIG00",
+          "title": "金融监管罚单案由颗粒度细化至具体业务环节",
+          "summary": "资管领域罚单案由由笼统的理财业务管理不审慎，细化至理财产品期限错配、个人投资者准入不合规等具象场景。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.cms365.cn",
+          "url": "https://www.cms365.cn/question/prdk6uj0h3je2gvgft01tdpk",
+          "title": "Confidential Container 以 TEE 实现运行时数据隔离",
+          "summary": "通过容器抽象暴露 CPU-TEE 能力，使业务 Pod 少改造即可实现内存级加密、远程证明与密封存储，满足等保与个保法要求。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "www.ncsti.gov.cn",
+          "url": "https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202612/t20261208_268061.html",
+          "title": "北京西城区确立“1+3+2”现代化产业体系",
+          "summary": "以金融业为核心支柱，截至 2026 年金融街集聚金融机构 1900 余家，金融资产规模超 150 万亿元，约占全国三分之一。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "www.cnafc.org",
+          "url": "https://www.cnafc.org/cnafc/front/detail.action?id=619D600AC64C43BD8C854ED20E4689BF&tag=",
+          "title": "央行发布 2026 年 10 月金融统计数据报告",
+          "summary": "中国人民银行发布 2026 年 10 月金融统计数据报告，素材页面列出 2024 年各月余额与同比增速数据。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "深圳民生",
+          "source": "www.smartcity.team",
+          "url": "https://www.smartcity.team/policies/shujuyaosu/%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE%E5%BC%80%E6%94%BE%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%9A%E4%BB%A5%E6%B3%95%E6%B2%BB%E6%96%B9%E5%BC%8F%E5%BB%BA%E7%AB%8B%E5%85%AC",
+          "title": "深圳公共数据开放管理办法共 8 章 75 条",
+          "summary": "依托城市大数据中心建设统一市开放平台，推动建设公共数据开发利用实验室，鼓励 AI 企业利用公共数据开发大模型。"
+        },
+        {
+          "tag": "深圳民生",
+          "source": "m.weather.com.cn",
+          "url": "https://m.weather.com.cn/mweather15d/101280601.shtml",
+          "title": "深圳 12 月 9 日小雨",
+          "summary": "中国天气网 15 天预报显示，深圳 12 月 9 日小雨，12 月 12 日小雨转多云，12 月 13 日阴转雨。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.163.com",
+          "url": "https://www.163.com/dy/article/LDKAB2VV05199NPP.html",
+          "title": "绿联科技发布本地 AI 中枢 HomeAgent",
+          "summary": "于柏林 IFA 展期间发布本地 AI 中枢 HomeAgent，摄像头、智能相框和智能音箱等产品同步亮相。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "ai_items": [
+    {
+      "title": "面壁智能 MiniCPM5-15B-A2.5B 以 123 分获 CMO 2026 金牌，分享端侧高阶推理实践",
+      "source": "公众号：面壁智能（MiniCPM）",
+      "url": "https://mp.weixin.qq.com/s/rIGmwMCyaZc5GLcfFw7J0g",
+      "summary": "面壁智能宣布端侧模型 MiniCPM5-15B-A2.5B 在 CMO 2026 决赛中与人类选手同场限时 4.5 小时作答，以 123 分（满分 126 分）获官方金牌认定，此前 IMO 2026 自测取得 32 分、超过 29 分金牌线，全程完全离线完成。"
+    },
+    {
+      "title": "Anthropic 员工演示 Claude artifact 连接应用的使用方式与权限控制",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2130461710423392506",
+      "summary": "Anthropic 开发者关系员工 Ado 演示 Claude artifact 如何连接外部应用：首次使用时 Claude 会列出将调用的应用和工具并请求批准，可单独关闭某个工具，让看板只能读 Asana 而不能修改，自定义 connector 也支持。"
+    },
+    {
+      "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token",
+      "source": "OpenRouter：Announcements（RSS）",
+      "url": "https://openrouter.ai/blog/insights/what-are-claude-skills/",
+      "summary": "OpenRouter 用 20 个技能库在 Claude Sonnet 5.5、GPT-6 Luna 和 DeepSeek V4.1 Flash 上测试 Claude Skills 的按需加载机制，180 次运行中按需加载比把全部技能放进 system prompt 减少 91% 到 94% 输入 token。"
+    },
+    {
+      "title": "实测Nano Banana 3：长板极长的偏科生图模型",
+      "source": "公众号：数字生命卡兹克",
+      "url": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw",
+      "summary": "作者实测Google发布的Nano Banana 3生图模型，认为其长板极长，新增图层拆分、透明通道PNG直出、精准编辑、HEX色号、SVG直出和8K超分（API一次0.34美金）等能力，但生图质量几乎没有提升。作者指出该模型基模仍是Gemini 3.6 Flash而非Gemini 4，并给出图层拆分通用提示词模板和编辑时明确不改内容的技巧。"
+    },
+    {
+      "title": "MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源",
+      "source": "公众号：MiniMax（稀宇科技）",
+      "url": "https://mp.weixin.qq.com/s/0L9RHlKzCfA6CMpDa7LLLw",
+      "summary": "MiniMax 发布 Agent 产品 MiniMax Code，在覆盖软件工程、终端、浏览器与桌面操作、深度检索的 230 个综合任务上盲测 8 款主流 Harness，得分 57.59% 与最高分 Claude Code（58.18%）统计无显著差异，单任务 Token 减少 57.1%，加权成本降低 55.1%。"
+    },
+    {
+      "title": "Google DeepMind 的 Nano Banana 3 上线 Krea 平台",
+      "source": "X：Krea AI (@krea_ai)",
+      "url": "https://x.com/krea_ai/status/2130429729446797552",
+      "summary": "Krea 宣布 Google DeepMind 的 Nano Banana 3 已上线其平台。官方列出的能力包括 SOTA 级角色一致性、带可编辑文本的分层 SVG、精确 HEX 色值控制以及放大至 8K，用户现已可试用。"
+    },
+    {
+      "title": "Nano Banana 3 开始在 Google Pics 推出",
+      "source": "X：Google (@Google)",
+      "url": "https://x.com/Google/status/2130408856610054484",
+      "summary": "Google 宣布 Nano Banana 3 开始在 Google Pics 中推出。新能力包括将图像拆分为图层、一键移除或替换物体、混合参考图，以及从 Inspiration Gallery 中混搭创意，画面细节更清晰。"
+    },
+    {
+      "title": "Dario Amodei 回应加州 AI 安全法案并给出初步看法",
+      "source": "X：Dario Amodei (@DarioAmodei)",
+      "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+      "summary": "Dario Amodei 表示本周开始出现州级 AI 安全法案，加州公布了 ASSURE Act 和 Keep Human Control of AI Act 等法案，Anthropic 尚未表态但大体乐见其成。"
+    },
+    {
+      "title": "OpenAI 用 Codex 协助发现并追踪 Windows .NET Framework 漏洞，Microsoft 已修复",
+      "source": "X：OpenAI (@OpenAI)",
+      "url": "https://x.com/OpenAI/status/2130429982266843333",
+      "summary": "OpenAI 宣布 Microsoft 已修复 @SLCyberSec 用 Codex 和 Daybreak 模型发现的 Windows .NET Framework 严重漏洞，OpenAI 协调了响应。"
+    },
+    {
+      "title": "Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一",
+      "source": "X：Higgsfield AI (@higgsfield)",
+      "url": "https://x.com/higgsfield/status/2130399455560253758",
+      "summary": "Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一。分数 1067（±16），胜率 57.4%，比 Nano Banana 2.1 高 47 分，在 Prompt Following、Reference Match 和 Physics 分项均排第一。榜单基于盲测投票排名，作者仍在投票中，排名可能变动。"
+    },
+    {
+      "title": "NVIDIA 详解如何在 Vera Rubin 和 Blackwell 上高吞吐部署 Amazon Ergo 编码智能体",
+      "source": "NVIDIA Technical Blog：Agentic AI / Generative AI",
+      "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+      "summary": "NVIDIA 工程师与 RadixArk、SGLang 团队合作为 Amazon Ergo（1.1T 总参数、55B 激活、1M 上下文的开放权重编码模型）优化推理软件，覆盖投机解码、MegaMoE 跨 GPU 专家通信和分层 KV 缓存复用。"
+    },
+    {
+      "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+      "source": "Anthropic：Claude.dev 开发者博客（RSS）",
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "summary": "Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量从 3,099 升至 38,876）、Claude Code 和 Claude 应用 PR 约每 45 天翻倍后，代码审查体系如何跟上。"
+    },
+    {
+      "title": "微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案",
+      "source": "The Verge：AI（RSS）",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "summary": "微软总裁 Brad Smith 在华盛顿活动上警告称人类已集体失去对所创造 AI 的控制，并呼吁美国采取更大胆、具法律约束力的行动。微软同时提出五步计划，包括对最危险 AI 能力设定法律限制、对前沿模型进行政府评估、要求云服务商执行 KYC 标准、建设 AI 事件响应能力及加强国际合作。他还批评以对华竞争为由反对监管的说法，称网络攻击频率在下半年几乎翻倍。"
+    },
+    {
+      "title": "Anthropic 宣布 Claude Tag 在 Slack 正式可用",
+      "source": "Claude：Blog（网页）",
+      "url": "https://claude.com/blog/claude-tag-generally-available-in-slack",
+      "summary": "Anthropic 宣布 Claude Tag 在 Slack 正式可用，用户可在频道和群聊中 @Claude 交付工作。"
+    },
+    {
+      "title": "研究者用 Claude 在公开望远镜档案中发现新的矮行星候选体",
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "summary": "作者向 Claude Fable 5.2 提出寻找 Planet 9 的提示词，不到五小时，Claude 自行编写 shift and stack 软件并在 TESS 公开档案中发现一个明亮的新矮行星候选体，估计直径 700–900 公里，约为冥王星的三分之一，排名已知矮行星及候选体第 20 位左右。"
+    },
+    {
+      "title": "Nano Banana 3 上线 fal 平台",
+      "source": "X：fal (@fal)",
+      "url": "https://x.com/fal/status/2130367462692512030",
+      "summary": "fal 宣布 Nano Banana 3 已上线。新模型为图像生成与编辑带来更强的创意控制，支持 SVG 可编辑图层、透明背景、多轮一致编辑、精确的颜色与字体控制以及自适应场景效果，用户可逐步细化而无需从头重做。"
+    },
+    {
+      "title": "Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题",
+      "source": "Ed Zitron 长文 / Where’s Your Ed At（RSS）",
+      "url": "https://www.wheresyoured.at/the-great-siliconspiracy/",
+      "summary": "Ed Zitron 发表长文，基于 NVIDIA 提交的 12b-25 延迟申报文件，分析其 10-Q 延迟披露所涉及的财务报告内部控制重大缺陷及潜在出口管制违规问题，并讨论相关芯片流向与公司治理争议。"
+    },
+    {
+      "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+      "source": "Anthropic：Claude.dev 开发者博客（RSS）",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "summary": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。"
+    },
+    {
+      "title": "Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验",
+      "source": "X：Gemini (@GeminiApp)",
+      "url": "https://x.com/GeminiApp/status/2130358851186958754",
+      "summary": "Google Gemini 官方宣布 Nano Banana 3 当日起在 Gemini 应用中逐步推出，同时带来重新设计的图像创作与编辑体验。推文附有新功能列表，但正文未列出具体功能细节。"
+    },
+    {
+      "title": "Anthropic 推出开放标准 Workload Authorization Grant，让 Agent 以独立身份安全访问系统",
+      "source": "Claude：Blog（网页）",
+      "url": "https://claude.com/blog/workload-authorization-grant",
+      "summary": "Anthropic 发布对开放标准 Workload Authorization Grant（WAG）的支持，该标准基于 OAuth，让每个 Agent 拥有可追溯的短期凭证和按权限限定的访问，无需共享 API key。"
+    },
+    {
+      "title": "World Labs 发布 Atlas 技术报告：用自回归视角合成统一 3D 重建与生成",
+      "source": "World Labs 官方博客",
+      "url": "https://worldlabs.ai/blog/atlas-paper",
+      "summary": "World Labs 发布 Atlas 技术报告，Atlas 是一个 14B 参数的自回归扩散模型，通过视角合成统一 3D 重建与生成，逐帧生成并以所有先前帧为条件，原生上下文为 128 帧、1280×720。"
+    },
+    {
+      "title": "Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑",
+      "source": "X：Gemini (@GeminiApp)",
+      "url": "https://x.com/GeminiApp/status/2130359372874432595",
+      "summary": "Google Gemini 宣布图像生成功能更新，支持多种宽高比、透明背景、更清晰的文字、更强的角色一致性，以及不产生场景漂移的多轮编辑。Google AI Pro 和 Ultra 订阅用户可使用最高 2K 分辨率。"
+    },
+    {
+      "title": "Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2130352617612247227",
+      "summary": "Anthropic 开发者关系团队成员介绍 Claude Code 的 worktree 隔离用法：claude --worktree {name} 给会话独立的文件夹和分支。"
+    },
+    {
+      "title": "Anthropic 更新 Usage Policy 并扩展密码分析网络安全防护",
+      "source": "Claude 应用发布说明",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "summary": "Anthropic 于 12 月 8 日宣布扩展网络安全防护并更新 Usage Policy，禁止使用 Claude 开发破解广泛使用密码学的新方法或求解其依赖的数学问题。"
+    },
+    {
+      "title": "Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools",
+      "source": "Google Blog：AI（RSS）",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+      "summary": "Google 宣布 Nano Banana 3 上线 Google Flow，同时推出新图像编辑器和 8 个 Flow Tools。新模型支持多轮一致性、最多 14 张参考图、原生透明 PNG 与 1K/2K 生成并放大至 8K，以及主体、背景、文字的图层分离。"
+    },
+    {
+      "title": "Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑",
+      "source": "Google Blog：AI（RSS）",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "summary": "Google 宣布 Nano Banana 3 在 Google Search 全球上线，定位为其迄今最精准的图像模型。改进包括指令遵循、角色一致性和现实世界知识，并支持透明背景。用户可直接让 Search 创建图像，也可通过搜索框加号菜单或 AI Mode 上传图片编辑，或在 Google Lens 中选择 Create 选项。"
+    },
+    {
+      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+      "source": "Google DeepMind：Blog（RSS）",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "summary": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。"
+    },
+    {
+      "title": "Gemini API 发布 gemini-nano-banana-3 正式版并宣布 Lyria RealTime 下线",
+      "source": "Gemini API：更新日志（网页）",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026",
+      "summary": "Gemini API 于 12 月 8 日的更新日志宣布 Gemini Nano Banana 3（gemini-nano-banana-3）在付费档正式可用，支持透明 RGBA PNG、3 到 6 层分层、对象分割、密集视觉感知图、2K/4K/8K 上采样、分层 SVG 生成、掩码编辑，以及最高 8K 输出和可配置 thinking。"
+    },
+    {
+      "title": "AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5",
+      "source": "英国 AI Security Institute：Blog（网页）",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "summary": "英国 AI Security Institute 在三个新增网络靶场评测开源权重模型 Kimi K3.1 Pro，发现其表现与 2026 年 6 月发布的闭源模型 Claude Mythos 5 相当。"
+    },
+    {
+      "title": "Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半",
+      "source": "Meta AI：Research Blog（网页）",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "summary": "Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。"
+    }
+  ],
+  "searched_items": [
+    {
+      "title": "长城证券股份有限公司 2026 年面向专业投资者公开发行",
+      "source": "www.lhratings.com",
+      "url": "https://www.lhratings.com/uploads/file/20261208/g544832936a_202612081349086b179a5443a89.pdf",
+      "summary": "# 声 明\n|同业比较||（截至 2025 年末/2025 年）||||||||||\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 主要指标 | 信用等级 | 净资本（亿元） |  | 净资产收益率（% ） | 盈利稳定性（% | ） | 流动性覆盖率（% ） | 净稳定资金率（% ） | 风险覆盖率 （ % | ） | 资本杠杆率 （ % ） |\n| 长城证券 | AAA | 273.53 |  | 7.48 | 25.16 |  | 321.05 | 194.73 | 356.45 |  | "
+    },
+    {
+      "title": "北京市西城区招商载体与投资资源一览",
+      "source": "www.ncsti.gov.cn",
+      "url": "https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202612/t20261208_268061.html",
+      "summary": "02“1+3+2” 现代化产业体系\n\n西城区官方确立“1+3+2”现代化产业体系框架，以金融业为核心支柱，三大新质赛道为突破，两大融合方向为支撑，构建符合核心区定位的高质量产业体系。\n\n1个主导支柱：金融业以服务保障国家金融管理中心为根本，巩固银行、保险、证券、基金、信托全业态优势，推进资管高地建设，完善以北交所为核心的资本市场生态圈。截至2026年，金融街集聚各类金融机构1900余家，金融资产规模超150万亿元，约占全国三分之一；驻区资管机构管理规模超21万亿元，占全市一半左右、占全国八分之一，金融业增加值、税收贡献均居全市首位，是区域经济的核心压舱石"
+    },
+    {
+      "title": "2026年10月金融统计数据报告",
+      "source": "www.cnafc.org",
+      "url": "https://www.cnafc.org/cnafc/front/detail.action?id=619D600AC64C43BD8C854ED20E4689BF&tag=",
+      "summary": "时间：2026-12-03\n\n来源：中国人民银行\n\n作者：中国人民银行\n\n浏览量：199 [...] 字号： \\[ 大 ] \\[ 中 ] \\[ 小 ]\n|  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|\n| 2024年1月 | 2024年2月 | 2024年3月 | 2024年4月 | 2024年5月 | 2024年6月 |  |\n| 余额（亿元） | 1120120 | 1093158 | 1117433 | 1075084 | 1064391 | 1089170 |\n| 同比增速 | 3.3% |"
+    },
+    {
+      "title": "浙商证券的年终罚单|私募|平安证券|海通证券_网易订阅",
+      "source": "www.163.com",
+      "url": "https://www.163.com/dy/article/LDLDLBSG0556CB3Q.html",
+      "summary": "文 | 金透社严岔\n\n图 | 微摄\n\n44.6万元，放在浙商证券2026年上半年57.03亿元营业收入里，占比不到万分之一。但这张罚单值得认真看，原因不在金额，在于违法类型只有一条，干净利落：未按照规定开展客户尽职调查。\n\n2026年1月1日，新的《金融机构客户尽职调查和客户身份资料及交易记录保存管理办法》正式施行；1月20日，《金融机构客户受益所有人识别管理办法》跟进落地，核心要求只有一句话：穿透到屏幕背后的那个自然人。浙商证券的这张罚单，是这套新规落地第一年里，券商行业收到的又一张“尽职调查不合格”通知单。问题不在于“有没有做”，在于做得够不够深。\n"
+    },
+    {
+      "title": "金融监管“长牙带刺”：大额罚单密集、禁业高频、跨期追责_腾讯新闻",
+      "source": "news.qq.com",
+      "url": "https://news.qq.com/rain/a/20261207A02HIG00",
+      "summary": "资管领域罚单的案由变化亦十分明显。原先笼统的“理财业务管理不审慎”案由，逐步细化至“理财产品期限错配”“个人投资者准入不合规”等具象场景。这与银行、保险的执法范式转变一脉相承。事实上，对比银行信贷、保险销售这类业务逻辑相对直白的品类，资管业务天然具备复杂属性，产品多层嵌套、参与主体多元。在此背景下，案由表述与执法标准走向精细化，显得尤为必要。\n\n案由颗粒度细化，反映监管执法水平正稳步提升——不再停留于大而化之的表层违规结论，而是下沉至业务流程中的具体环节开展核查与责任认定，是执法穿透力提升的直观显现；与此同时，执法能力的提升也反哺行业合规生态。更理想的监"
+    },
+    {
+      "title": "宁波银行被罚1793万！浙商银行918万、渝农商行600万，11月监管逻辑在变_财富号_东方财富网",
+      "source": "caifuhao.eastmoney.com",
+      "url": "https://caifuhao.eastmoney.com/news/20261203211120849657470",
+      "summary": "撰文|蜜姐\n\n这是@闺蜜财经的第1875篇原创\n\n图片来源|AI自动生成\n\n2026年11月，银行业迎来一轮处罚高峰。\n\n企业预警通统计数据显示，当月央行、金融监管总局、外汇管理局及证监会针对银行机构及从业人员共开出409张罚单，罚没金额合计2.22亿元，涉及受罚银行120家。\n\n相比10月的216张罚单、1.37亿元罚金，罚单数量环比增长89.35%，罚没金额环比增加62.04%，两项指标同步大幅抬升。\n\n蜜姐注意到，量价齐升的背后，是监管重心的迁移。\n\n01\n\n先看整体。根据企业预警通的报告，11月银行收到的罚单增量主要来自大额化与新领域两个方向。\n"
+    },
+    {
+      "title": "招商远见回报3年定期开放混合型证券投资基金更新的招募说明书（二零二六年第一号）",
+      "source": "static.cmfchina.com",
+      "url": "https://static.cmfchina.com/fundarticle/20261203/20027476601699.pdf",
+      "summary": "# 招商远见回报 3 年定期开放混合型证券投资 基金更新的招募说明书（二零二六年第一号）\n## §1 绪言\n||§2 释义|\n|---|---|\n| 订 | 15、中国证监会：指中国证券监督管理委员会 16、银行业监督管理机构：指中国人民银行和/或国家金融监督管理总局 |"
+    },
+    {
+      "title": "利用Confidential Container（TEE）实现运行时数据隔离 - 问题详情 - 创脉思 | 专业面试题库网站",
+      "source": "www.cms365.cn",
+      "url": "https://www.cms365.cn/question/prdk6uj0h3je2gvgft01tdpk",
+      "summary": "# 解读\n## 利用Confidential Container（TEE）实现运行时数据隔离\n\n在国内金融、政务、运营商等对数据主权与合规极度敏感的场景里，“运行时数据隔离”已不仅是安全加分项，而是等保 2.0、关基、个人信息保护法下的刚性要求。Confidential Container（简称 CC）把 CPU-TEE（Intel TDX、AMD SEV-SNP、海光 CSV、鲲鹏 KAE 等）能力通过容器抽象暴露给云原生调度层，目标是让业务 Pod 在“零改造”或“少改造”的前提下，实现内存级加密、远程证明、密封存储，从而把“用后即焚”的运行时数据与"
+    },
+    {
+      "title": "从信创底座到智算中心：联想政府、金融、能源基础设施规划路径-联想知识库",
+      "source": "www.lenovo.com.cn",
+      "url": "https://www.lenovo.com.cn/wiki/article-51199.html",
+      "summary": "# 从信创底座到智算中心：联想政府、金融、能源基础设施规划路径\n政府、金融、能源作为国民经济的关键行业，其基础设施规划已从单纯的设备采购，转向信创替代、算力供给与数据安全三重约束叠加的阶段。基于联想全栈信创与算力产品体系，三大行业的规划可拆解为四步：厘清业务与合规诉求、匹配产品组合、完成配置与信创验证、进入长周期运维。其中，借助联想乐享AI智能体完成选型查询与方案对比，是配置验证阶段的关键一步。 [...] \n\n# 三大行业的差异化诉求\n三大行业对基础设施的要求并非同一套模板，差异首先体现在合规边界与业务连续性上，并由此决定产品选型的优先级。\n| 行业 "
+    },
+    {
+      "title": "信创环境怎么适配？电子会计档案选型核验哪几项 - 合思",
+      "source": "www.hosecloud.com",
+      "url": "https://www.hosecloud.com/news/744.html",
+      "summary": "信创适配必须按能力项逐条核验并留存证据，口头承诺兼容在验收时无法采信。本篇把适配拆成六项能力：芯片与服务器架构、操作系统与数据库、中间件与浏览器、版式文件与 OFD、密码算法与电子签名、终端与外设。每一项给出核验方法、证据要求与常见不通过原因，再讲适配清单、测试环境、四类用例、性能压测与适配报告四步落地，附五种路径对比、成本周期、与费控和 ERP 的分工，以及十六项验收清单和十二条常见问题。\n\n本节给出结论：信创适配已经从加分项变成准入项，原因不在口号，而在采购流程把国产环境写进了技术标底。方案里没有国产服务器与操作系统的适配说明，很多项目连初审都过不去"
+    },
+    {
+      "title": "2026年大中型企业电商系统选型新标准—远丰软件|运维|源码|中间件|高吞吐量内核_网易订阅",
+      "source": "www.163.com",
+      "url": "https://www.163.com/dy/article/LDGL2U190553CSVD.html",
+      "summary": "一、写在前面：2026年，选型标准需要换一个坐标轴\n\n过去十年，大中型企业选电商系统的标准相当统一，就是数模块。商品中心、订单中心、促销引擎、会员体系、支付对账、数据看板，谁的清单长、谁报价低、谁承诺的实施周期短，谁就更容易过评审。这套方法在2026年已经不够用了。\n\n原因不在技术迭代快，而在电商系统的位置变了。它过去是卖货渠道，现在是经营底座，会员资产、交易流水、渠道分账、库存协同、售后履约全都压在同一套系统上。系统要换，代价不是一笔项目预算，而是几个月的业务停摆。买错系统的成本，第一次高于买贵系统的成本。\n\n第二个变化是合规。数据安全法、个人信息保护"
+    },
+    {
+      "title": "大厂“模型自由”终结：一场用组织换数据的静默交易-钛媒体官方网站",
+      "source": "www.tmtpost.com",
+      "url": "https://www.tmtpost.com/8225051.html",
+      "summary": "外界很容易把这一系列动作简单解读为“国产大模型崛起、国产替代再下一城”。但这只是表层叙事。把三家大厂的政策放在一起审视，背后是一场更深层的身份切换：AI正在从员工可以自由选择的个人生产工具，升级为大厂的组织级基础设施。大厂用组织管理权限，换取真实业务场景下的高质量反馈数据；大模型产业的竞争规则，也由此从C端流量、通用榜单跑分，转向企业内部工作流的渗透率比拼。\n\n## 一、企业算的从来不是单一的技术账，而是三笔账叠加之后的综合选择\n\n安全账是最刚性的底线，和模型能力好坏无关。AI Coding的运行逻辑是“以数据换取智能”，工具想要完成代码补全、文档生成，"
+    },
+    {
+      "title": "海外华人网 - 海外华人的精神家园",
+      "source": "overseaschinese.org",
+      "url": "https://overseaschinese.org",
+      "summary": "# 全球价值投资与时代\n2019年之后的这五年里，无论是中国还是全球，都发生了很多变化，给投资人带来了很多困惑。价值投资无论在什么地方，都与所处的时代密切相关，这是不可避免的。虽然价值投资总体来说强调的是自下而上的基本面分析，但我们投资的公司是处在特定的时代中，或多或少会受到很多宏观因素的影响。我们无法回避我们生活的时代。借今天这个机会，我和大家分享一些我个人的看法。\n\n过去几年，因为经济出现了一些问题，我们实施了一些主要集中在供给侧的经济政策。然而当前的问题主要出在需求侧，这也导致了通缩现象的出现。国内流行 “卷”这个词，实际上指的是在通缩环境下的极度"
+    },
+    {
+      "title": "OneX on X: \"鲁社长论「大通缩时代与老百姓对策」《不求暴富先求不倒，三十年L型长周期里，普通人生存与防守指南》\"",
+      "source": "x.com",
+      "url": "https://x.com/OneNneX/status/2129107691184529603",
+      "summary": "# OneX on X: \"鲁社长论「大通缩时代与老百姓对策」《不求暴富先求不倒，三十年L型长周期里，普通人生存与防守指南》\"\n- Author: @OneNneX (OneX)\n- Posted: 2026-12-05T06:56:45+00:00\n- Views: 521193\n- Likes: 1221\n- Reposts: 268\n- Replies: 18\n- Quotes: 13\n- Bookmarks: 2298\n- Links: \n- Article: 鲁社长论「大通缩时代与老百姓对策」《不求暴富先求不倒，三十年L型长周期里，普通人生存与"
+    },
+    {
+      "title": "萝卜投研 - 通联数据",
+      "source": "app.wmcloud.com",
+      "url": "https://app.wmcloud.com/ira/information/announcement/49080519",
+      "summary": "4 days ago"
+    },
+    {
+      "title": "Untitled",
+      "source": "static.k.sohu.com",
+      "url": "https://static.k.sohu.com/static/finance/pc/fund/canvas.html?biz_code=cn_581090",
+      "summary": "20698⑤1.00; 7248④1.00; 6700③1.00; 9881②1.00; 7320①0.99. 139①0.99; 4362②0.99; 4974③0.99; 8319④0.99; 9536⑤0.99. 15:000.9911; 14:560.994"
+    },
+    {
+      "title": "【深圳天气预报15天_深圳天气预报15天查询】-中国天气网",
+      "source": "m.weather.com.cn",
+      "url": "https://m.weather.com.cn/mweather15d/101280601.shtml",
+      "summary": "8~15天天气预报，是集合多家全球数值天气预报模式客观预报产品加工而成，未经预报员主观订正，反映未来一段时间内天气变化趋势，具有一定的不确定性，供公众参考，欲知更加准确的天气预报需随时关注短期天气预报和最新预报信息更新。\n\n今天\n\n12/06\n\n多云\n\n无持续风向&lt;3级\n\n无持续风向&lt;3级\n\n周一\n\n12/07\n\n周二\n\n12/08\n\n多云转小雨\n\n周三\n\n12/09\n\n小雨\n\n周四\n\n12/10\n\n周五\n\n12/11\n\n周六\n\n12/12\n\n小雨转多云\n\n周日\n\n12/13\n\n阴转雨\n\n东北风&lt;3级\n\n东北风&lt;3级\n\n12/14"
+    },
+    {
+      "title": "深圳市公共数据开放管理办法：以法治方式建立公共数据开放利用责任制，8章75条，依托城市大数据中心建设统一的市开放平台，推动建设公共数据开发利用实验室 – 智慧城市行业分析",
+      "source": "www.smartcity.team",
+      "url": "https://www.smartcity.team/policies/shujuyaosu/%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE%E5%BC%80%E6%94%BE%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95%EF%BC%9A%E4%BB%A5%E6%B3%95%E6%B2%BB%E6%96%B9%E5%BC%8F%E5%BB%BA%E7%AB%8B%E5%85%AC",
+      "summary": "以语料供给夯实数据底座。搭建可信数据空间，构建“业务数据—开放数据—高质量数据集—人工智能语料”的转化链条，明确鼓励和支持人工智能企业利用公共数据开展政务服务、公共服务和社会治理领域的大模型开发、训练和应用。推动政务、交通、医疗、气象等领域高质量公共数据合规流向模型训练一线，让公共数据从“沉睡的档案”变为“可训的语料”。\n\n以成果验证促进应用推广。建立公共数据开发利用实验室，为数据利用主体提供数据空间、计算资源等开发环境，建立开放数据利用成果验证机制，为创新成果在智慧城市和数字政府应用场景中推广使用提供基础，从而降低中小科技企业创新门槛和试错成本，加速人"
+    },
+    {
+      "title": "中东部大范围雨雪持续 江南华南等地降温明显_广州日报大洋网",
+      "source": "news.dayoo.com",
+      "url": "https://news.dayoo.com/society/202612/08/140000_55031631.htm",
+      "summary": "今天（8日），我国中东部地区雨雪范围较大，降水强度将较前期有所减弱。明后天，雨雪将继续减少、减弱。同时，寒潮将影响江南、华南等地，伴随着阴雨，湿冷天气增多，公众请及时添衣，谨防感冒。\n\n中东部雨雪范围仍然较大\n\n降水强度有所减弱\n\n昨天，我国雨雪范围较大，北方多地现大到暴雪，南方部分地区雨势较强。监测显示，青海东部、甘肃东部、陕西中部、山西南部、河南中北部、山东南部、吉林东部、辽宁东部等地出现中到大雪或雨夹雪，局地暴雪；江苏西南部、安徽南部、浙江南部等地部分地区出现大到暴雨，局地大暴雨，并伴有强对流天气。\n\n今天，我国中东部地区较强降水区域有所南移，西北"
+    },
+    {
+      "title": "珠海横琴、香洲、金湾、斗门今日停课_广州日报大洋网",
+      "source": "news.dayoo.com",
+      "url": "https://news.dayoo.com/guangdong/202612/09/139996_55031935.htm",
+      "summary": "受强降雨影响，珠海市气象台于2026年12月9日06时25分发布横琴粤澳深度合作区、斗门区白蕉镇、井岸镇红色暴雨预警信号，06时05分发布香洲区红色暴雨预警信号，金湾区红旗镇、西城街道，斗门区乾务镇、白藤街道暴雨红色预警信号继续生效。\n\n横琴粤澳深度合作区、香洲区、金湾区、斗门区非全寄宿制托育机构、幼儿园、中小学校、中等职业学校、高等院校、校外培训机构全天停课。\n\n学生安全防御指引\n\n根据《珠海市台风暴雨期间停课联动工作机制》，请学生做好安全防御：\n\n1.未启程上学的学生不必到校上课，学校不得因停课对学生作迟到或旷课记录\n\n2.上学、放学途中的学生应就近"
+    },
+    {
+      "title": "滚动新闻-中国新闻网-梳理天下新闻",
+      "source": "www.chinanews.com.cn",
+      "url": "https://www.chinanews.com.cn/scroll-news/2026/1208/news.shtml",
+      "summary": "即时 时政 财经 同心 东西问 国际 社会 理论·评论 中国侨网 大湾区 文娱 体育 教育 法治 健康 生活 铸牢中华民族共同体意识 宗教 一带一路 中国—东盟商贸资讯平台 中国新闻周刊 国是直通车 创意 直播 视频 图片 专栏 各地 安徽 | 北京 | 重庆 | 福建 | 甘肃 | 贵州 | 广东 | 广西 | 海南 | 河北 | 河南 | 湖北 | 湖南 | 黑龙江 | 江苏 | 江西 | 吉林 | 辽宁 | 内蒙古 | 宁夏 | 青海 | 山东 | 山西 | 陕西 | 上海 | 四川 | 天津 | 新疆 | 兵团 | 云南 | 浙江 即时 时政 高"
+    },
+    {
+      "title": "这家消费级NAS龙头发布本地AI中枢HomeAgent， P8充电宝为新国标3C首批获证产品丨机构调研|柏林|nas|移动电源|homeagent_网易订阅",
+      "source": "www.163.com",
+      "url": "https://www.163.com/dy/article/LDKAB2VV05199NPP.html",
+      "summary": "摘要\n\n前三季度净利增超50%！这家公司持续迭代自研UGOS系统，并与腾讯WorkBuddy、vivo开展生态合作。依托在本地存储和数据管理方面的积累，公司进一步向家庭智能场景延伸，于柏林IFA展期间发布本地AI中枢HomeAgent，摄像头、智能相框和智能音箱等产品同步亮相。\n\n投资要点\n\n① 自研UGOS持续迭代 已与腾讯WorkBuddy、vivo开展生态合作\n\n② HomeAgent亮相柏林IFA 摄像头等产品同步发布\n\n③ 提前布局移动电源新国标 P8充电宝跻身行业首批获证产品\n\n绿联科技\n\n近期，开源证券、东方证券等机构调研了这家消费级NAS"
+    },
+    {
+      "title": "2026全屋智能年终大盘点：全屋AI元年，机器人干活实现了吗？_腾讯新闻",
+      "source": "news.qq.com",
+      "url": "https://news.qq.com/rain/a/20261208A0F6RG00",
+      "summary": "# 无人家务，接管人类生活\n到了IFA 2026，海信更是顺势推出了AI伴侣套系，依托V AIOS（海外版JUOS）打造，覆盖了厨房、洗护、空气与能源场景，甚至还带来了能做家务、和全屋智能家电联动的管家机器人Savvy。\n\n（图源：雷科技）\n\n而在海外市场，LG同样在今年持续强推“零劳力家庭”概念，并不断迭代家用机器人CLOiD。\n\n一言以蔽之，2026年的家电巨头们已经不再满足于造一台听话的机器，而是想方设法让你彻底忘掉控制设备这件事本身，通过高度智能化的家电+机器人，人类有望史无前例地获得真正的家务解放。\n\n## 本地中枢涌现，把AI留在家里？\n\n当"
+    },
+    {
+      "title": "绿联科技(301606.SZ)：已与 HomeAgent 同步发布摄像头、智能相框和智能音箱等产品_大风号_凤凰网",
+      "source": "feng.ifeng.com",
+      "url": "https://feng.ifeng.com/c/8yWpVDtCP3w",
+      "summary": "格隆汇12月2日丨绿联科技(301606.SZ)在投资者关系中表示，公司 AIoT 产品布局将围绕家庭用户的真实需求展开。既有NAS用户可以通过相关产品获得更丰富的使用体验，同时，公司也希望通过具有独立使用价值的产品，服务更广泛的新用户，不会以用户是否已经购买 NAS 或 HomeAgent 作为目标客群的限定条件。\n\n于今年柏林消费电子展，公司已与 HomeAgent 同步发布摄像头、智能相框和智能音箱等产品，公司希望各品类首先具备自身能够吸引用户的产品价值，再通过设备之间的协同进一步提升整体体验。\n\n开放性也将贯穿公司的产品布局。公司 NAS 已推出"
+    },
+    {
+      "title": "Steven Lai on Facebook: \"前幾天看到 40TB 磁帶新聞[1], 就讓 AI 助理幫忙整理一下 vs. HDD 的短文: ---------- 很多 NAS 玩家在資料量暴增、準備落實「3-2-1 備份原則」（三份副",
+      "source": "www.facebook.com",
+      "url": "https://www.facebook.com/groups/nas.tw/posts/10166152714528245",
+      "summary": "# Steven Lai on Facebook: \"前幾天看到 40TB 磁帶新聞, 就讓 AI 助理幫忙整理一下 vs. HDD 的短文: ---------- 很多 NAS 玩家在資料量暴增、準備落實「3-2-1 備份原則」（三份副本、兩種不…\"\n\n前幾天看到 40TB 磁帶新聞, 就讓 AI 助理幫忙整理一下 vs. HDD 的短文:\n\n很多 NAS 玩家在資料量暴增、準備落實「3-2-1 備份原則」（三份副本、兩種不同媒體、至少一份離線或異地保存）時，都會面臨買第二台 NAS 擴充硬碟、租公有雲，還是乾脆跨入磁帶機的抉擇。\n\n最近研究了一下最新"
+    },
+    {
+      "title": "人工智能机器人-AI芯片-无人机-AI云资讯AI硬件频道",
+      "source": "www.icloudnews.net",
+      "url": "https://www.icloudnews.net/list/6.html",
+      "summary": "- 三星高端化浪潮下 三星Galaxy系列手机以差异化创新回应用户需求高端化浪潮下 三星Galaxy系列手机以差异化创新回应用户需求作为全球智能手机行业的长期引领者,三星凭借深厚的技术底蕴与前瞻性的用户洞察,以Galaxy S26 Ultra、Galaxy Z Fold8 Ultra与Galaxy Z Fold8为核心的三款旗舰产品树立了差异化的产品布局,在直板全能体验、极致生产力与沉浸式内容消费三大维度上树立了全新标杆,为拥有不同需求的高端用户群体提供了个性化的移动智能体验。2026-12-02 16:09:07\n- 芯片存算一体芯片已出货数百万颗，炬"
+    }
+  ]
+}
