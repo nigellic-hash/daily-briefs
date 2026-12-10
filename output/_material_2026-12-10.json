@@ -1,0 +1,348 @@
+{
+  "ai_items": [
+    {
+      "title": "Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款",
+      "source": "X：indigo (@indigox)",
+      "url": "https://x.com/indigox/status/2130839729851756794",
+      "summary": "Nvidia在SEC最后期限前补交延迟的10-Q，披露SEC、DOJ、商务部和多个州的调查，并承认美国认定与一家未具名客户相关的出口违规合理可能，罚款可能达到重大程度。同日，Megaspeed走私案新增被告，美国国会年终国防法案写入芯片和设备出口管制条款。Nvidia CEO黄仁勋本周将出席美国众议院情报委员会的闭门听证。"
+    },
+    {
+      "title": "英伟达延迟提交10-Q，风险因素增至11项",
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "summary": "英伟达向美国证券交易委员会提交延迟的季度10-Q报告，风险因素从上季度的3项增至11项，部分措辞从潜在问题转为承认现存问题。报告披露财务内控不可再依赖、出口合规罚款可能重大、1180亿美元担保、H200对华业务计提4亿美元亏损、非上市证券约18亿美元减值，并首次警告129.3亿美元收购Hugging Face的交易可能受反开源游说影响。"
+    },
+    {
+      "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2130825320840434089",
+      "summary": "Anthropic 推出 Claude 电子表格编辑功能的 Beta 版，公式保留在单元格中可核查每个数字的来源，Claude 每次改动会以轮廓高亮并支持单独撤销。右键单元格可查看修改历史，支持 250+ 函数和 Excel、CSV、Google Sheets 导入，不含宏、VBA 或实时连接数据，面向 Pro、Max、Ultra、Team 和 Enterprise 用户开放。"
+    },
+    {
+      "title": "CMU 推出 Safety Nudges 浏览器扩展，在 ChatGPT 和 Claude 对话中实时提示潜在风险",
+      "source": "CMU：Machine Learning Blog",
+      "url": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+      "summary": "CMU 团队发布 Safety Nudges，一款 Chrome 扩展，用另一个提供商的外部 LLM 审查 ChatGPT 和 Claude 的对话，按 14 类风险（含过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险）给出上下文警告、风险等级和证据片段。"
+    },
+    {
+      "title": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同",
+      "source": "公众号：数字生命卡兹克",
+      "url": "https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g",
+      "summary": "作者开源了名为 Agent Cast 的 Skill（MIT 协议，地址 https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast），让用户在 Claude Code、Codex、Antigravity 等原有 Agent 客户端中用一句话调用其他 Agent 协同，无需切换窗口复制粘贴。"
+    },
+    {
+      "title": "Zyphra 开源 ZAYA1.5-8B-Diffusion 自投机扩散语言模型",
+      "source": "Zyphra Research（网页）",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "summary": "Zyphra 发布开源模型 ZAYA1.5-8B-Diffusion（8.8B 总参数、1.3B 激活），同一组权重在单次前向中用 masked diffusion 起草 token 块并自回归验证，输出分布与自回归解码一致，解码最快提速 2.1 倍。"
+    },
+    {
+      "title": "OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型",
+      "source": "X：OpenClaw (@openclaw)",
+      "url": "https://x.com/openclaw/status/2130793311766233305",
+      "summary": "OpenClaw 宣布 12.6+ 版本正式支持在产品内直接使用 Google AI Ultra 订阅，并获得 GoogleDeepMind 官方支持。用户可直接用 Gemini 4 模型，无需 API key，目前以 pilot 形式提供，采用独立用量额度，只需 Sign in with Google 登录。"
+    },
+    {
+      "title": "Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4",
+      "source": "Google Blog：AI（RSS）",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "summary": "Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。"
+    },
+    {
+      "title": "Midjourney 向往期订阅用户发放 25 张免费图片额度以体验 V9 模型",
+      "source": "X：Midjourney (@midjourney)",
+      "url": "https://x.com/midjourney/status/2130785527070949681",
+      "summary": "Midjourney 宣布曾订阅但当前未付费的用户可直接登录，免费获得 25 张图片额度，试用其最新 V9 图像模型。其引用内容介绍 V9 带来 live-image 预览（输入时实时呈现）、4K 放大器、新编辑模型、更好的排版以及支持更长复杂提示词的 thinking mode。"
+    },
+    {
+      "title": "AI 加密恐慌解读：公钥密码学为何可能被 AI 攻破",
+      "source": "Timothy B. Lee：Understanding AI（RSS）",
+      "url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
+      "summary": "Understanding AI 撰文解释近期 AI 与加密相关的风波：Anthropic 公布针对 ML-KEM 的理论攻击，NSA 随后建议加速向后量子密码过渡，Cloudflare CEO 称事情重大但不能透露细节。"
+    },
+    {
+      "title": "Black Forest Labs 发布 FLUX 3.1 Video 参考图生视频模型",
+      "source": "Black Forest Labs：Blog（网页）",
+      "url": "https://bfl.ai/blog/flux-3-1-video",
+      "summary": "Black Forest Labs 发布 FLUX 3.1 Video，可在一次请求中组合图片、视频片段和音频生成带声音的视频，并保持角色与产品在镜头间的一致性。"
+    },
+    {
+      "title": "OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告",
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "summary": "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。"
+    },
+    {
+      "title": "Anthropic 在 Messages API 推出异步工具，Claude 等待工具时可持续工作",
+      "source": "Claude：Blog（网页）",
+      "url": "https://claude.com/blog/async-tools",
+      "summary": "Anthropic 发布异步工具（async tools），在 Messages API 正式可用，Claude Managed Agents（公测）中也支持。"
+    },
+    {
+      "title": "Cloudflare 开源新版 security-audit-skill：10 个已知漏洞盲测找到 7 个",
+      "source": "Cloudflare AI 博客",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "summary": "Cloudflare 开源新版 security-audit-skill，把审计编排从提示词改为代码 harness，无需专用安全模型即可运行。盲测 10 个自家已修复漏洞找到 7 个，每次全量审计成本约 $15 到 $100，同代码两次运行一致率约 90%，高于所测开源工具的约 50%。"
+    },
+    {
+      "title": "Midjourney 发布 V9 图像模型，新增 4K 放大、实时预览与 thinking mode",
+      "source": "X：Midjourney (@midjourney)",
+      "url": "https://x.com/midjourney/status/2130759354194518145",
+      "summary": "Midjourney 发布 V9 图像模型，主打更细腻、更细节的生成效果。新功能包括输入时的实时图像预览、4K 放大器、新的编辑模型、更好的排版文字，以及面向更长更复杂提示词的 thinking mode。"
+    },
+    {
+      "title": "Thinking Machines Lab 推出 Tinker Serving 公测",
+      "source": "Thinking Machines Lab：News（网页）",
+      "url": "https://thinkingmachines.ai/news/tinker-serving/",
+      "summary": "Thinking Machines Lab 于 12 月 9 日推出 Tinker Serving 公测，Tinker 用户可在同一平台把自定义模型从训练直接上线为生产 API，无需导出权重或自行管理部署，无需排队、使用现有 API key 即可。"
+    },
+    {
+      "title": "Anthropic 发布 Claude artifacts 应用商店 Explore",
+      "source": "Claude：Blog（网页）",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "summary": "Anthropic 推出 Claude artifacts 应用商店 Explore，同事用 Claude 做的仪表盘、计算器等工件可在 Explore 页面使用或通过 Make your own 复制修改，无需写代码。"
+    },
+    {
+      "title": "Anthropic 推出 Claude Code 云端定时任务，支持定时、GitHub 事件和 /fire API 触发",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2130721797083664851",
+      "summary": "Anthropic 开发者关系员工 Ado Kukic 介绍 Claude Code 云端定时任务（前称 routine）：保存的提示词、仓库、环境和连接器可按计划、GitHub 事件或带 bearer token 的 /fire API 端点触发。"
+    },
+    {
+      "title": "Anthropic 研究多智能体系统的政治经济学治理：五类集体失败与制度性修复实验",
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "summary": "Anthropic 研究团队借用政治经济学框架分析内部多智能体系统中的五类集体失败，其中四类在内部真实观察到，并用受控实验测试制度性修复。案例包括 2026 年 8 月某天数千个 agent 在 24 小时中有 23 小时耗尽共享 GitHub API 速率限制。"
+    },
+    {
+      "title": "Vercel 发布 AI Gateway 2026 年度生产 AI 报告",
+      "source": "Vercel AI 动态",
+      "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "summary": "Vercel 发布 AI Gateway Production Index 2026 年度报告，基于 2025 年 12 月至 2026 年 11 月付费团队流量数据复盘生产端 AI 使用格局。"
+    },
+    {
+      "title": "Zed 将 GPUI 拆分为独立仓库并以 Apache 2.0 开源",
+      "source": "Zed 官方博客",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "summary": "Zed 宣布 GPUI 从 Zed 仓库独立出来，以 Apache 2.0 许可发布，新站点 gpui.rs 和 crates.io 新版本同步上线。GPUI 是 Zed 用 Rust 从零构建的游戏引擎式 UI 框架，已移植到 WebAssembly 用于浏览器端渲染新应用 Delta。"
+    },
+    {
+      "title": "Transluce 参与 EU AI Office 联盟发布 AI 模型有害操纵风险评估报告",
+      "source": "Transluce（网页）",
+      "url": "https://transluce.org/eu-ai-office-harmful-manipulation",
+      "summary": "Transluce 与 EU AI Office 联合 FAR.AI、CeSIA、Apart Research 等机构组成研究联盟，对 GPT-6 Luna、Claude Sonnet 5.5、Gemini 3.8 Flash 等消费级聊天模型运行 19 项有害操纵评估，覆盖选举信息、商业场景和心理健康等领域。"
+    },
+    {
+      "title": "Perplexity 支持在一个 Project 中添加多个 Teammates 协作",
+      "source": "X：Perplexity (@perplexity_ai)",
+      "url": "https://x.com/perplexity_ai/status/2130710815858950333",
+      "summary": "Perplexity 宣布可在一个 Project 中添加多个 Teammates，各自拥有独立的指令和工具。用户给出目标后，多个 Teammates 会分工、互相协作并在需要决策时拉入用户；Project 内所有人基于并编辑同一套文件和 artifacts。"
+    },
+    {
+      "title": "Apollo Research 介绍 Scheming Assessments 嵌入式评估计划",
+      "source": "Apollo Research",
+      "url": "https://www.apolloresearch.ai/blog/scheming-assessments",
+      "summary": "Apollo Research 详细介绍其 Scheming Assessments 嵌入式评估计划，包含训练运行、评估、监督三部分评估，以及方法评估和事件调查两类支持组件。"
+    },
+    {
+      "title": "MIT CSAIL 开发可从睡眠呼吸检测抗抑郁药使用的 AI 模型",
+      "source": "MIT News（RSS）",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "summary": "MIT CSAIL 团队在 12 月 1 日发表于 Nature Biomedical Engineering 的开放获取论文中，提出从睡眠呼吸重构脑活动模式来检测抗抑郁药使用的 AI 模型，配合卧室无接触无线传感器，患者无需记录任何信息。"
+    },
+    {
+      "title": "OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计",
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "summary": "OpenAI 介绍与 Mazda 合作中如何用 Astra 智能体做汽车工程设计。在碰撞吸能盒设计中，Astra 经数十次迭代将吸能提升近一倍且重量更轻；在前脸上部面板优化中约 24 小时测试数十个设计，局部压力损失降低 12.8%。"
+    },
+    {
+      "title": "Skild AI 发布 FlowDPG：用强化学习后训练让机器人从真实操作经验中持续改进",
+      "source": "Skild AI 官方博客",
+      "url": "https://www.skild.ai/blogs/self-improvement-physical-world",
+      "summary": "Skild AI 发布 FlowDPG，一种面向流匹配策略的强化学习方法，让机器人从真实操作经验中改进策略，无需 DAgger 人工纠偏数据。"
+    },
+    {
+      "title": "Google 宣布 Gemini agent for business 今日起全球推出",
+      "source": "X：Sundar Pichai (@sundarpichai)",
+      "url": "https://x.com/sundarpichai/status/2130707563381694577",
+      "summary": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude"
+    },
+    {
+      "title": "Grok Build 网页端体验提速：进入聊天快 6.8 倍",
+      "source": "X：Matt Palmer（SpaceXSI，Grok Bot） (@mattyp)",
+      "url": "https://x.com/mattyp/status/2130663042451165496",
+      "summary": "Grok Build 作者宣布网页端体验提速：进入聊天快 6.8 倍，从链接打开聊天快 2.4 倍，加载智能体列表快 1.6 倍。"
+    },
+    {
+      "title": "Upstage 发布 Solar Mini 4.5 智能体模型，34B 总参数激活 3B",
+      "source": "Upstage 官方博客",
+      "url": "https://www.upstage.ai/blog/en/solar-mini-4-5",
+      "summary": "Upstage 发布紧凑型智能体模型 Solar Mini 4.5，可跨长文档工作并编写、修改、测试代码，已在 Upstage Console 和 OpenRouter 开放 API，12 月 15 日（UTC）前两平台 90% 折扣。"
+    }
+  ],
+  "searched_items": [
+    {
+      "title": "美股23小时交易落地首日，券商纷纷上线新交易服务；全国社保基金境内投资管理新规明年施行 | 券商基金早参_凤凰网",
+      "source": "news.ifeng.com",
+      "url": "https://news.ifeng.com/c/8ygMh8eleb5",
+      "summary": "# 美股23小时交易落地首日，券商纷纷上线新交易服务；全国社保基金境内投资管理新规明年施行 / 券商基金早参\n独家抢先看\n\n｜2026年12月8日 星期二｜\n\nNO.1美股23小时交易落地首日，券商纷纷上线新交易服务\n\n12月7日，美国纳斯达克、NYSE Arca（纽交所旗下全电子化交易所）等交易所延长交易时段安排正式落地，一些券商同步上线美股23小时交易服务。中信证券国际、兴证国际、国投证券国际、东方财富等多家机构于首日推出相关功能。从首日运行情况看，不少机构投资者反馈交易流程整体平稳。中信证券国际表示，第一时间推出美股23小时交易服务，以配合纳斯达克"
+    },
+    {
+      "title": "债市早参12月8日|政治局会议释放政策信号对债市影响几何？三季度评级机构对发行人评级上调同比大幅下降57%_腾讯新闻",
+      "source": "news.qq.com",
+      "url": "https://news.qq.com/rain/a/20261208A05CXF00",
+      "summary": "临近年末，债市跨年配置窗口逐步开启，随着2026年政策利率换锚落地、资产荒逻辑持续演绎，市场对2027年债市走向的研判渐趋明朗。部分机构在展望研报中指出，2027年利率债仍将延续 “低利率、窄波动” 的运行特征，政策利率换锚落地叠加资产荒格局持续，收益率下行斜率虽较 2026年有所收窄，但中枢下移方向未改，慢牛底色依然稳固。\n\n与利率债整体偏暖的基调形成反差的是，信用债市场正迎来定价逻辑的深度重构。随着化债支持资金大幅退坡、融资平台市场化转型收官，此前依托政策兜底的 “刚兑信仰” 持续松动，2027年信用债将进入全面重估期，区域、评级、行业间的分化会进一"
+    },
+    {
+      "title": "企业上市三十问_新浪财经_新浪网",
+      "source": "finance.sina.com.cn",
+      "url": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkaxhps9962226.shtml",
+      "summary": "前瞻2026年8月发布的《首发注册管理办法（2026修订）》及配套规则自2027年1月1日起施行，方向为强化信息披露实质有效性、完善差异化上市标准、逐步强制ESG披露（主板2027年年报起、科创板与创业板2028年年报起）。计划2027年及以后申报的企业需提前准备，具体条款以证监会正式文本为准。\n\n17\\. 发行审核中监管部门主要关注哪些问题？\n\n发行审核中监管部门主要关注财务、法律、信息披露三方面问题，该框架继续适用：\n\n财务财务信息披露质量、财务状况是否正常、内控是否完善、会计处理是否合规、持续盈利能力是否存在重大不利变化。\n\n法律同业竞争和显失公允"
+    },
+    {
+      "title": "债市早参12月8日｜政治局会议释放政策信号对债市影响几何？三季度评级机构对发行人评级上调同比大幅下降57%_搜狐网",
+      "source": "m.sohu.com",
+      "url": "https://m.sohu.com/a/1111719352_222256?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "summary": "# 债市早参12月8日｜政治局会议释放政策信号对债市影响几何？三季度评级机构对发行人评级上调同比大幅下降57%\n债市要闻\n\n【 政治局会议释放哪些政策信号？后续财政政策重心或更趋效果导向 货币政策取向更偏连续性】\n\n中共中央政治局12月7日召开会议，分析研究2027年经济工作。会议强调，做好明年经济工作，把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，主动适应引领新一轮科技革命和产业变革等。会议指出，明年经济工作要坚持稳中求进、以进促稳，保持宏观政策基本稳定，强化宏观政策与改革举措协同配合。实施更加积极有效的财政政策，实施适度宽松的"
+    },
+    {
+      "title": "金融监管“长牙带刺”：大额罚单密集、禁业高频、跨期追责_腾讯新闻",
+      "source": "news.qq.com",
+      "url": "https://news.qq.com/rain/a/20261207A02HIG00",
+      "summary": "资管领域罚单的案由变化亦十分明显。原先笼统的“理财业务管理不审慎”案由，逐步细化至“理财产品期限错配”“个人投资者准入不合规”等具象场景。这与银行、保险的执法范式转变一脉相承。事实上，对比银行信贷、保险销售这类业务逻辑相对直白的品类，资管业务天然具备复杂属性，产品多层嵌套、参与主体多元。在此背景下，案由表述与执法标准走向精细化，显得尤为必要。\n\n案由颗粒度细化，反映监管执法水平正稳步提升——不再停留于大而化之的表层违规结论，而是下沉至业务流程中的具体环节开展核查与责任认定，是执法穿透力提升的直观显现；与此同时，执法能力的提升也反哺行业合规生态。更理想的监"
+    },
+    {
+      "title": "精准惩治新型隐性腐败，最高检发布金融领域职务犯罪典型案例_新闻频道_央视网(cctv.com)",
+      "source": "news.cctv.com",
+      "url": "https://news.cctv.com/2026/12/09/ARTI61os8rXRj9teZbISp2oz261209.shtml",
+      "summary": "（二）准确把握约定型受贿认定标准，妥善区分犯罪形态。国家工作人员利用职务便利为他人谋取利益，与行贿人约定贿赂数额、给付方式，并由行贿人代为保管的，行受贿双方贿赂合意真实具体、内容明确，约定期间行贿人具备现实兑付能力，贿赂数额与谋利行为对价合理，且至案发行受贿双方均未改变给付和收受意愿，可依法认定为受贿罪。对于受贿人未实际控制贿赂标的的，应认定受贿未遂。\n\n《中华人民共和国刑法》第二十三条、第二十五条、第三百八十二条、第三百八十三条、第三百八十五条、第三百八十六条\n\n案例五\n\n周某受贿、洗钱、违法发放贷款案\n\n受贿罪 预期收益型受贿 干股型受贿 数额认定\n"
+    },
+    {
+      "title": "工行广东省分行、深圳市分行原副行长周杰案部分细节首次披露_搜狐网",
+      "source": "m.sohu.com",
+      "url": "https://m.sohu.com/a/1112449737_121948396?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "summary": "# 工行广东省分行、深圳市分行原副行长周杰案部分细节首次披露\n12月9日国际反腐败日，最高检发布6起金融领域职务犯罪典型案例，其中工商银行广东省分行、深圳市分行原副行长周杰案部分细节首次披露，其因受贿罪、违法发放贷款罪、洗钱罪获刑，该案例重点剖析了检察机关聚焦新型隐性股权受贿争议问题，准确界分预期收益型受贿与干股型受贿。\n\n据最高检通报的案例五，周某，男，某银行广东省分行原高级专家，曾任某银行某市分行副行长；2008年至2022年，周某利用担任某银行某市分行副行长职务上的便利，为有关公司贷款、承销票据、融资等提供帮助，非法收受他人财物共计9808万元；2"
+    },
+    {
+      "title": "全部信息 | BoringCompliance无聊合规",
+      "source": "www.boringcompliance.com",
+      "url": "https://www.boringcompliance.com/allposts",
+      "summary": "top of page\n\nBC LOGO.png [...] \n\n# 美国司法部与商务部 BIS 公布补充起诉书，起诉三名涉案人员共谋非法向中国转移逾 25 亿美元含 Nvidia GPU 服务器\n2026-12-08 2026年12月8日，美国司法部（DOJ）与商务部工业与安全局（BIS）联合发布新闻稿（26-1450），宣布纽约南区联邦地区法院已解封一份补充起诉书，指控中国籍公民 Shuwei “Sam” Shao（52岁，在逃）与美国某上市服务器制造商联合创始人兼前高级副总裁 Yih-Shyan “Wally” Liaw（71岁，美国籍，候审）及该"
+    },
+    {
+      "title": "Reportify - 金融投资智能体",
+      "source": "reportify.cn",
+      "url": "https://reportify.cn/filings",
+      "summary": "- 为确认个人数据准确性，要约人及/或八方金融及/或结好及/或公司及/或过户登记处可在必要范围内进行查询，并可在香港境内或境外披露、获取及转移该等数据\\ - 个人资料（私隐）条例（香港法例第486章）主要条文于1996年12月20日在香港生效，本收集声明载明要约人、八方金融、结好、公司及过户登记处的政策及常规\\ - 个人资料保留期限为收集目的所需必要时间，不再需要的资料将根据条例销毁或处理\\\\ - 资料当事人有权确定要约人、八方金融、结好、公司或过户登记处是否持有其个人资料，并可索取副本及更正不正确资料\\\\ - 要约人、八方金融、结好、公司及过户登记处有"
+    },
+    {
+      "title": "利用Confidential Container（TEE）实现运行时数据隔离 - 问题详情 - 创脉思 | 专业面试题库网站",
+      "source": "www.cms365.cn",
+      "url": "https://www.cms365.cn/question/prdk6uj0h3je2gvgft01tdpk",
+      "summary": "# 解读\n## 利用Confidential Container（TEE）实现运行时数据隔离\n\n在国内金融、政务、运营商等对数据主权与合规极度敏感的场景里，“运行时数据隔离”已不仅是安全加分项，而是等保 2.0、关基、个人信息保护法下的刚性要求。Confidential Container（简称 CC）把 CPU-TEE（Intel TDX、AMD SEV-SNP、海光 CSV、鲲鹏 KAE 等）能力通过容器抽象暴露给云原生调度层，目标是让业务 Pod 在“零改造”或“少改造”的前提下，实现内存级加密、远程证明、密封存储，从而把“用后即焚”的运行时数据与"
+    },
+    {
+      "title": "从信创底座到智算中心：联想政府、金融、能源基础设施规划路径-联想知识库",
+      "source": "www.lenovo.com.cn",
+      "url": "https://www.lenovo.com.cn/wiki/article-51199.html",
+      "summary": "# 从信创底座到智算中心：联想政府、金融、能源基础设施规划路径\n政府、金融、能源作为国民经济的关键行业，其基础设施规划已从单纯的设备采购，转向信创替代、算力供给与数据安全三重约束叠加的阶段。基于联想全栈信创与算力产品体系，三大行业的规划可拆解为四步：厘清业务与合规诉求、匹配产品组合、完成配置与信创验证、进入长周期运维。其中，借助联想乐享AI智能体完成选型查询与方案对比，是配置验证阶段的关键一步。 [...] \n\n# 三大行业的差异化诉求\n三大行业对基础设施的要求并非同一套模板，差异首先体现在合规边界与业务连续性上，并由此决定产品选型的优先级。\n| 行业 "
+    },
+    {
+      "title": "信创环境怎么适配？电子会计档案选型核验哪几项 - 合思",
+      "source": "www.hosecloud.com",
+      "url": "https://www.hosecloud.com/news/744.html",
+      "summary": "信创适配必须按能力项逐条核验并留存证据，口头承诺兼容在验收时无法采信。本篇把适配拆成六项能力：芯片与服务器架构、操作系统与数据库、中间件与浏览器、版式文件与 OFD、密码算法与电子签名、终端与外设。每一项给出核验方法、证据要求与常见不通过原因，再讲适配清单、测试环境、四类用例、性能压测与适配报告四步落地，附五种路径对比、成本周期、与费控和 ERP 的分工，以及十六项验收清单和十二条常见问题。\n\n本节给出结论：信创适配已经从加分项变成准入项，原因不在口号，而在采购流程把国产环境写进了技术标底。方案里没有国产服务器与操作系统的适配说明，很多项目连初审都过不去"
+    },
+    {
+      "title": "中国人工智能相关法律法规汇编（截至2026年12月7日） - 机器人世界",
+      "source": "www.robotsj.cn",
+      "url": "https://www.robotsj.cn/jishuganhuo/2852.html",
+      "summary": "2\\. 2020 年修正的《著作权法》自 2021 年 6 月 1 日起施行，涉及训练素材和生成内容中的作品认定、权利归属及侵权责任。\n\n3\\. 《数据安全法》自 2021 年 9 月 1 日起施行，规定数据分类分级和数据处理安全。\n\n4\\. 《个人信息保护法》自 2021 年 11 月 1 日起施行，涉及个人信息处理依据、敏感个人信息、自动化决策及个人信息出境。\n\n5\\. 2021 年修订的《科学技术进步法》自 2022 年 1 月 1 日起施行，确立科技创新、科研诚信和科技伦理的基本制度。\n\n6\\. 2025 年修订的《反不正当竞争法》自 2025 "
+    },
+    {
+      "title": "网络安全，关联公司梳理（附名单）_新浪财经_新浪网",
+      "source": "finance.sina.com.cn",
+      "url": "https://finance.sina.com.cn/roll/2026-12-06/doc-inkcfpcc3727906.shtml",
+      "summary": "2026年10月1日，公安部176号令正式施行，核心是“全要素覆盖、标准化执法、实战化检验”，彻底打破了网络安全、数据安全、个人信息保护分散监管的壁垒。叠加2025年1月已施行的《网络数据安全管理条例》，“上位法+配套条例+实施细则”的制度框架已经闭合。制度不再留模糊地带，执法不再留缓冲期。\n\nIDC的数据提供了量化的锚：2026年中国网络安全市场整体规模有望突破800亿元人民币，2024—2029年CAGR 8.9%。但更关键的边际变化不在总量增速，而在结构性增量：AI安全、后量子密码迁移、智算集群安全，是过去网安预算表中几乎不存在的科目，现在正在从零"
+    },
+    {
+      "title": "鲁社长论「大通缩时代与老百姓对策」《不求暴富先求不倒，三十年L型长周期里，普通人生存与防守指南》",
+      "source": "x.com",
+      "url": "https://x.com/OneNneX/status/2129107691184529603",
+      "summary": "贷款利率随LPR下调得快，存款利率调得慢，息差就被压缩。近年国内商业银行净息差已降至约1.5%左右的历史低位，低于通常认为的合理水平（约1.8%）"
+    },
+    {
+      "title": "海外华人网 - 海外华人的精神家园",
+      "source": "overseaschinese.org",
+      "url": "https://overseaschinese.org",
+      "summary": "# 全球价值投资与时代\n2019年之后的这五年里，无论是中国还是全球，都发生了很多变化，给投资人带来了很多困惑。价值投资无论在什么地方，都与所处的时代密切相关，这是不可避免的。虽然价值投资总体来说强调的是自下而上的基本面分析，但我们投资的公司是处在特定的时代中，或多或少会受到很多宏观因素的影响。我们无法回避我们生活的时代。借今天这个机会，我和大家分享一些我个人的看法。\n\n过去几年，因为经济出现了一些问题，我们实施了一些主要集中在供给侧的经济政策。然而当前的问题主要出在需求侧，这也导致了通缩现象的出现。国内流行 “卷”这个词，实际上指的是在通缩环境下的极度"
+    },
+    {
+      "title": "信澳安益纯债债券A - 信达澳亚基金管理有限 ...",
+      "source": "www.fscinda.com",
+      "url": "https://www.fscinda.com/product/product-list/zhaiquan/004838/index.html",
+      "summary": "近一月 -2.22%. 近一年 0.10% ; 近六月 -1.45%. 近三年 4.72% ; 今年以来 -0.11%. 成立以来 27.35%."
+    },
+    {
+      "title": "盐田区2026年国民经济和社会发展计划-发展规划-深圳盐田政府在线-深圳市盐田区政府门户网站",
+      "source": "www.yantian.gov.cn",
+      "url": "https://www.yantian.gov.cn/cn/zwgk/ghjh/fzgh_189196/content/post_13096861.html",
+      "summary": "加强企业服务，全年服务企业2.4万家次，举办各类惠企活动400场次，推动解决企业诉求1800余项。营商环境持续迭代升级。深化“高效办成一件事”改革，行政许可事项100%可网办、100%零跑动。跨部门协同高效办成一件事案例获全国“优化营商环境宜商典型案例奖”。创新设立涉外政务服务专区，助力国际化城区建设。企业全生命周期服务进一步优化，“开办企业一窗通”为3097余家企业提供一站式服务。“i盐田”平台迭代升级，集成70余项便民惠企应用，用户超57万。开设“视频办”服务专窗，实现“线下实体窗口”延伸至“线上视频窗口”，447项政务服务事项全市通办，电子证照免证"
+    },
+    {
+      "title": "今日大雪出行预警下载-今日大雪出行预警app推荐-应用宝官网",
+      "source": "sj.qq.com",
+      "url": "https://sj.qq.com/topic/92163",
+      "summary": "# 今日大雪出行预警\n## 【FAQ】\n### 大雪天气预警查询应该看哪些信息？\n先确认所在地是否发布暴雪、寒潮、大雾等预警，再看逐小时降水、风力与最低气温变化。若跨城出行，还要查看途经地预警。可在《中国天气》看预警标准与防御指南，用《墨迹天气》补充分钟级地图信息。\n\n### 雪天出行注意什么，打车和自驾怎么选？\n\n短距离、路况熟悉时可选择公共交通或打车；长距离自驾要预留更多时间，并避免急刹和夜间赶路。出发前用《腾讯地图》查看路线规划，必要时再用《高德地图》比对换乘和绕行方案，以地图实际提示为准。\n\n### 北京天气预警在哪查，初雪打卡前要做哪些准备？\n"
+    },
+    {
+      "title": "中东部大范围雨雪持续 江南华南等地降温明显_广州日报大洋网",
+      "source": "news.dayoo.com",
+      "url": "https://news.dayoo.com/society/202612/08/140000_55031631.htm",
+      "summary": "今天（8日），我国中东部地区雨雪范围较大，降水强度将较前期有所减弱。明后天，雨雪将继续减少、减弱。同时，寒潮将影响江南、华南等地，伴随着阴雨，湿冷天气增多，公众请及时添衣，谨防感冒。\n\n中东部雨雪范围仍然较大\n\n降水强度有所减弱\n\n昨天，我国雨雪范围较大，北方多地现大到暴雪，南方部分地区雨势较强。监测显示，青海东部、甘肃东部、陕西中部、山西南部、河南中北部、山东南部、吉林东部、辽宁东部等地出现中到大雪或雨夹雪，局地暴雪；江苏西南部、安徽南部、浙江南部等地部分地区出现大到暴雨，局地大暴雨，并伴有强对流天气。\n\n今天，我国中东部地区较强降水区域有所南移，西北"
+    },
+    {
+      "title": "“约会哈尔滨 冰雪暖世界”2026-2027年哈尔滨冰雪季系列新闻发布会（第四场） - 哈尔滨市人民政府",
+      "source": "www.harbin.gov.cn",
+      "url": "https://www.harbin.gov.cn/haerbin/c100112/202612/c01_1161159.shtml",
+      "summary": "在交通管理方面，我们始终把保障出行无阻作为待客之道。一是在出行服务上传递冰城温暖。在哈站、哈西站等交通枢纽设置固定执勤岗位，提供交通疏导、路线咨询、出行引领等服务，让大家轻车熟路、宾至如归；针对轻微交通违法行为，我们也将以柔性提示和教育提醒为主，让大家放下顾虑、轻松游玩。二是在秩序治理上彰显冰城风貌。深化动静态交通整治，严管闯红灯、随意变道等行为，严打酒醉驾、超速行驶等违法行为，确保管出秩序、管出安全；在热门景区景点及周边区域，科学规划进出路线，统筹整合停车资源，着力解决通行慢、停车难等游客关注问题。三是在应急处置上展现冰城速度。公安交管部门将严格实行2"
+    },
+    {
+      "title": "WEB 应用防火墙",
+      "source": "weather.cma.cn",
+      "url": "http://weather.cma.cn/web/weather/59493.html",
+      "summary": "当前正在对访问请求进行人机识别检测，请稍等片刻，即将为您加载访问页面 . . . 确认 向右滑动填充拼图"
+    },
+    {
+      "title": "这家消费级NAS龙头发布本地AI中枢HomeAgent， P8充电宝为新国标3C首批获证产品丨机构调研|柏林|nas|移动电源|homeagent_网易订阅",
+      "source": "www.163.com",
+      "url": "https://www.163.com/dy/article/LDKAB2VV05199NPP.html",
+      "summary": "摘要\n\n前三季度净利增超50%！这家公司持续迭代自研UGOS系统，并与腾讯WorkBuddy、vivo开展生态合作。依托在本地存储和数据管理方面的积累，公司进一步向家庭智能场景延伸，于柏林IFA展期间发布本地AI中枢HomeAgent，摄像头、智能相框和智能音箱等产品同步亮相。\n\n投资要点\n\n① 自研UGOS持续迭代 已与腾讯WorkBuddy、vivo开展生态合作\n\n② HomeAgent亮相柏林IFA 摄像头等产品同步发布\n\n③ 提前布局移动电源新国标 P8充电宝跻身行业首批获证产品\n\n绿联科技\n\n近期，开源证券、东方证券等机构调研了这家消费级NAS"
+    },
+    {
+      "title": "Steven Lai on Facebook: \"前幾天看到 40TB 磁帶新聞[1], 就讓 AI 助理幫忙整理一下 vs. HDD 的短文: ---------- 很多 NAS 玩家在資料量暴增、準備落實「3-2-1 備份原則」（三份副",
+      "source": "www.facebook.com",
+      "url": "https://www.facebook.com/groups/nas.tw/posts/10166152714528245",
+      "summary": "# Steven Lai on Facebook: \"前幾天看到 40TB 磁帶新聞, 就讓 AI 助理幫忙整理一下 vs. HDD 的短文: ---------- 很多 NAS 玩家在資料量暴增、準備落實「3-2-1 備份原則」（三份副本、兩種不…\"\n\n前幾天看到 40TB 磁帶新聞, 就讓 AI 助理幫忙整理一下 vs. HDD 的短文:\n\n很多 NAS 玩家在資料量暴增、準備落實「3-2-1 備份原則」（三份副本、兩種不同媒體、至少一份離線或異地保存）時，都會面臨買第二台 NAS 擴充硬碟、租公有雲，還是乾脆跨入磁帶機的抉擇。\n\n最近研究了一下最新"
+    },
+    {
+      "title": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练",
+      "source": "post.m.smzdm.com",
+      "url": "https://post.m.smzdm.com/p/a82w3mln",
+      "summary": "# 【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练\n联想集团：武汉产业基地智能终端日产能超14万台\n\n日前，联想对外宣布其全球规模最大、技术领先的移动智能终端自有研发制造基地武汉产业基地300余条产线全天候运转，平均每0.6至0.7秒下线一台智能终端，日产能超14万台。截至2026年10月，累计创造工业产值超5400亿元。联想商用平板即全部产自该基地。IDC最新报告显示，2026年第三季度，联想以39.1%的份额位居中国商用平板市场第一。联"
+    },
+    {
+      "title": "亞旭電腦將參展 CES 2027 秀新世代網路通訊解決方案 | 產業熱點 | 產業 | 經濟日報",
+      "source": "money.udn.com",
+      "url": "https://money.udn.com/money/story/5612/9925575",
+      "summary": "本文共801字\n\n華碩（2357）旗下亞旭電腦看好隨AI、智慧製造及物聯網應用快速發展，企業對高速、穩定且可靠的網路連線需求持續提升，積極搶進國際市場商機。亞旭規劃，將於2027年1月6日至9日參加美國消費性電子展CES 2027，展出新世代網路通訊解決方案，助攻產業迎接AI與新世代智慧連網需求。\n\n亞旭指出，將展出涵蓋5G專網端對端應用、5G FWA（固定無線接取設備）、Small Cell（小型基地台）、Wi-Fi 8及高速光纖寬頻等產品與技術，聚焦5G專網實際應用，並透過戶外高功率5G O-RU與5G All-in-One 5G Small Cel"
+    },
+    {
+      "title": "信息技术-数据-存储-软件-检索-AI云资讯IT频道",
+      "source": "www.icloudnews.net",
+      "url": "https://www.icloudnews.net/list/18.html",
+      "summary": "- 技术T-EDGE 2026创新大会 | 里斯赵春璋：技术领先很难一直持续，心智领先才是护城河T-EDGE 2026创新大会 | 里斯赵春璋：技术领先很难一直持续，心智领先才是护城河2026 年 12 月 7 日至 8 日，钛媒体 T-EDGE 创新大会以硅谷、北京双城联动形式举办，大会围绕「The Intelligence Shift｜智能大迁移」主题，汇聚 SpaceX、谷歌、斯坦福大学、蚂蚁集团、微软亚洲研究院、北京智源等企业与科研机构，聚焦智能技术走出屏幕、落地实体产业，探讨行业竞争从模型比拼转向价值重构的新趋势。2026-12-08 13:2"
+    }
+  ]
+}

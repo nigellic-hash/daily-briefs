@@ -1,0 +1,141 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "行业新闻",
+          "source": "TechCrunch：AI（RSS）",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "title": "英伟达补交延迟10-Q，风险因素增至11项",
+          "summary": "英伟达向SEC提交延迟的季度10-Q，风险因素从上季3项增至11项，披露内控不可依赖、出口合规罚款可能重大、H200对华业务计提4亿美元亏损等。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "url": "https://x.com/adocomplete/status/2130825320840434089",
+          "title": "Anthropic推出Claude电子表格编辑Beta",
+          "summary": "Anthropic推出Claude电子表格编辑Beta，公式保留在单元格可核查来源，改动高亮可单独撤销，支持250+函数及Excel、CSV、Google Sheets导入。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "Google Blog：AI（RSS）",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "title": "Google AI Ultra订阅者可在第三方编码Agent中使用Gemini 4",
+          "summary": "Google推出试点，AI Ultra订阅者获独立月度额度，可在Amp、OpenCode、OpenClaw等第三方编码Agent中直接使用Gemini 4模型，试点持续至2027年1月9日。"
+        },
+        {
+          "tag": "模型发布",
+          "source": "X：Midjourney (@midjourney)",
+          "url": "https://x.com/midjourney/status/2130759354194518145",
+          "title": "Midjourney发布V9图像模型",
+          "summary": "Midjourney发布V9图像模型，新增输入时实时预览、4K放大器、新编辑模型、更好的排版文字及面向复杂提示词的thinking mode。"
+        },
+        {
+          "tag": "论文观点",
+          "source": "OpenAI 官网动态",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "title": "OpenAI发布ChatGPT与Codex单次查询能耗报告",
+          "summary": "OpenAI基于2026年7月真实请求估算，典型查询用电0.33瓦时、数据中心用水中位数0.002毫升；3至7月每查询用电降27%、用水降49%。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "监管合规",
+          "source": "news.cctv.com",
+          "url": "https://news.cctv.com/2026/12/09/ARTI61os8rXRj9teZbISp2oz261209.shtml",
+          "title": "最高检发布金融领域职务犯罪典型案例",
+          "summary": "12月9日最高检发布6起金融领域职务犯罪典型案例，明确约定型受贿认定标准，并披露周某受贿、洗钱、违法发放贷款案。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "m.sohu.com",
+          "url": "https://m.sohu.com/a/1112449737_121948396?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "工行广东省分行、深圳市分行原副行长周杰案细节披露",
+          "summary": "国际反腐败日最高检发布典型案例，披露周杰因受贿罪、违法发放贷款罪、洗钱罪获刑，非法收受财物共计9808万元。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "news.qq.com",
+          "url": "https://news.qq.com/rain/a/20261207A02HIG00",
+          "title": "金融监管罚单密集，资管领域案由细化",
+          "summary": "金融监管呈现大额罚单密集、禁业高频、跨期追责特点，资管领域案由从笼统表述细化至理财产品期限错配、个人投资者准入不合规等场景。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.boringcompliance.com",
+          "url": "https://www.boringcompliance.com/allposts",
+          "title": "美国DOJ与BIS起诉三人共谋非法向中国转移逾25亿美元GPU服务器",
+          "summary": "12月8日美国司法部与BIS联合发布补充起诉书，指控三人共谋非法向中国转移逾25亿美元含Nvidia GPU的服务器。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "m.sohu.com",
+          "url": "https://m.sohu.com/a/1111719352_222256?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "政治局会议分析研究2027年经济工作",
+          "summary": "中共中央政治局12月7日召开会议，强调把扩大内需战略和就业优先战略摆在突出位置，实施更加积极有效的财政政策和适度宽松的货币政策。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "news.ifeng.com",
+          "url": "https://news.ifeng.com/c/8ygMh8eleb5",
+          "title": "美股23小时交易落地首日，多家券商上线新服务",
+          "summary": "12月7日纳斯达克、NYSE Arca延长交易时段正式落地，中信证券国际、兴证国际、国投证券国际、东方财富等首日推出美股23小时交易服务。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "news.qq.com",
+          "url": "https://news.qq.com/rain/a/20261208A05CXF00",
+          "title": "机构展望2027年债市：利率债低利率窄波动",
+          "summary": "部分机构研报指出，2027年利率债延续低利率、窄波动特征，政策利率换锚叠加资产荒，收益率中枢下移方向未改；信用债进入全面重估期。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "深圳民生",
+          "source": "www.yantian.gov.cn",
+          "url": "https://www.yantian.gov.cn/cn/zwgk/ghjh/fzgh_189196/content/post_13096861.html",
+          "title": "盐田区2026年国民经济和社会发展计划公布",
+          "summary": "盐田区全年服务企业2.4万家次，举办惠企活动400场次，解决企业诉求1800余项；行政许可事项100%可网办，i盐田平台集成70余项应用、用户超57万。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.163.com",
+          "url": "https://www.163.com/dy/article/LDKAB2VV05199NPP.html",
+          "title": "绿联科技发布本地AI中枢HomeAgent",
+          "summary": "绿联科技在柏林IFA展期间发布本地AI中枢HomeAgent，摄像头、智能相框和智能音箱同步亮相；P8充电宝为新国标3C首批获证产品。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "post.m.smzdm.com",
+          "url": "https://post.m.smzdm.com/p/a82w3mln",
+          "title": "联想武汉产业基地智能终端日产能超14万台",
+          "summary": "联想武汉产业基地300余条产线全天候运转，平均每0.6至0.7秒下线一台智能终端，日产能超14万台，截至2026年10月累计工业产值超5400亿元。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
