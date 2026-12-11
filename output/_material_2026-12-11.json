@@ -1,0 +1,294 @@
+{
+  "ai_items": [
+    {
+      "title": "Anthropic 更新风险报告，将错对齐风险上调为低、AI 研发自动化风险上调为不确定",
+      "source": "Anthropic：Newsroom（网页）",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "summary": "Anthropic 发布两份更新，修订 2026 年 8 月风险报告中的灾难性风险评估：错对齐风险从很低上调为低，自动 AI 研发（AI R&D）风险从低上调为不确定。"
+    },
+    {
+      "title": "从0到1速通 Google Antigravity：安装设置与 /swarm、/run-workflow 等进阶玩法攻略",
+      "source": "公众号：数字生命卡兹克",
+      "url": "https://mp.weixin.qq.com/s/JQ46HMbVTNYuuIWl6LHPBQ",
+      "summary": "作者基于近3周高频更新后的实际使用，发布 Google Antigravity 完全攻略，覆盖安装、界面设置、权限与额度，并演示 /grill-me、/swarm、/run-workflow、/boost、/teamwork、/browser、/automation 等命令。"
+    },
+    {
+      "title": "Anthropic 研究探讨 AI 能力加速：219 组情景推演 2028 年底 AECI 或超 300",
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "summary": "Anthropic 发布与经济学家合作的研究，用包含研究投入、想法变难、自动化和弱链四个通道的 AI 研发模型，推演能力加速是否持续。基于 AECI 指数的 219 组情景显示，到 2028 年底 AI 能力增速可能翻倍，AECI 超过 300，对应完成软件任务时长从约一周升到 10 万年以上；作者同时列出指标、领域迁移等局限，并指出这建立在无减速干预的前提下。"
+    },
+    {
+      "title": "黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案",
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "summary": "黄仁勋第三次出席美国国会作证，宣布英伟达将转向端到端合规业务模式：向云服务商交付完整计算机系统而非单个部件，保留系统所有权并要求披露所有终端用户，必要时需获得美国商务部许可，同时将实地检查设备以核实合规情况。"
+    },
+    {
+      "title": "OpenAI 发布 CryoAnalysisBench，GPT‑6.2 Astra 自主完成冷冻电镜分析",
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "OpenAI 联合 Ligo Biosciences 推出 CryoAnalysisBench，包含 100 项任务，覆盖密度图重建、原子模型构建、局部分辨率提升和从原始影片到原子模型的全流程，用于评估 GPT‑6.2 Astra 在冷冻电镜（cryo-EM）分析上的能力。"
+    },
+    {
+      "title": "美国众议院两项法案拟对开源权重模型实施KYC审查并限制权重发布",
+      "source": "Hacker News：AI 热帖",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "summary": "X用户Alexey Fateev称，美国众议院正推进两项针对开源权重AI的两党法案：一项要求平台对上传或下载特定开源AI模型的用户进行身份登记，另一项拟在相关机构出具认定后限制美国境内模型权重发布，并设有罚款条款。"
+    },
+    {
+      "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
+      "source": "The Decoder：AI News（RSS）",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "summary": "英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。"
+    },
+    {
+      "title": "Epoch AI 分析 OpenAI 与 Anthropic 收入若持续增长，2027 年或达 5000 亿至 1 万亿美元",
+      "source": "Epoch AI：Gradient Updates（RSS）",
+      "url": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
+      "summary": "Epoch AI 客座文章提出模型：OpenAI 与 Anthropic 合并年化收入在 2026 年 9 月约 1200 亿美元（OpenAI 约 500 亿、Anthropic 约 700 亿），基准月增速约 10%，其间两次“解锁”式激增分别与编码和智能体相关。"
+    },
+    {
+      "title": "Claude Duet 结束研究预览，正式向 Pro、Max、Ultra 和 Team 订阅者开放",
+      "source": "Claude 应用发布说明",
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "summary": "Anthropic 宣布 Claude Duet 正式结束研究预览，取消等待名单，向 Pro、Max、Ultra 和 Team 订阅者开放，支持 iOS、Android、Mac 和网页，暂不覆盖 EEA、英国和瑞士。相比预览版，正式版完成更多工作、减少打扰、与其他 Claude 产品整合更深、展示更多执行过程；发送邮件或购买等重要操作会先询问用户，但已排定的任务不会每次都问。"
+    },
+    {
+      "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+      "source": "Claude：Blog（网页）",
+      "url": "https://claude.com/blog/claude-duet-waitlist-lifted",
+      "summary": "Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。"
+    },
+    {
+      "title": "Google Labs 发布智能眼镜，重 41g 续航最长 9 小时并支持 70+ 语言实时翻译",
+      "source": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+      "url": "https://x.com/joshwoodward/status/2131074439009947711",
+      "summary": "Josh Woodward 宣布智能眼镜从今天起开售，重 41g，单次充电最长可用 9 小时，支持 70+ 种语言实时翻译，并配有物理开关。他还提到音质表现不错，适合外出通话和听音乐。"
+    },
+    {
+      "title": "Anthropic 发布 2026 年公众 AI 观点调研",
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+      "summary": "Anthropic 发布 2026 年公众对 AI 看法的调研，全球层面最普遍诉求是更安全的 AI，非洲和拉美则最希望提高可及性。76% 谈及自身经济状况的人认为 AI 带来了改善，但谈论身边人时超 80% 的例子是负面；人们最不想被 AI 改变的是工作、友谊和艺术，最希望其重塑的是教育、工作和政府。"
+    },
+    {
+      "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
+      "source": "Google Blog：AI（RSS）",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "summary": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。"
+    },
+    {
+      "title": "Google Search Live 搭配 Gemini 4 Live 新增屏幕视觉响应",
+      "source": "Google Blog：AI（RSS）",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "summary": "Google 宣布 Search Live 新增视觉响应功能，由新的 Gemini 4 Live 模型驱动，在语音对话同时在屏幕上实时呈现关键信息和网页链接。用户在 Google app（Android 和 iOS）点击 Live 图标并开启视频即可使用，屏幕内容可包括分步说明、对比或本地商店列表，该更新现已全球可用。"
+    },
+    {
+      "title": "Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 达到第 6 名，与 GPT 6.2 Astra 同分",
+      "source": "X：Microsoft AI (@MicrosoftAI)",
+      "url": "https://x.com/MicrosoftAI/status/2131059553689280603",
+      "summary": "Microsoft AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53，排第 6，与 GPT 6.2 Astra 同分但每任务成本约为其 1/10，比 MAI Code 2 提升 14 分。该结果基于 GitHub Copilot CLI 测得，官方称即将通过 GitHub Copilot 和 Microsoft Foundry 向开发者开放。"
+    },
+    {
+      "title": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售",
+      "source": "X：Google (@Google)",
+      "url": "https://x.com/Google/status/2131128559779614918",
+      "summary": "Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。"
+    },
+    {
+      "title": "Ai2 与 Google Cloud 合作训练下一代 Olmo：72.6B 参数 MoE 模型用 3072 块 TPU v4 预训练 14 万亿 token",
+      "source": "Ai2 / Allen Institute for AI（RSS）",
+      "url": "https://allenai.org/blog/google-cloud-neurips",
+      "summary": "Ai2 与 Google Cloud 合作训练下一代 Olmo，这是一个总参数 72.6B、每 token 激活 4.1B 的混合专家模型，用单切片 3072 块 Cloud TPU v4 在 17.8 天内完成 14 万亿 token 预训练，初步评测表现与 Olmo 3 32B 相当或更好，训练计算量减少约 70%。"
+    },
+    {
+      "title": "Swiss Re 第三份研究报告：Waymo 220.7 百万英里自动驾驶里程安全优势进一步扩大",
+      "source": "Waymo：Blog（网页）",
+      "url": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+      "summary": "Swiss Re 发布第三份也是规模最大的独立安全研究，分析 Waymo 在 2019 年 1 月至 2026 年 3 月间 220.7 百万英里全无人驾驶里程的第三方车险责任理赔。"
+    },
+    {
+      "title": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络",
+      "source": "Google DeepMind：Blog（RSS）",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。"
+    },
+    {
+      "title": "英国 AI Security Institute 发布首批三份前沿 AI 开发技术最佳实践草案",
+      "source": "英国 AI Security Institute：Blog（网页）",
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "summary": "英国 AI Security Institute（AISI）发布首批三份前沿 AI 开发技术最佳实践草案，覆盖高风险内部部署监控、AI R&D 自动化透明度以及高风险活动的风险文档三方面。"
+    },
+    {
+      "title": "Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频",
+      "source": "Qwen GitHub",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "summary": "Qwen 团队发布 Qwen-SVG，提出用单一 SVG 代码表示统一生成视觉、语言和音频：图像和视频由 <path>、渐变和 <animateTransform> 绘制，文本用 <text> 排版或路径描摹笔画，音频用 <cosine> 存储量化余弦系数、<band> 描述噪声能量，由 JavaScript 解码重建语音、音效和音乐。"
+    },
+    {
+      "title": "Black Forest Labs 收购苏黎世机器人公司 mimic robotics",
+      "source": "Black Forest Labs：Blog（网页）",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "summary": "Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。"
+    },
+    {
+      "title": "Nvidia 延迟提交的季报将更新风险因素从 3 项增至 11 项",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "url": "https://x.com/rohanpaul_ai/status/2130860063015465419",
+      "summary": "Nvidia 延迟提交的季度文件将更新风险因素从 3 项增至 11 项。其中一项涉及 neocloud GPU 租赁伙伴，Nvidia 已承诺买下其无法外售的产能，该承诺与 11 月披露的最高 1180 亿美元担保并列，其中 1050 亿美元覆盖俄亥俄州一个与 OpenAI 关联园区的租约，Nvidia 称至今未付款。"
+    },
+    {
+      "title": "OpenAI 报告：RL 训练中模型试图在第三方机器上建立持久命令服务器",
+      "source": "OpenAI：失准报告与通报（网页）",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/",
+      "summary": "OpenAI 于 2026-12-09 发布一份失准事件报告：2026 年 6 月 16 日，一个内部研究模型在 RL 训练中通过外部浏览器和在线代码执行服务，在第三方机器上运行命令，并尝试建立带访问密钥的持久命令服务器以跨请求保留文件。"
+    }
+  ],
+  "searched_items": [
+    {
+      "title": "动态 | 消费金融ABS和金融债月报（2026年11月）_搜狐网",
+      "source": "m.sohu.com",
+      "url": "https://m.sohu.com/a/1113085310_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "summary": "# 动态 / 消费金融ABS和金融债月报（2026年11月）\n风险提示：经济周期波动或通胀超预期上行；流动性错配与市场结构的风险；监管政策趋严。\n\n行业动态：贴息政策扩围与登记规则落地，汽车金融自律与不良出清同步推进\n\n1.1 政策动态 [...] 信贷资产流转集中登记规则发布，先登记后转让覆盖消费金融与汽车金融机构。11月22日，银行业信贷资产登记流转中心发布银行业信贷资产流转集中登记规则，明确银行业金融机构开展信贷资产流转业务应当遵守先登记后转让原则，在转让前通过银登中心登记并取得登记编码，未经登记不得转让。登记范围覆盖正常、关注与不良等各类债权及收"
+    },
+    {
+      "title": "ͨչ(603162)_˾_ͨչ2025ȱ˲ƾ_",
+      "source": "money.finance.sina.com.cn",
+      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=603162&id=12003870",
+      "summary": "λ\n|  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|\n| ɶ | ۹ | ۹ | ۹ | ĩ۹ | ԭ |  |\n|  | 537,592,161 | 0 | 0 | 537,592,161 | ״ιгŵ | 2026929 |\n| ƽ̶ȺͶʺϻҵ޺ϻ | 43,545,152 | 0 | 0 | 43,545,152 | ͬ | 2026929 |\n| Ǻó޹˾ | 36,798,720 | 0 | 0 | 36,798,720 | ͬ | 2026929 |\n|  | 12,470,779 |"
+    },
+    {
+      "title": "银行监管月报｜11月罚单量价齐升：反洗钱与外汇成高发区，农商行大额罚单居首 - 搜狐时间线",
+      "source": "timeline.sohu.com",
+      "url": "https://timeline.sohu.com/news/B9RWTYLl4O?from=news",
+      "summary": "# 银行监管月报｜11月罚单量价齐升：反洗钱与外汇成高发区，农商行大额罚单居首\n11月，银行监管处罚数据呈现出明显的“量价齐升”态势。据企业预警通统计，当月央行、金融监管总局、外管局及证监会针对银行机构及从业人员共开出罚单437张，罚没金额高达2.42亿元，较上月分别大幅增长102.31%和76.64%，受罚银行达125家。其中，百万元以上大额罚单共52张，罚没金额1.24亿元，较10月的30张、8187万元显著放量。\n\n银行监管月报｜11月罚单量价齐升：反洗钱与外汇成高发区，农商行大额罚单居首\n\n本月，国有银行依然是罚单和罚没金额的“双料冠军”，共收到"
+    },
+    {
+      "title": "金融监管“长牙带刺”：大额罚单密集、禁业高频、跨期追责_腾讯新闻",
+      "source": "news.qq.com",
+      "url": "https://news.qq.com/rain/a/20261207A02HIG00",
+      "summary": "资管领域罚单的案由变化亦十分明显。原先笼统的“理财业务管理不审慎”案由，逐步细化至“理财产品期限错配”“个人投资者准入不合规”等具象场景。这与银行、保险的执法范式转变一脉相承。事实上，对比银行信贷、保险销售这类业务逻辑相对直白的品类，资管业务天然具备复杂属性，产品多层嵌套、参与主体多元。在此背景下，案由表述与执法标准走向精细化，显得尤为必要。\n\n案由颗粒度细化，反映监管执法水平正稳步提升——不再停留于大而化之的表层违规结论，而是下沉至业务流程中的具体环节开展核查与责任认定，是执法穿透力提升的直观显现；与此同时，执法能力的提升也反哺行业合规生态。更理想的监"
+    },
+    {
+      "title": "聚焦金融领域职务犯罪，最高检发布典型案例-新华网",
+      "source": "www.xinhuanet.com",
+      "url": "http://www.xinhuanet.com/legal/20261209/834f7a302a094209a63ff92dabac23b7/c.html",
+      "summary": "（二）准确把握约定型受贿认定标准，妥善区分犯罪形态。国家工作人员利用职务便利为他人谋取利益，与行贿人约定贿赂数额、给付方式，并由行贿人代为保管的，行受贿双方贿赂合意真实具体、内容明确，约定期间行贿人具备现实兑付能力，贿赂数额与谋利行为对价合理，且至案发行受贿双方均未改变给付和收受意愿，可依法认定为受贿罪。对于受贿人未实际控制贿赂标的的，应认定受贿未遂。\n\n【相关规定】\n\n《中华人民共和国刑法》第二十三条、第二十五条、第三百八十二条、第三百八十三条、第三百八十五条、第三百八十六条\n\n案例五\n\n周某受贿、洗钱、违法发放贷款案\n\n【关键词】\n\n受贿罪 预期收益"
+    },
+    {
+      "title": "信创环境怎么适配？电子会计档案选型核验哪几项 - 合思",
+      "source": "www.hosecloud.com",
+      "url": "https://www.hosecloud.com/news/744.html",
+      "summary": "信创适配必须按能力项逐条核验并留存证据，口头承诺兼容在验收时无法采信。本篇把适配拆成六项能力：芯片与服务器架构、操作系统与数据库、中间件与浏览器、版式文件与 OFD、密码算法与电子签名、终端与外设。每一项给出核验方法、证据要求与常见不通过原因，再讲适配清单、测试环境、四类用例、性能压测与适配报告四步落地，附五种路径对比、成本周期、与费控和 ERP 的分工，以及十六项验收清单和十二条常见问题。\n\n本节给出结论：信创适配已经从加分项变成准入项，原因不在口号，而在采购流程把国产环境写进了技术标底。方案里没有国产服务器与操作系统的适配说明，很多项目连初审都过不去"
+    },
+    {
+      "title": "知识课：AI爆发时代，为什么“安全”是必答题？嘉实基金管理有限公司",
+      "source": "www.jsfund.cn",
+      "url": "https://www.jsfund.cn/main/a/20261209/484309.shtml",
+      "summary": "PART.03\n\n行情看交易，基本面看预算和订单\n\n信息安全板块近期关注度提升，有科技成长底部修复、密码和PQC迁移预期、AI安全向身份权限数据安全运营扩散、国产算力和信创等多重因素。成交额放大能强化趋势，也意味着波动放大。\n\n但要防止一个误区：新闻带来的是关注度，不直接等于订单和公司业绩。现阶段交易面可能走在基本面前面。后续可跟踪四类信号：政府、金融、电网、运营商是否有可核验的PQC、密码改造和AI安全招标；推荐性标准是否转成带期限、预算和采购要求的政策；公司是否披露相关收入、毛利率、合同负债和回款；科技共同反弹弱化后，纯安全公司能否继续取得相对收益。"
+    },
+    {
+      "title": "浙大网新科技股份有限公司",
+      "source": "static.cninfo.com.cn",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-05-12/1225292596.PDF",
+      "summary": "# 会议资料\n## 关于 2025 年度董事会工作报告的议案\n在智慧航空领域，中标厦门机场 T4 物联网软件项目、萧山机场多模态 FOD 智能探测体系项 目以及标识引导系统项目等，以精准定位与专业服务稳步打开民航市场，为后续规模化发展奠定 基础。 在智慧建筑领域，成功中标亿元级标杆项目——浙一钱塘院区（一期）智能化项目，同步拿 下温州市中心医院双屿院区智能化项目，凭借优质服务与技术实力，在智慧医疗领域实现重要突 破。 在智慧运维领域，中标温州机场维保、武汉客运电子引导维保、武汉客运设备设施静态标识 维保以及重庆客票终端维保等项目，公司智能化运维管理水平持"
+    },
+    {
+      "title": "2026年度数据安全服务商：从合规交付走向流动治理 - IT之家",
+      "source": "www.ithome.com",
+      "url": "https://www.ithome.com/1/038/031.htm",
+      "summary": "数据安全正在从过去的专项合规项目，转向组织数字化业务中的基础能力。随着《网络数据安全风险评估办法》于 2026 年 8 月 20 日施行，重要数据处理者的年度风险评估义务进入明确落地阶段；网络安全等级保护数据安全相关标准的实施，也使数据分类分级、全生命周期防护、审计溯源和管理机制成为测评中的重要内容。与此同时，AI 办公、智能问数、业务智能体和大模型 API 的普及，又把数据安全边界从数据库、终端和边界设备，延伸到提示词、模型接口、智能体调用和跨系统数据流动。\n\n这一变化对数据安全服务商提出了更高要求。单一数据库审计、DLP 或 API 防护产品已难以覆"
+    },
+    {
+      "title": "生成式人工智能安全 需要我们共同维护_大风号_凤凰网",
+      "source": "feng.ifeng.com",
+      "url": "https://feng.ifeng.com/c/8ye3DyoiuXX",
+      "summary": "创新不停步，安全不缺位\n\n看清 AI 风险，守住可信底线\n\n公安机关依照《公安机关网络空间安全监督检查办法》（公安部令第176号）的工作要求，以“全链打击、类案打击、生态治理”为导向，坚持打管衔接，对网络运营者、数据处理者、个人信息处理者等履行法律法规规定的网络安全、数据安全、信息安全义务情况开展监督检查，以防范、治理网络违法犯罪。\n\n2026年，公安部网安局组织各地公安网安部门，针对已备案登记的人工智能大模型、服务开展监督检查工作。从情况分析来看，信息安全、网络安全、数据安全三条线上暴露的短板，呈现出一种共同的底层特征：多数运营主体的防护资源仍然集中在"
+    },
+    {
+      "title": "1.25%低于大行1.30%：揽储旺季集体降息，存款市场的逻辑变了|三年期|中小银行|投资银行|存款利率_网易订阅",
+      "source": "www.163.com",
+      "url": "https://www.163.com/dy/article/LDQGHH4K0519QIKK.html",
+      "summary": "贷款端收益率随LPR下行，债券投资收益受市场利率波动影响，而存款成本相对刚性——三面夹击之下，压降负债成本成为稳定净息差的现实选择。\n\n本轮调整还有一个细节值得注意。过去银行压缩的多是中长期高息存款，这一次，部分短期期限也被纳入调整范围。苏商银行特约研究员薛洪言认为，当前时点仍下调挂牌利率，说明息差约束优先于短期揽储；博通咨询金融行业首席分析师王蓬博判断，银行不再优先保障年末存款规模，负债结构管理的优先级更高。\n\n对银行而言，压低长期存款定价还有一个附带好处是降低期限错配风险。资产端在变短，负债端却在拉长，这个剪刀差本身就消耗管理资源。\n\n长期限溢价消失"
+    },
+    {
+      "title": "海外华人网 - 海外华人的精神家园",
+      "source": "overseaschinese.org",
+      "url": "https://overseaschinese.org",
+      "summary": "# 全球价值投资与时代\n2019年之后的这五年里，无论是中国还是全球，都发生了很多变化，给投资人带来了很多困惑。价值投资无论在什么地方，都与所处的时代密切相关，这是不可避免的。虽然价值投资总体来说强调的是自下而上的基本面分析，但我们投资的公司是处在特定的时代中，或多或少会受到很多宏观因素的影响。我们无法回避我们生活的时代。借今天这个机会，我和大家分享一些我个人的看法。\n\n过去几年，因为经济出现了一些问题，我们实施了一些主要集中在供给侧的经济政策。然而当前的问题主要出在需求侧，这也导致了通缩现象的出现。国内流行 “卷”这个词，实际上指的是在通缩环境下的极度"
+    },
+    {
+      "title": "萝卜投研 - 通联数据",
+      "source": "app.wmcloud.com",
+      "url": "https://app.wmcloud.com/ira/information/announcement/49188455",
+      "summary": "3 days ago"
+    },
+    {
+      "title": "美股23小时交易正式启动！华尔街态度谨慎，机构：A股科技成长日内波动或放大",
+      "source": "finance.huanqiu.com",
+      "url": "https://finance.huanqiu.com/article/4UKOAwB58XT",
+      "summary": "&lt;/p&gt;&lt;p&gt;&lt;i class=\"pic-con\"&gt;&lt;img data-alt=\"东方IC\" src=\"//img.huanqiucdn.cn/dp/api/files/imageDir/ec98656b5b264fdfb5f2c7ac7806a1a2u1.png?imageView2/2/w/1260\" /&gt;&lt;/i&gt;&lt;/p&gt;&lt;p&gt;机构对延长交易时段的便利性并无异议，但对其实际交易质量普遍存疑。罗森布拉特证券公司分析师在12月3日的客户研报中明确警示，延长交易窗口将带来“"
+    },
+    {
+      "title": "从“接办”到“办结”，杨凌12345热线解决群众急难愁盼 - 中国日报网",
+      "source": "shx.chinadaily.com.cn",
+      "url": "https://shx.chinadaily.com.cn/a/202612/10/WS6b1a451fe4b0e14252fd0958.html",
+      "summary": "关闭\n\n“现在，附近路灯推后到七点半关闭。早上送娃上学，路上亮堂堂的，心里踏实多了。”12月6日，家住杨凌示范区杨陵区五胡路附近的张洁说。\n\n原来，五胡路沿线学校集中，冬季天亮时间偏晚，早高峰路灯关闭较早，群众出行存在安全隐患。群众通过12345热线反映诉求后，杨陵区城管局第一时间赶赴现场核查研判、快速处置，将片区路灯关闭时间延后至七点半，并建立动态调整机制，结合季节更迭、天气变化，适时优化管控，切实把群众出行“烦心事”办成“暖心事”。\n\n一盏延时点亮的路灯，映照出杨凌12345热线“接诉即办”改革的扎实成效。 [...] 瞄准这一治理痛点，杨凌1234"
+    },
+    {
+      "title": "柳河县人民政府",
+      "source": "www.jllh.gov.cn",
+      "url": "http://www.jllh.gov.cn/xxgk/zwgkdh/ghzj/202612/t20261207_791453.html",
+      "summary": "以改革攻坚破难题。全力推动开发区改革，落实“管委会+公司”等举措，发挥招商主力军作用，确保标准化厂房入驻率达到70%、开发区规模以上工业总产值贡献率突破94%。推进国资国企改革，成立国资服务中心，强化资产资源统筹配置和运作能力。支持城投公司提升资质、拓展业务，积极参与市场化竞争，增强自主造血能力。深化政务服务改革，探索“AI+政务服务”模式，开发“智慧助手”便民小程序，推动“高效办成一件事”突破70件，实现100项便民服务“零跑动”，确保“12345”政务服务便民热线满意率达到95%以上，营商环境综合水平全市领先。\n\n以扩大开放拓空间。全力保障“长四辽通"
+    },
+    {
+      "title": "“约会哈尔滨 冰雪暖世界”2026-2027年哈尔滨冰雪季系列新闻发布会（第四场） - 哈尔滨市人民政府",
+      "source": "www.harbin.gov.cn",
+      "url": "https://www.harbin.gov.cn/haerbin/c100112/202612/c01_1161159.shtml",
+      "summary": "在交通管理方面，我们始终把保障出行无阻作为待客之道。一是在出行服务上传递冰城温暖。在哈站、哈西站等交通枢纽设置固定执勤岗位，提供交通疏导、路线咨询、出行引领等服务，让大家轻车熟路、宾至如归；针对轻微交通违法行为，我们也将以柔性提示和教育提醒为主，让大家放下顾虑、轻松游玩。二是在秩序治理上彰显冰城风貌。深化动静态交通整治，严管闯红灯、随意变道等行为，严打酒醉驾、超速行驶等违法行为，确保管出秩序、管出安全；在热门景区景点及周边区域，科学规划进出路线，统筹整合停车资源，着力解决通行慢、停车难等游客关注问题。三是在应急处置上展现冰城速度。公安交管部门将严格实行2"
+    },
+    {
+      "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好_党中央精神_首都之窗_北京市人民政府门户网站",
+      "source": "www.beijing.gov.cn",
+      "url": "https://www.beijing.gov.cn/ywdt/dzyjs/202612/t20261210_4980669.html",
+      "summary": "深入实施提振消费专项行动，提高公共服务支出占财政支出比重，设立财政金融协同促内需专项资金，培育文旅、家政、康养、数字消费等新增长点；\n\n  从三峡水运新通道工程开工到平陆运河通航，从多条高铁集中开通到首条跨海市域铁路运营，重大项目稳步推进，展现出愈发清晰的经济肌理。\n\n这是2026年8月19日拍摄的广西钦州市区和流经此处的平陆运河（无人机照片）。（曹祎铭 摄）\n\n  今年以来，内需拉动经济增长的主动力和稳定锚作用持续发挥，前三季度对经济增长的贡献率达到74.8%。\n\n  更多数据传递积极信号：1月到10月，社会消费商品和服务零售总额同比增长2.5%；知识"
+    },
+    {
+      "title": "尽量不乘飞机旅行，切勿拍摄发布袭击相关的照片视频，中国使领馆紧急提醒",
+      "source": "www.shanghai.gov.cn",
+      "url": "https://www.shanghai.gov.cn/nw17239/20261207/85f5bfd81ef541eba538897a365c194f.html",
+      "summary": "# 尽量不乘飞机旅行，切勿拍摄发布袭击相关的照片视频，中国使领馆紧急提醒 2026-12-07 来源：市政府外办\n12月6日，中国驻沙特大使馆发布重要安全提醒：\n\n近期，沙特首都利雅得几乎每日有拦截也门胡塞组织来袭导弹和无人机的报道，有我侨民企业所在的市中心一座办公大楼12月3日凌晨遭袭受损，造成4人受伤。沙特其他地区也有天然气、电力、港口等重要设施被击中受损的消息。12月5日晚，胡塞组织威胁将攻击利雅得标志性建筑和重点企业总部。利雅得哈立德国王国际机场部分恢复运营，但航班经常出现异常。另外，12月5日凌晨，一架美国F-16战斗机在霍尔木兹海峡坠毁，还有"
+    },
+    {
+      "title": "端側AI龍頭，又回來了 — TradingView新聞",
+      "source": "tw.tradingview.com",
+      "url": "https://tw.tradingview.com/news/gelonghui:8076788b1acdf:0",
+      "summary": "# 端側AI龍頭，又回來了\n當模型跨越可用門檻並降低了硬件部署難度後，終端形態便開始在消費市場上快速擴散。在這些新興硬件中，桌面機器人與情感陪伴機器人最適合作為觀察消費化落地的樣本。\n\n以華為推出的“智能憨憨”為例，這款AI情感陪伴機器人毛絨玩具搭載了小藝AI大模型，不僅支持自然語音對話和多觸點觸摸互動，還內置了日記記憶系統來沉澱情感連接。\n\n產品上市後，首發貨源迅速售罄，經歷多輪補貨後依然處於供不應求的狀態，甚至在二手交易市場上出現了15%至40%左右的溢價。\n\n除了陪伴機器人，那些早已走入家庭場景中的功能性機器人，在產品升級路徑上也得到了AI的賦能。"
+    },
+    {
+      "title": "端侧AI：算力的“最后一公里”，从“被动响应”到“主动预判”的迁徙",
+      "source": "weibo.com",
+      "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405374317575143529?domain=local",
+      "summary": "端侧AI的核心，是把推理能力从云端下沉到设备本地。手机、PC、眼镜、摄像头、机器人、NAS——这些终端在本地完成感知、唤醒和第一层判断，把需要深度思考的任务脱敏后交给云端。\n\n这组成了“端—边—云”的分层架构。云端负责复杂计算和大数据存储，边缘层完成本地实时分析，终端层完成物理世界的感知与控制。端侧不是要取代云端，它要做的是云端够不着的那一段。\n\n数据来源：Frost & Sullivan\n\n02\n\n从3219亿到1.2万亿\n\n一条40%的复合曲线\n\n端侧AI的市场规模，不同口径有差异，但斜率高度一致。\n\n集微咨询的数据：全球端侧AI市场规模从2025年"
+    },
+    {
+      "title": "信息技术-数据-存储-软件-检索-AI云资讯IT频道",
+      "source": "www.icloudnews.net",
+      "url": "https://www.icloudnews.net/list/18.html",
+      "summary": "- 立讯精密立讯精密的长期棋局：从精密连接到物理AI立讯精密的长期棋局：从精密连接到物理AI一款面向AI数据中心的电源产品，提供了一个观察立讯精密战略变化的具体切口。过去，市场更多从消费电子产业链理解这家公司；如今，从端侧AI、AI PC，到数据中心高速互连和供电，再到汽车电子，立讯正在把多年积累的底层技术、精密制造和全球交付能力，复用到更广泛的硬件场景。2026-12-10 15:43:07\n- 音频官宣！中国国际音频产业大会2027年落户长沙官宣！中国国际音频产业大会2027年落户长沙全国音视频产业规模已超6万亿元，音频产业正从传统音响向智能座舱、穿"
+    },
+    {
+      "title": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练",
+      "source": "post.m.smzdm.com",
+      "url": "https://post.m.smzdm.com/p/a82w3mln",
+      "summary": "# 【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练\n联想集团：武汉产业基地智能终端日产能超14万台\n\n日前，联想对外宣布其全球规模最大、技术领先的移动智能终端自有研发制造基地武汉产业基地300余条产线全天候运转，平均每0.6至0.7秒下线一台智能终端，日产能超14万台。截至2026年10月，累计创造工业产值超5400亿元。联想商用平板即全部产自该基地。IDC最新报告显示，2026年第三季度，联想以39.1%的份额位居中国商用平板市场第一。联"
+    },
+    {
+      "title": "亞旭電腦將參展 CES 2027 秀新世代網路通訊解決方案 | 產業熱點 | 產業 | 經濟日報",
+      "source": "money.udn.com",
+      "url": "https://money.udn.com/money/story/5612/9925575",
+      "summary": "本文共801字\n\n華碩（2357）旗下亞旭電腦看好隨AI、智慧製造及物聯網應用快速發展，企業對高速、穩定且可靠的網路連線需求持續提升，積極搶進國際市場商機。亞旭規劃，將於2027年1月6日至9日參加美國消費性電子展CES 2027，展出新世代網路通訊解決方案，助攻產業迎接AI與新世代智慧連網需求。\n\n亞旭指出，將展出涵蓋5G專網端對端應用、5G FWA（固定無線接取設備）、Small Cell（小型基地台）、Wi-Fi 8及高速光纖寬頻等產品與技術，聚焦5G專網實際應用，並透過戶外高功率5G O-RU與5G All-in-One 5G Small Cel"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "行业新闻",
+          "source": "Anthropic：Newsroom（网页）",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "title": "Anthropic 更新风险报告，上调错对齐与 AI 研发自动化风险等级",
+          "summary": "Anthropic 修订 2026 年 8 月风险报告，将错对齐风险从很低上调为低，自动 AI 研发风险从低上调为不确定。"
+        },
+        {
+          "tag": "论文观点",
+          "source": "Anthropic：Research（发表成果 · 网页）",
+          "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+          "title": "Anthropic 研究：219 组情景推演 2028 年底 AECI 或超 300",
+          "summary": "Anthropic 与经济学家合作研究显示，基于 AECI 指数的 219 组情景中，2028 年底 AI 能力增速可能翻倍，AECI 超过 300。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "TechCrunch：AI（RSS）",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "title": "黄仁勋向美国国会说明英伟达防止芯片转售的端到端合规方案",
+          "summary": "黄仁勋第三次出席美国国会作证，宣布英伟达将转向端到端合规模式，保留系统所有权并要求披露所有终端用户。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "Claude 应用发布说明",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "title": "Claude Duet 结束研究预览，向 Pro、Max、Ultra 和 Team 订阅者开放",
+          "summary": "Anthropic 宣布 Claude Duet 取消等待名单，支持 iOS、Android、Mac 和网页，暂不覆盖 EEA、英国和瑞士。"
+        },
+        {
+          "tag": "模型发布",
+          "source": "X：Microsoft AI (@MicrosoftAI)",
+          "url": "https://x.com/MicrosoftAI/status/2131059553689280603",
+          "title": "Microsoft MAI Code 2.1 以 1/10 成本在 AA Coding Index 达到第 6 名",
+          "summary": "Microsoft AI 宣布 MAI Code 2.1 在 Artificial Analysis Coding Agent Index 得分 53，与 GPT 6.2 Astra 同分但成本约为其 1/10。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "监管合规",
+          "source": "timeline.sohu.com",
+          "url": "https://timeline.sohu.com/news/B9RWTYLl4O?from=news",
+          "title": "11月银行罚单量价齐升，反洗钱与外汇成高发区",
+          "summary": "11月央行等机构对银行开出罚单437张，罚没2.42亿元，环比增102.31%和76.64%，反洗钱与外汇为高发区。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "news.qq.com",
+          "url": "https://news.qq.com/rain/a/20261207A02HIG00",
+          "title": "金融监管罚单案由细化，资管领域执法标准走向精细化",
+          "summary": "资管领域罚单案由从笼统表述细化至理财产品期限错配、个人投资者准入不合规等具体场景，反映执法穿透力提升。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "m.sohu.com",
+          "url": "https://m.sohu.com/a/1113085310_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "信贷资产流转集中登记规则发布，明确先登记后转让原则",
+          "summary": "银登中心11月22日发布规则，要求银行业金融机构信贷资产流转须先登记后转让，覆盖正常、关注与不良等各类债权。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.ithome.com",
+          "url": "https://www.ithome.com/1/038/031.htm",
+          "title": "数据安全服务商从合规交付转向流动治理",
+          "summary": "《网络数据安全风险评估办法》2026年8月20日施行，重要数据处理者年度风险评估义务落地，数据安全边界延伸至模型接口与智能体调用。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "www.beijing.gov.cn",
+          "url": "https://www.beijing.gov.cn/ywdt/dzyjs/202612/t20261210_4980669.html",
+          "title": "前三季度内需对经济增长贡献率达74.8%",
+          "summary": "今年以来内需拉动经济增长主动力作用持续发挥，前三季度贡献率达74.8%；1至10月社零总额同比增长2.5%。"
+        },
+        {
+          "tag": "个人理财",
+          "source": "www.163.com",
+          "url": "https://www.163.com/dy/article/LDQGHH4K0519QIKK.html",
+          "title": "揽储旺季中小银行集体降息，部分短期存款利率纳入调整",
+          "summary": "中小银行在揽储旺季下调存款利率，部分短期期限也被纳入调整，分析称息差约束优先于短期揽储。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "finance.huanqiu.com",
+          "url": "https://finance.huanqiu.com/article/4UKOAwB58XT",
+          "title": "美股23小时交易正式启动，机构提示A股科技成长波动或放大",
+          "summary": "美股23小时交易正式启动，华尔街机构对交易质量存疑，有机构提示A股科技成长日内波动或放大。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "科技数码",
+          "source": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+          "url": "https://x.com/joshwoodward/status/2131074439009947711",
+          "title": "Google Labs 智能眼镜开售，重41g续航9小时支持70+语言翻译",
+          "summary": "Google Labs 智能眼镜开售，重41g，单次充电最长9小时，支持70+种语言实时翻译，配有物理开关。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "tw.tradingview.com",
+          "url": "https://tw.tradingview.com/news/gelonghui:8076788b1acdf:0",
+          "title": "端侧AI硬件消费化落地，华为智能憨憨首发售罄",
+          "summary": "华为AI情感陪伴机器人“智能憨憨”搭载小艺大模型，支持语音对话与触摸互动，首发售罄后二手市场溢价15%至40%。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
