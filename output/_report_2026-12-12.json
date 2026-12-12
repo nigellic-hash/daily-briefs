@@ -1,0 +1,141 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "模型发布",
+          "source": "OpenAI 官网动态",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+          "summary": "面向编码、视觉设计与专业工程，Terminal-Bench 4.1 得分高于 Gemini 4 Neon 和 Claude Fable 5.2，每任务成本约为 Fable 十分之一。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "X：OpenAI (@OpenAI)",
+          "url": "https://x.com/OpenAI/status/2131478217202823298",
+          "title": "GPT-6.3 Astra 首次直接感知动态画面与声音",
+          "summary": "可将说话人语气变化或画外音与屏幕内容关联，通过批量处理视频帧降低 token 消耗，视频和动画生成与编辑能力大幅提升。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "Hacker News：AI 热帖",
+          "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+          "title": "PostHog 遭链式攻击，329 个第三方 AI 提供商密钥泄露",
+          "summary": "12 月 6 日至 8 日攻击者利用 MCP 服务器漏洞、SQL 注入和权限校验缺陷入侵，窃取 OpenAI、Anthropic、Google 等 329 个 AI 推理密钥。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "公众号：月之暗面（Kimi）",
+          "url": "https://mp.weixin.qq.com/s/pgfP5gkIJ6WELo2gz0QeDQ",
+          "title": "Kimi Work 上线 30+ 办公插件与技能录制功能",
+          "summary": "接入飞书、钉钉、企业微信、腾讯会议、WPS 云文档、Notion、邮箱等，授权后可跨软件协助查项目进展、梳理客户邮件、准备会前材料。"
+        },
+        {
+          "tag": "论文观点",
+          "source": "Artificial Analysis 完整文章（网页）",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "title": "Artificial Analysis 评测 GPT-6.3 Astra 智能指数居第二",
+          "summary": "GPT-6.3 Astra 以 64 分居 Artificial Analysis Intelligence Index 第二位，仅次于 Claude Fable 5.2，单任务成本约低 4 倍。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "监管合规",
+          "source": "timeline.sohu.com",
+          "url": "https://timeline.sohu.com/news/B9RWTYLl4O?from=news",
+          "title": "11 月银行罚单量价齐升，反洗钱与外汇成高发区",
+          "summary": "央行、金融监管总局、外管局及证监会共开出罚单 437 张，罚没 2.42 亿元，环比分别增长 102.31% 和 76.64%，受罚银行 125 家。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "news.qq.com",
+          "url": "https://news.qq.com/rain/a/20261207A02HIG00",
+          "title": "金融监管大额罚单密集，资管案由细化至具体业务环节",
+          "summary": "资管领域罚单案由从笼统的“理财业务管理不审慎”细化至“理财产品期限错配”“个人投资者准入不合规”等具象场景。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "feng.ifeng.com",
+          "url": "https://feng.ifeng.com/c/8yiwY2sXmJa",
+          "title": "最高检发布金融领域职务犯罪典型案例，涉受贿洗钱",
+          "summary": "某银行广东省分行原高级专家周某利用职务便利非法收受财物共计 9808 万元，涉及受贿、洗钱、违法发放贷款，已获刑。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "feng.ifeng.com",
+          "url": "https://feng.ifeng.com/c/8ye3DyoiuXX",
+          "title": "公安部网安局对已备案 AI 大模型开展监督检查",
+          "summary": "2026 年公安部网安局组织各地网安部门，针对已备案登记的人工智能大模型与服务开展监督检查，覆盖信息安全、网络安全、数据安全。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "www.beijing.gov.cn",
+          "url": "https://www.beijing.gov.cn/ywdt/dzyjs/202612/t20261210_4980669.html",
+          "title": "“十五五”开局之年经济数据释放积极信号",
+          "summary": "前三季度内需对经济增长贡献率达 74.8%；1 至 10 月社会消费商品和服务零售总额同比增长 2.5%。"
+        },
+        {
+          "tag": "货币政策",
+          "source": "www.163.com",
+          "url": "https://www.163.com/dy/article/LDQGHH4K0519QIKK.html",
+          "title": "揽储旺季中小银行集体降息，部分短期存款纳入调整",
+          "summary": "贷款端收益率随 LPR 下行、存款成本相对刚性，压降负债成本成为稳定净息差选择；部分短期期限也被纳入本轮调整。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "news.ifeng.com",
+          "url": "https://news.ifeng.com/c/8yluiIRymfG",
+          "title": "上海国际金融中心建设“十五五”规划发布",
+          "summary": "规划提出健全结构合理的金融市场体系、形成多样化专业性金融产品和服务体系、打造分工协作的金融机构体系等任务。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "科技数码",
+          "source": "www.intel.cn",
+          "url": "https://www.intel.cn/content/www/cn/zh/newsroom/news/artificial-intelligence/intel-and-partners-collaborate-expanding-ai-agent-nas-applications.html",
+          "title": "英特尔携手伙伴拓展智能体 NAS 应用",
+          "summary": "在 AI NAS 解决方案峰会上展示智能体 NAS 计算平台，Marvis、面壁智能、涂鸦智能、绿联、极空间等伙伴分享智慧家庭与企业场景成果。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "m.21jingji.com",
+          "url": "https://m.21jingji.com/article/20261208/herald/6399a6e7bd7f34943a0e24b022d21159.html",
+          "title": "绿联科技发布本地 AI 中枢 HomeAgent",
+          "summary": "在柏林 IFA 展期间发布本地 AI 中枢 HomeAgent，摄像头、智能相框和智能音箱等产品同步亮相，并与腾讯 WorkBuddy、vivo 开展生态合作。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.thepaper.cn",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34656252",
+          "title": "全屋智能走向本地 AI 中枢，端侧芯片成本下探",
+          "summary": "瑞芯微 RK3566 等中低端 AI SoC 价格已降至约 60 元，超过 65% 的新上市智能摄像头已集成端侧 AI 芯片。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
