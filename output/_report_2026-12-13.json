@@ -1,0 +1,134 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "模型发布",
+          "source": "Latent Space（RSS）",
+          "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+          "title": "OpenAI 发布 GPT-6.3 Astra，新增 24 小时持久推理与原生音视频",
+          "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，单任务成本显著低于前代，API 定价与 6.2 持平但速度提升约 25%，新增最长 24 小时持久推理及原生音频、视频理解能力。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "X：Arena (@arena)",
+          "url": "https://x.com/arena/status/2131883829619290542",
+          "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名",
+          "summary": "Arena 数据显示 GPT-6.3 Astra (Max) 在 Agent Arena Index 排名第 2，前代 6.2 为第 13，OpenAI 成为仅次于 Anthropic 的第 2 名实验室。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "url": "https://x.com/adocomplete/status/2131826423690109002",
+          "title": "Claude Code 新增 Learn by Doing 输出风格",
+          "summary": "Anthropic 开发者关系 Ado Kukic 演示 Claude Code 的 Learn by Doing 风格：Claude 给出提示后暂停，等用户写完代码并确认，先点评一条见解再继续。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "The Decoder：AI News（RSS）",
+          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+          "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+          "summary": "据《华尔街日报》数据，OpenAI 11 月几乎全部季度目标未达成，企业业务缺口达 42%，总营收环比仅增长 3%。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "IT之家·人工智能",
+          "url": "https://www.ithome.com/1/040/972.htm",
+          "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+          "summary": "OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra 能响应用户时间限制，可用“两分钟内要答案”等指令调整响应节奏和输出质量。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "监管合规",
+          "source": "www.ifnews.com",
+          "url": "https://www.ifnews.com/article/2026/12/11/893614.html",
+          "title": "上海印发《上海国际金融中心建设“十五五”规划》",
+          "summary": "规划提出加快建设全球资产管理中心，丰富资管行业主体，推动 REITs 市场扩容扩围，打造新型资产管理智能服务平台，并增强金融机构服务能力。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "timeline.sohu.com",
+          "url": "https://timeline.sohu.com/news/B9RWTYLl4O?from=news",
+          "title": "11 月银行罚单量价齐升，反洗钱与外汇成高发区",
+          "summary": "据企业预警通统计，11 月央行等针对银行机构及从业人员共开出罚单 437 张，罚没 2.42 亿元，环比分别增长 102.31% 和 76.64%，反洗钱与外汇为高发区。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "www.unpcn.com",
+          "url": "https://www.unpcn.com/index/tushuo/eyesUnpcnNewsDetail/id/67277.shtml",
+          "title": "浙商证券因未按规定开展客户尽职调查被罚 44.6 万元",
+          "summary": "浙商证券因未按照规定开展客户尽职调查被罚 44.6 万元，系新《金融机构客户尽职调查和客户身份资料及交易记录保存管理办法》施行首年券商又一张尽调罚单。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.zkj.com",
+          "url": "https://www.zkj.com/industry_news/10616.html",
+          "title": "得助智能双录系统完成全栈国产软硬件信创适配",
+          "summary": "得助智能宣布其智能双录系统基于全栈国产软硬件生态完成深度信创适配，推进软硬件国产化替代与技术自主可控，筑牢金融业务安全底座。"
+        },
+        {
+          "tag": "信托资管",
+          "source": "www.jsfund.cn",
+          "url": "https://www.jsfund.cn/main/a/20261209/484311.shtml",
+          "title": "嘉实科创债 ETF 流通规模约 306 亿元，居同标的 ETF 首位",
+          "summary": "截至 2026 年 12 月 3 日，科创债 ETF 嘉实流通规模约 306.08 亿元，居跟踪同标的指数 16 只 ETF 首位，上市以来日均成交额约 63.17 亿元。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "货币政策",
+          "source": "www.163.com",
+          "url": "https://www.163.com/dy/article/LDQGHH4K0519QIKK.html",
+          "title": "揽储旺季中小银行集体降息，部分短期存款利率纳入调整",
+          "summary": "揽储旺季中小银行集体降息，部分三年期利率降至 1.25% 低于大行 1.30%，部分短期期限也被纳入调整，分析认为息差约束优先于短期揽储。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "www.whxinzhou.gov.cn",
+          "url": "https://www.whxinzhou.gov.cn/xwzx_29/tpxw/202612/t20261208_2891149.shtml",
+          "title": "国家发展改革委部署 2027 年春运运力安排等准备工作",
+          "summary": "国家发展改革委召开 2027 年春运工作预备会议，预计春运期间人员流动规模高位运行，自驾出行仍占主导，新能源汽车充电需求进一步增长。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "科技数码",
+          "source": "www.163.com",
+          "url": "https://www.163.com/dy/article/LDQFBD6N05198ETO.html",
+          "title": "华为“智能憨憨”AI 陪伴机器人供不应求，二手溢价 15% 至 40%",
+          "summary": "华为 AI 情感陪伴机器人“智能憨憨”搭载小艺大模型，支持语音对话与多触点触摸互动，内置日记记忆系统，首发售罄后多轮补货仍供不应求，二手溢价 15% 至 40%。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "tech.ifeng.com",
+          "url": "https://tech.ifeng.com/c/8ylPp3afAmn",
+          "title": "亿道集团科技日在深圳举行，聚焦亿灵 AI 产业化落地",
+          "summary": "2026 年 12 月 10 日，亿道集团科技日暨第二届 AI 应用大赛在深圳举行，聚焦亿灵(Ailyn)产业化落地，展示端云协同、智能体应用及企业级 AI 管理能力。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
