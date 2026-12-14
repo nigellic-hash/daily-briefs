@@ -1,0 +1,186 @@
+{
+  "ai_items": [
+    {
+      "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "url": "https://x.com/rohanpaul_ai/status/2132268402618343702",
+      "summary": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。"
+    },
+    {
+      "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2132219006992142626",
+      "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。"
+    },
+    {
+      "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+      "source": "The Decoder：AI News（RSS）",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。"
+    }
+  ],
+  "searched_items": [
+    {
+      "title": "11月房地产非标占比仅0.18%，地产信托彻底凉了？_新浪财经",
+      "source": "cj.sina.cn",
+      "url": "https://cj.sina.cn/articles/view/8385803148/1f3d5338c07201qz9g?from=finance",
+      "summary": "11月房地产非标占比仅0.18%的消息出来后，不少人第一反应是地产信托是不是彻底退出舞台了。先别急着下结论，得把这个数据放在当前的行业大背景里看。\n\n根据用益金融信托研究院2026年12月发布的11月资管信托市场统计，当月非标信托成立规模504.86亿元，环比增长66.52%，但房地产类非标占比确实只有0.18%，几乎没有参与这一轮的投放反弹。这背后其实是多重因素叠加的结果，和整个非标市场的阶段性特征直接相关。\n\n这一轮非标反弹本身就有明确的政策窗口期属性。《资产管理信托管理办法》将于2027年1月1日起施行，对非标业务设置了集中度限制、封闭式管理、期限"
+    },
+    {
+      "title": "长城证券股份有限公司 2026 年面向专业投资者公开发行",
+      "source": "www.lhratings.com",
+      "url": "https://www.lhratings.com/uploads/file/20261208/g544832936a_202612081349086b179a5443a89.pdf",
+      "summary": "# 声 明\n|同业比较||（截至 2025 年末/2025 年）||||||||||\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 主要指标 | 信用等级 | 净资本（亿元） |  | 净资产收益率（% ） | 盈利稳定性（% | ） | 流动性覆盖率（% ） | 净稳定资金率（% ） | 风险覆盖率 （ % | ） | 资本杠杆率 （ % ） |\n| 长城证券 | AAA | 273.53 |  | 7.48 | 25.16 |  | 321.05 | 194.73 | 356.45 |  | "
+    },
+    {
+      "title": "《上海国际金融中心建设“十五五”规划》印发",
+      "source": "www.cls.cn",
+      "url": "https://www.cls.cn/detail/2559711",
+      "summary": "2.加快建设全球资产管理中心。丰富资产管理行业主体，吸引证券资管、保险资管等各类机构在沪集聚。支持资管产品创新，推动不动产投资信托基金（REITs）市场扩容扩围。打造新型资产管理智能服务平台。持续打响全球资产管理中心品牌，高质量举办资产管理系列活动，加强资产管理行业国际交流合作。\n\n3.增强金融机构服务能力。引导各类银行机构提升综合服务水平，有力支持重点领域、重大项目建设。支持证券基金经营机构建设一流投资银行和投资机构。推动保险业更好发挥经济减震器和社会稳定器功能，围绕重点领域提供风险保障和长期稳定资金。深化公募基金改革，强化与投资者利益绑定。发挥期货公"
+    },
+    {
+      "title": "上海市委 市政府印发《上海国际金融中心建设“十五五”规划》的通知_上观新闻",
+      "source": "www.jfdaily.com",
+      "url": "https://www.jfdaily.com/news/detail?id=1229212",
+      "summary": "# 上海市委 市政府印发《上海国际金融中心建设“十五五”规划》的通知\n2 加快建设全球资产管理中心。丰富资产管理行业主体，吸引证券资管、保险资管等各类机构在沪集聚。支持资管产品创新，推动不动产投资信托基金（REITs）市场扩容扩围。打造新型资产管理智能服务平台。持续打响全球资产管理中心品牌，高质量举办资产管理系列活动，加强资产管理行业国际交流合作。\n\n3 增强金融机构服务能力。引导各类银行机构提升综合服务水平，有力支持重点领域、重大项目建设。支持证券基金经营机构建设一流投资银行和投资机构。推动保险业更好发挥经济减震器和社会稳定器功能，围绕重点领域提供风险"
+    },
+    {
+      "title": "畅通实体经济血脉 公募基金如何陪伴新质产业嘉实基金管理有限公司",
+      "source": "www.jsfund.cn",
+      "url": "https://www.jsfund.cn/main/a/20261209/484311.shtml",
+      "summary": "- 移动理财\n- 帮助中心\n- 在线客服\n- 联系我们\n- 加入我们\n理财嘉APP\n\n一站式专业基金理财\n\n嘉实理财嘉APP\n\n一站式专业基金理财\n\n嘉实基金服务号\n\n最新资讯和账户服务\n\n一颗先进制程芯片从架构设计到导入产线往往需数年，一款创新药从临床到出海更要穿越“死亡谷”……在实体经济的创新版图里，越是接近底层技术突破的领域，产业成长的时间周期往往以五年、十年甚至更长维度计算。\n\n漫长的产业培育周期，要求投入其中的资金更具长期属性和回报耐心。\n\n尤其是，以硬科技和生命科学为代表的新质生产力领域，亟须能够跨越周期的长期资本、耐心资本。\n\n围绕这一需求"
+    },
+    {
+      "title": "银行监管月报｜11月罚单量价齐升：反洗钱与外汇成高发区，农商行大额罚单居首 - 搜狐时间线",
+      "source": "timeline.sohu.com",
+      "url": "https://timeline.sohu.com/news/B9RWTYLl4O?from=news",
+      "summary": "# 银行监管月报｜11月罚单量价齐升：反洗钱与外汇成高发区，农商行大额罚单居首\n11月，银行监管处罚数据呈现出明显的“量价齐升”态势。据企业预警通统计，当月央行、金融监管总局、外管局及证监会针对银行机构及从业人员共开出罚单437张，罚没金额高达2.42亿元，较上月分别大幅增长102.31%和76.64%，受罚银行达125家。其中，百万元以上大额罚单共52张，罚没金额1.24亿元，较10月的30张、8187万元显著放量。\n\n银行监管月报｜11月罚单量价齐升：反洗钱与外汇成高发区，农商行大额罚单居首\n\n本月，国有银行依然是罚单和罚没金额的“双料冠军”，共收到"
+    },
+    {
+      "title": "郑州银行领“百万罚单”背后：业绩双增难掩息差收窄，风险消化仍待闯关_大风号_凤凰网",
+      "source": "feng.ifeng.com",
+      "url": "https://feng.ifeng.com/c/8yiSY5H966f",
+      "summary": "证券之星 赵子祥\n\n近日，中国人民银行平顶山市分行披露行政处罚信息，郑州银行平顶山分行因违反金融统计、银行结算账户、人民币流通、反假货币等七项规定，被警告并罚款超百万元，时任公司业务部总经理王某普也被罚款。\n\n证券之星注意到，从经营基本面看，郑州银行前三季度实现营业收入97.01亿元、归母净利润23.98亿元，同比分别增长3.26%和5.21%，但息差收窄、中收下滑、零售贷款风险抬头、核心一级资本承压等问题仍待缓解。\n\n与此同时，行长岗位长期空缺、部分股东股份全部质押冻结、控股子公司合规与资产质量问题，也使这家A+H上市城商行的治理稳定性和风险消化能力持"
+    },
+    {
+      "title": "金融机构高管亿元受贿细节曝光|股权|罚金|干股|受贿罪|洗钱罪_网易订阅",
+      "source": "www.163.com",
+      "url": "https://www.163.com/dy/article/LDQN60A00519DDQ2.html",
+      "summary": "其中，有多次受贿是通过他人代持企业干股。比如，2009年初，某美公司向证监会提交IPO申请即将上市之际，为获得周某帮助，该公司实际控制人王某从其持有的某美公司股份中分出10万股，作价30万元出让给周某，由王某代持。\n\n2010年至2019年，周某利用职务上的便利，为某美公司在G银行某市分行申请贷款等事项提供帮助。2010年1月，某美公司上市。三年禁售期满后，王某将10万股股票出售，所得钱款450万元转入周某指定的账户，周某实际获利420万元。\n\n再如，2012年至2022年，周某利用职务上的便利，为某凌公司从G银行某市分行获得贷款提供帮助。2017年7月"
+    },
+    {
+      "title": "工行广东省分行、深圳市分行原副行长周杰案部分细节首次披露_腾讯新闻",
+      "source": "news.qq.com",
+      "url": "https://news.qq.com/rain/a/20261209A0C5JC00",
+      "summary": "12月9日国际反腐败日，最高检发布6起金融领域职务犯罪典型案例，其中工商银行广东省分行、深圳市分行原副行长周杰案部分细节首次披露，其因受贿罪、违法发放贷款罪、洗钱罪获刑，该案例重点剖析了检察机关聚焦新型隐性股权受贿争议问题，准确界分预期收益型受贿与干股型受贿。\n\n据最高检通报的案例五，周某，男，某银行广东省分行原高级专家，曾任某银行某市分行副行长；2008年至2022年，周某利用担任某银行某市分行副行长职务上的便利，为有关公司贷款、承销票据、融资等提供帮助，非法收受他人财物共计9808万元；2024年9月，深圳市中级人民法院以受贿罪判处周某有期徒刑15年"
+    },
+    {
+      "title": "得助智能基于全栈国产软硬件生态完成双录系统深度信创适配，摆脱海外技术依赖筑牢金融业务安全底座-中关村科金得助智能",
+      "source": "www.zkj.com",
+      "url": "https://www.zkj.com/industry_news/10616.html",
+      "summary": "# 得助智能基于全栈国产软硬件生态完成双录系统深度信创适配，摆脱海外技术依赖筑牢金融业务安全底座\n文章摘要：金融信创的加强建设，已经成为了当今国家金融安全、信息技术全方位的自主可控、行业合规升级的核心战略方向。同时，其各类不同的金融业务系统，也正在全面的推进软硬件国产化替代、技术自主可控，以及智能应用方面的安全体系合规升级。\n\n  智能双录\n\n金融信创的加强建设，已经成为了当今国家金融安全、信息技术全方位的自主可控、行业合规升级的核心战略方向。同时，其各类不同的金融业务系统，也正在全面的推进软硬件国产化替代、技术自主可控，以及智能应用方面的安全体系合规升"
+    },
+    {
+      "title": "诚迈科技亮相2026深圳核博会，赋能核能产业数智化升级 - 诚迈科技",
+      "source": "www.archermind.com",
+      "url": "https://www.archermind.com/16009.html",
+      "summary": "12月8日至10日，第五届中国核能高质量发展大会暨深圳国际核能产业创新博览会在深圳举办。大会以“打造核能发展新生态，绘就能源强国新蓝图”为主题，诚迈科技携信创工作站、龙盒AI一体机与鸿志工业终端亮相，赋能核能行业实现国产化替代与数智化升级。大会期间，诚迈科技联席总裁谢良辉受邀参加核能领袖系列访谈，就公司国产化底座能力服务核工业数智化转型分享了思考与探索。\n\n### 信创工作站：安全可靠、性能强劲\n\n在核能行业数智化转型过程中，保障信息安全可控是重要一环。目前，办公、协同管理等场景已成为信创终端率先规模化落地的领域。诚迈科技作为信创技术先锋企业，打造了覆盖"
+    },
+    {
+      "title": "33款App因个人信息收集使用问题被通报",
+      "source": "www.chinastarmarket.cn",
+      "url": "https://www.chinastarmarket.cn/detail/2356826",
+      "summary": "很抱歉，当前没有启用javascript，网站无法正常访问。请开启以便继续访问。 媒体矩阵 创投日报 财联社 AI daily 科创日报 新消费日报 创业服务 PE/VC服务 城市服务 未上市公司路演笔记 头条 K电报 热话题 K活动 科创板电报 Science and Technology Innovation Express News 2026年04月27日 17:19:19 33款App因个人信息收集使用问题被通报 财联社4月27日电，根据中央网信办、工业和信息化部、公安部联合发布的《关于开展2026年个人信息保护系列专项行动的公告》，依据《网络安"
+    },
+    {
+      "title": "FEDERAL RESERVE RAISES INTEREST RATES - InsuranceNewsNet",
+      "source": "insurancenewsnet.com",
+      "url": "https://insurancenewsnet.com/oarticle/federal-reserve-raises-interest-rates-2",
+      "summary": "# FEDERAL RESERVE RAISES INTEREST RATES. Federal Reserve Chair Kevin Warsh announces an interest rate hike Wednesday following a two-day meeting of the Federal Open Market Committee at the Federal Reserve in Washington. The Fed raised interest rates by a quarter of a percentage p"
+    },
+    {
+      "title": "Fitch warns of worsening outlook for US homebuilders as affordability and inflation pressures mount - PropNewsTime",
+      "source": "propnewstime.com",
+      "url": "https://propnewstime.com/latestnewsstories/NDI1NTM=/fitch-warns-of-worsening-outlook-for-us-homebuilders-as-affordability-and-inflation-pressures-mount",
+      "summary": "**Canara Bank:** RLLR: 8 | 7.15% - 9.85%. **Bank of Baroda:** RLLR: 7.9 | 7.2% - 8.95%. **Bank of Maharashtra:** RLLR: 8.05 | 7% - 9.15%. The outlook for US homebuilders is expected to deteriorate in 2027 as housing affordability challenges and persistent inflation continue to af"
+    },
+    {
+      "title": "Baiying Holdings enters RMB 8.7 million sale-leaseback agreement with Fuxin Real Estate - PropNewsTime",
+      "source": "propnewstime.com",
+      "url": "https://propnewstime.com/latestnewsstories/NDI1NTE=/baiying-holdings-enters-rmb-8-7-million-sale-leaseback-agreement-with-fuxin-real-estate",
+      "summary": "**Canara Bank:** RLLR: 8 | 7.15% - 9.85%. **ICICI Bank:** RLLR: -- | 8.5% - 9.65%. **Bank of Baroda:** RLLR: 7.9 | 7.2% - 8.95%. **Federal Bank:** RLLR: -- | 7.35% - 9.6%. **Bank of Maharashtra:** RLLR: 8.05 | 7% - 9.15%. **Axis Bank:** RLLR: -- | 8% - 9.1%. Baiying Holdings Grou"
+    },
+    {
+      "title": "Net debt of SUZHOU LIEQI INTELLIGENT EQUIP CO – SZSE:301661 - TradingView",
+      "source": "www.tradingview.com",
+      "url": "https://www.tradingview.com/symbols/SZSE-301661/financials-balance-sheet/net-debt/",
+      "summary": "## SUZHOU LIEQI INTELLIGENT EQUIP CO. # Net debt of SUZHOU LIEQI INTELLIGENT EQUIP CO."
+    },
+    {
+      "title": "Price Performance - Yahoo! Finance Canada",
+      "source": "ca.finance.yahoo.com",
+      "url": "https://ca.finance.yahoo.com/compare/HLD.BA",
+      "summary": "Compare up to three stocks to (HLD.BA) by adding the symbol or company name. | Enterprise Value | EV | EV -- | EV -- | EV -- |. | Price to Earnings | Price to Earnings | Price to Earnings -- | Price to Earnings -- | Price to Earnings -- |. | Price to Earnings Per Share | P/E | P/"
+    },
+    {
+      "title": "家在深圳必看：本地生活服务全指南（政务/医疗/缴费/社区一篇搞定）",
+      "source": "kuku.baidu.com",
+      "url": "https://kuku.baidu.com/landing/tscp_doc/e21504c2b28ce873818099546bb0a617",
+      "summary": "常用APP方面，《深圳天气》提供台风暴雨预警与空气质量指数，《深圳书城》可查百万册图书与线下活动，《深圳论坛》覆盖租房、美食、二手交易，《深圳Plus》为官方城市"
+    },
+    {
+      "title": "【甘快看】除雪保畅护通途——全省交通运输部门联动护航群众安全出行_大风号_凤凰网",
+      "source": "feng.ifeng.com",
+      "url": "https://feng.ifeng.com/c/8yhOVonA6wb",
+      "summary": "原标题：除雪保畅护通途——全省交通运输部门联动护航群众安全出行\n\n新甘肃·甘肃日报记者 杜雪琴\n\n12月6日夜间至8日，甘肃迎来大范围降雪降温天气。白银、兰州、甘南、临夏、定西、陇南、天水、平凉、庆阳等市州阴有小到中雪或雨夹雪，其中，甘南东部、兰州南部、定西西部、平凉中东部及太子山沿线达到大雪，河西东部、陇中、陇东南、甘南气温累计下降6℃至8℃，陇东南最低气温下降幅度达8℃至10℃。\n\n截至目前，受降雪降温和道路结冰影响，全省对21条高速28个路段91个收费站入口实施临时交通管控。其中，对18条高速23个路段68个收费站入口所有车辆实施临时交通管控，对6"
+    },
+    {
+      "title": "中东部大范围雨雪持续 江南华南等地降温明显_广州日报大洋网",
+      "source": "news.dayoo.com",
+      "url": "https://news.dayoo.com/society/202612/08/140000_55031631.htm",
+      "summary": "今天（8日），我国中东部地区雨雪范围较大，降水强度将较前期有所减弱。明后天，雨雪将继续减少、减弱。同时，寒潮将影响江南、华南等地，伴随着阴雨，湿冷天气增多，公众请及时添衣，谨防感冒。\n\n中东部雨雪范围仍然较大\n\n降水强度有所减弱\n\n昨天，我国雨雪范围较大，北方多地现大到暴雪，南方部分地区雨势较强。监测显示，青海东部、甘肃东部、陕西中部、山西南部、河南中北部、山东南部、吉林东部、辽宁东部等地出现中到大雪或雨夹雪，局地暴雪；江苏西南部、安徽南部、浙江南部等地部分地区出现大到暴雨，局地大暴雨，并伴有强对流天气。\n\n今天，我国中东部地区较强降水区域有所南移，西北"
+    },
+    {
+      "title": "微报纸-2026年12月08日",
+      "source": "mrdx.cn",
+      "url": "http://mrdx.cn/h5/mrdx/content/20261208/IssueIndex.htm",
+      "summary": "“极端天气下守住安全底线，是衡量一场赛事办赛水平的标尺。”上海市体育局副局长许琦说。面对气象预警，组委会提前一周便与雅培世界马拉松大满贯评估团队密切会商，将"
+    },
+    {
+      "title": "以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好_党中央精神_首都之窗_北京市人民政府门户网站",
+      "source": "www.beijing.gov.cn",
+      "url": "https://www.beijing.gov.cn/ywdt/dzyjs/202612/t20261210_4980669.html",
+      "summary": "深入实施提振消费专项行动，提高公共服务支出占财政支出比重，设立财政金融协同促内需专项资金，培育文旅、家政、康养、数字消费等新增长点；\n\n  从三峡水运新通道工程开工到平陆运河通航，从多条高铁集中开通到首条跨海市域铁路运营，重大项目稳步推进，展现出愈发清晰的经济肌理。\n\n这是2026年8月19日拍摄的广西钦州市区和流经此处的平陆运河（无人机照片）。（曹祎铭 摄）\n\n  今年以来，内需拉动经济增长的主动力和稳定锚作用持续发挥，前三季度对经济增长的贡献率达到74.8%。\n\n  更多数据传递积极信号：1月到10月，社会消费商品和服务零售总额同比增长2.5%；知识"
+    },
+    {
+      "title": "覆盖家庭、创作与企业场景，英特尔携手伙伴拓展智能体NAS应用",
+      "source": "www.intel.cn",
+      "url": "https://www.intel.cn/content/www/cn/zh/newsroom/news/artificial-intelligence/intel-and-partners-collaborate-expanding-ai-agent-nas-applications.html",
+      "summary": "近日，在“智通万象·芯拓新途”英特尔AI NAS解决方案峰会上，英特尔展示了全新智能体NAS计算平台与产品布局蓝图，并携手众多生态伙伴分享了端侧智能体走向规模化落地的丰富成果。期间，Marvis、面壁智能、涂鸦智能、绿联、极空间以及有芒智能等生态伙伴，围绕智慧家庭、垂直企服及跨端协同等核心场景，带来了众多创新成果与落地应用。\n\n## 以平台与连接技术创新，完善智能体NAS产品布局\n\n随着35B MoE、27B等本地大模型加速部署，智能体NAS逐步具备了任务规划、工具调用及多步骤工作流等能力。英特尔面向个人、家庭、创作者及中小企业等用户，基于第三代英特尔®"
+    },
+    {
+      "title": "从存储到智能：智能体 AI 正推动家庭计算走向系统级创新-电子工程专辑",
+      "source": "www.eet-china.com",
+      "url": "https://www.eet-china.com/info/75971.html",
+      "summary": "AI 正在重塑我们与智能设备交互的方式，推动设备从被动响应指令，走向主动理解上下文并采取行动。在家庭场景中，照片、视频、个人文件以及互联设备持续产生的数据，不再只是需要存储的信息，而是逐渐成为 AI 理解用户及其所处环境的重要上下文。\n\n在 AI 技术进步、消费者需求不断演变及技术生态持续壮大的共同推动下，智能家居市场持续发展。IDC 预测，2026 年中国智能家居设备出货量将达到 3 亿台，同比增长 8.8%。\n\n这一趋势正推动网络附加存储（Network Attached Storage，NAS）从家庭数据的“存储中心”，向“智能中枢”演进。根据 I"
+    },
+    {
+      "title": "全屋智能狂卷2026：无人家务起风，家庭AI中枢越来越重要_澎湃号·湃客_澎湃新闻-The Paper",
+      "source": "www.thepaper.cn",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34656252",
+      "summary": "# 本地中枢涌现，把AI留在家里？\n为此，行业给出了一个非常硬核的解法：普及端侧AI，让算力与数据向本地中枢全面回流。\n\n在这个趋势的背后，是硬件成本正在逐年下探的事实。根据云汉芯城的采购信息，类似于瑞芯微RK3566这样的中低端AI SoC的价格已经打到了60元左右，IIM信息更表示超过65%的新上市智能摄像头已集成端侧AI芯片。\n\n全屋智能狂卷2026：无人家务起风，家庭AI中枢越来越重要\n\n（图源：云汉芯城）\n\n当算力足够便宜、体积足够小，把AI留在家里，就成了一件水到渠成的事情。\n\n而在这个趋势里，今年最让人眼前一亮的破局者，既不是传统家电巨头，"
+    },
+    {
+      "title": "端側AI龍頭，又回來了 — TradingView新聞",
+      "source": "tw.tradingview.com",
+      "url": "https://tw.tradingview.com/news/gelonghui:8076788b1acdf:0",
+      "summary": "# 端側AI龍頭，又回來了\n當模型跨越可用門檻並降低了硬件部署難度後，終端形態便開始在消費市場上快速擴散。在這些新興硬件中，桌面機器人與情感陪伴機器人最適合作為觀察消費化落地的樣本。\n\n以華為推出的“智能憨憨”為例，這款AI情感陪伴機器人毛絨玩具搭載了小藝AI大模型，不僅支持自然語音對話和多觸點觸摸互動，還內置了日記記憶系統來沉澱情感連接。\n\n產品上市後，首發貨源迅速售罄，經歷多輪補貨後依然處於供不應求的狀態，甚至在二手交易市場上出現了15%至40%左右的溢價。\n\n除了陪伴機器人，那些早已走入家庭場景中的功能性機器人，在產品升級路徑上也得到了AI的賦能。"
+    },
+    {
+      "title": "端侧AI：算力的“最后一公里”，和一场从“被动响应”到“主动预判”的迁徙丨黄金眼",
+      "source": "www.stcn.com",
+      "url": "https://www.stcn.com/article/detail/4374276.html",
+      "summary": "端侧AI的核心，是把推理能力从云端下沉到设备本地。手机、PC、眼镜、摄像头、机器人、NAS——这些终端在本地完成感知、唤醒和第一层判断，把需要深度思考的任务脱敏后交给云端。\n\n这组成了“端—边—云”的分层架构。云端负责复杂计算和大数据存储，边缘层完成本地实时分析，终端层完成物理世界的感知与控制。端侧不是要取代云端，它要做的是云端够不着的那一段。\n\n数据来源：Frost & Sullivan\n\n02\n\n从3219亿到1.2万亿\n\n一条40%的复合曲线\n\n端侧AI的市场规模，不同口径有差异，但斜率高度一致。\n\n集微咨询的数据：全球端侧AI市场规模从2025年"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "行业新闻",
+          "source": "X：Rohan Paul (@rohanpaul_ai)",
+          "url": "https://x.com/rohanpaul_ai/status/2132268402618343702",
+          "title": "Checkpoint Forensics 估算中国运营方可获取约 12.6 万块 Blackwell GPU",
+          "summary": "Checkpoint Forensics 更新称，中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU，其中约 2.7 万至 4 万块在境内，其余在亚洲离岸集群。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "url": "https://x.com/adocomplete/status/2132219006992142626",
+          "title": "Anthropic 演示 Claude API 中 Agent Skills 直接生成 .pptx 文件",
+          "summary": "Advent of Claude 2026 第 13 天演示：向 Claude Messages 请求加入 Skills 并索要幻灯片，可直接返回真实 .pptx 文件，官方预置及用户上传 Skills 均可加载。"
+        },
+        {
+          "tag": "论文观点",
+          "source": "The Decoder：AI News（RSS）",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          "title": "数学教授评 OpenAI 扩展黎曼猜想证明：依赖 AI 生成论文的全新理论",
+          "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成另两篇论文、不同于人类数论传统的全新理论。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "信托资管",
+          "source": "cj.sina.cn",
+          "url": "https://cj.sina.cn/articles/view/8385803148/1f3d5338c07201qz9g?from=finance",
+          "title": "11月非标信托成立规模环比增66.52%，房地产类占比仅0.18%",
+          "summary": "用益金融信托研究院数据显示，11月非标信托成立规模504.86亿元，环比增长66.52%，房地产类非标占比仅0.18%，几乎未参与本轮反弹。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "timeline.sohu.com",
+          "url": "https://timeline.sohu.com/news/B9RWTYLl4O?from=news",
+          "title": "11月银行罚单量价齐升：反洗钱与外汇成高发区，农商行大额罚单居首",
+          "summary": "企业预警通统计，11月银行机构及从业人员共收罚单437张，罚没2.42亿元，环比增102.31%和76.64%；百万元以上大额罚单52张，反洗钱与外汇为高发区。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "news.qq.com",
+          "url": "https://news.qq.com/rain/a/20261209A0C5JC00",
+          "title": "最高检披露工行深圳分行原副行长周杰案细节，涉受贿、违法放贷、洗钱",
+          "summary": "12月9日最高检发布金融领域职务犯罪典型案例，周杰非法收受财物共计9808万元，2024年9月被深圳中院以受贿罪判处有期徒刑15年。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.zkj.com",
+          "url": "https://www.zkj.com/industry_news/10616.html",
+          "title": "得助智能双录系统完成全栈国产软硬件生态深度信创适配",
+          "summary": "得助智能宣布其智能双录系统基于全栈国产软硬件生态完成深度信创适配，推进金融业务系统软硬件国产化替代与技术自主可控。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "www.cls.cn",
+          "url": "https://www.cls.cn/detail/2559711",
+          "title": "《上海国际金融中心建设“十五五”规划》印发，提出建设全球资产管理中心",
+          "summary": "规划提出丰富资产管理行业主体，吸引证券资管、保险资管等机构在沪集聚，推动REITs市场扩容扩围，打造新型资产管理智能服务平台。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "www.beijing.gov.cn",
+          "url": "https://www.beijing.gov.cn/ywdt/dzyjs/202612/t20261210_4980669.html",
+          "title": "“十五五”开局之年：前三季度内需对经济增长贡献率达74.8%",
+          "summary": "报道称今年以来内需拉动经济增长主动力作用持续发挥，前三季度对经济增长贡献率达74.8%；1至10月社会消费商品和服务零售总额同比增长2.5%。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "科技数码",
+          "source": "www.intel.cn",
+          "url": "https://www.intel.cn/content/www/cn/zh/newsroom/news/artificial-intelligence/intel-and-partners-collaborate-expanding-ai-agent-nas-applications.html",
+          "title": "英特尔携手伙伴拓展智能体NAS应用，覆盖家庭、创作与企业场景",
+          "summary": "英特尔AI NAS解决方案峰会展示智能体NAS计算平台与产品布局，Marvis、面壁智能、涂鸦智能、绿联、极空间等伙伴分享智慧家庭、垂直企服等落地应用。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.eet-china.com",
+          "url": "https://www.eet-china.com/info/75971.html",
+          "title": "IDC预测2026年中国智能家居设备出货量达3亿台，同比增长8.8%",
+          "summary": "IDC预测2026年中国智能家居设备出货量将达3亿台，同比增长8.8%，推动NAS从家庭数据存储中心向智能中枢演进。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.thepaper.cn",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34656252",
+          "title": "端侧AI成本下探：中低端AI SoC价格约60元，超65%新智能摄像头集成端侧芯片",
+          "summary": "云汉芯城采购信息显示瑞芯微RK3566等中低端AI SoC价格已至约60元，IIM信息称超过65%的新上市智能摄像头已集成端侧AI芯片。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
