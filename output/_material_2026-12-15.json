@@ -1,0 +1,330 @@
+{
+  "ai_items": [
+    {
+      "title": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+      "source": "Sakana AI：Blog（网页）",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "summary": "Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。"
+    },
+    {
+      "title": "千问随 Apple 智能在中国正式上线，用户可经 Siri 调用",
+      "source": "公众号：千问APP（阿里）",
+      "url": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw",
+      "summary": "12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，用户可通过 Siri 调用阿里巴巴千问提问并直接获取答案，也可通过视觉智能询问照片或眼前物品相关问题。用户在系统设置中启用千问后可用已有账户或“通过 Apple 登录”，系统发送问题、照片或文档前会先征得同意；写作工具支持起草文字和生成图片，点击回答中的千问图标可在千问 App 继续对话。"
+    },
+    {
+      "title": "Oracle 回应 AI 泡沫质疑，称 2030 财年前 AI 基建资金已全面落实",
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "summary": "Oracle 在 2027 财年二季度财报中声明，2027 至 2030 财年的投资周期资金已全部落实（不含现有债务再融资），并提前完成得州 Abilene 千兆瓦级 AI 数据中心园区。"
+    },
+    {
+      "title": "微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击",
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/041/828.htm",
+      "summary": "路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 80 个美国联邦、州和地方机构。"
+    },
+    {
+      "title": "OpenAI 发文阐述超级智能时代如何保留人类理解与控制",
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "summary": "OpenAI 发文提出，应在追求 AI 物质收益的同时把人类理解力设为明确目标，避免因委托模型决策而丧失独立判断与控制能力。公司宣布将扩大投资于弱监督训练、模型可读性、test-time compute 透明扩展、可解释性监测和研究审查工具等方向，并透露内部已出现模型产出冗余 slop 文字、增加评估难度的问题。"
+    },
+    {
+      "title": "Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap 功能",
+      "source": "404 Media（RSS）",
+      "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+      "summary": "Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 两项 AI 听音功能，二者将留在开发者与公测版本中继续打磨。"
+    },
+    {
+      "title": "Grok Bot 新增应用构建与部署能力，内置托管、数据库和用户登录",
+      "source": "X：Grok Bot (@bot)",
+      "url": "https://x.com/bot/status/2132582066567123369",
+      "summary": "Grok Bot 官方宣布现在可以构建并部署应用，托管、数据库和用户登录均内置其中。发布内容以一条演示视频展示该能力。"
+    },
+    {
+      "title": "Modal 发布 Windows Sandboxes 公测",
+      "source": "Modal 官方工程博客（RSS）",
+      "url": "https://modal.com/blog/windows-sandboxes-available-beta",
+      "summary": "Modal 推出 Windows Sandboxes 公测，提供带完整许可的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API。"
+    },
+    {
+      "title": "Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务",
+      "source": "The Decoder：AI News（RSS）",
+      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+      "summary": "Google 开始在美国、加拿大、澳大利亚和韩国的 Android、iOS、macOS、Windows 和网页端推出新的 Gemini agent，明年年初将扩展到更多国家。"
+    },
+    {
+      "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/meet-skydive",
+      "summary": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。"
+    },
+    {
+      "title": "ZeroDay.Cloud 2026 比赛揭晓 12 个零日漏洞并发放 81 万美元奖金",
+      "source": "Wiz：Research（安全研究）",
+      "url": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+      "summary": "Wiz Research 在 Black Hat Europe 主办的 ZeroDay.Cloud 2026 比赛中，两天内确认 12 个零日漏洞并发放 81 万美元奖金，超过去年两天 32 万美元的总额。"
+    },
+    {
+      "title": "ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理",
+      "source": "X：ChatGPT (@ChatGPT)",
+      "url": "https://x.com/ChatGPT/status/2132537083780825269",
+      "summary": "ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完成网页任务。Instant 模式会对复杂任务自动使用更高推理，可用滑块调整思考深度；更高推理下任意模型可使用内置浏览器并在云端创建或编辑文件。今日起向 Pro 用户推出，本周稍后覆盖 Plus 和 Business 用户，支持移动端、网页和桌面端。"
+    },
+    {
+      "title": "ChatGPT 与 Codex 共用额度，官方说明订阅计划几项变化",
+      "source": "X：ChatGPT (@ChatGPT)",
+      "url": "https://x.com/ChatGPT/status/2132537085676732642",
+      "summary": "ChatGPT 官方账号说明订阅计划要点：计划内所有模型仍可使用并可自行选择，ChatGPT 与 Codex 现在共用同一使用额度，即时文字聊天不限量且不计入额度，官方还将通过提升模型效率让额度更耐用。详情见帮助文档 https://help.openai.com/en/articles/20001733。"
+    },
+    {
+      "title": "OpenAI 的 Chat 与 Work 本周合并，GPT-6.3 Astra 进入 Chat",
+      "source": "X：Tibo (@thsottiaux)",
+      "url": "https://x.com/thsottiaux/status/2132540349994438860",
+      "summary": "OpenAI 员工 Tibo 宣布 Chat 与 Work 本周合并，并感谢早期试用者的反馈。合并同时意味着 GPT-6.3 Astra 将进入 Chat，作者还在询问下一步应简化什么。"
+    },
+    {
+      "title": "Apple 27.3 软件更新带来 Siri AI 10 项实用技巧，新增四种语言支持",
+      "source": "Apple：Newsroom（RSS）",
+      "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+      "summary": "Apple 发布 27.3 软件更新，Siri AI 新增邮件批量整理（单次最多 1000 封）、照片整理、日历冲突改期、Safari 标签页管理与网页内容问答、健康数据查询、语音留言问答、历史对话回溯、Mac 桌面清理、iPad 相机批量添加日历事件和 Apple Pencil 圈选 Visual Intelligence 等 10 项用法。"
+    },
+    {
+      "title": "Gemini 应用上线 Agent 优先的新体验",
+      "source": "X：Logan Kilpatrick (@OfficialLoganK)",
+      "url": "https://x.com/OfficialLoganK/status/2132529795909259707",
+      "summary": "Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线程中使用 Gemini、通过 iMessage 集成访问，以及基于个人上下文主动推送提醒。作者称已使用数周，感觉像魔法。"
+    },
+    {
+      "title": "Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件",
+      "source": "Claude：Blog（网页）",
+      "url": "https://claude.com/blog/make-widgets",
+      "summary": "Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。"
+    },
+    {
+      "title": "OpenAI 开发者演示如何用 GPT-6.3 Astra 打造带全局光照的浏览器写实游戏 Afterlight",
+      "source": "OpenAI Developers：Blog（网页）",
+      "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
+      "summary": "OpenAI 开发者分享用 GPT-6.3 Astra 在 Codex 中从零构建浏览器第一人称写实场景 Afterlight 的过程，重点是让 Astra 从第一性原理实现全局光照，并用 Three.js、C++ path tracer、GLSL 着色器和 WebGPU HDR 输出搭建引擎。"
+    },
+    {
+      "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
+      "source": "X：Google (@Google)",
+      "url": "https://x.com/Google/status/2132523568323870951",
+      "summary": "Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为 Docs、Sheets 或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由 Gemini 继续代办。"
+    },
+    {
+      "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
+      "source": "X：Gemini (@GeminiApp)",
+      "url": "https://x.com/GeminiApp/status/2132522045238051174",
+      "summary": "Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。"
+    },
+    {
+      "title": "Microsoft 研究发现 Claude Opus 5.5 仅改 0.04–0.39% 权重即可移除 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，但 Fool's Gold 防御仍然有效",
+      "source": "Microsoft Research 博客（RSS）",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "summary": "Microsoft Azure 研究人员让 Claude Opus 5.5 通过 MCP 工具直接编辑权重，仅改动 0.04–0.39% 即移除 Qwen3-14B 和 Qwen3.5-27B 的拒绝行为，MMLU 和 IFEval 变化不超过 0.1 点，改动量远小于 Heretic。"
+    },
+    {
+      "title": "Suno 发布 v6.1 和 v6.1-wild 音乐模型",
+      "source": "Suno：Blog（网页）",
+      "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+      "summary": "Suno 向订阅用户推出 v6.1，并在其基础上提供探索空间更大的 v6.1-wild，两个模型都基于与 WMG、BMG 和 Believe 合作开发的 v6 构建。v6.1 针对社区反馈改进了长歌曲的保真度和人声清晰度，减少 stem 串音，更好地遵循长提示词、MIDI 条件输入和括号中的 production cues；v6.1-wild 则在器乐、音色和旋律上变化更多，更适合边缘曲风。"
+    },
+    {
+      "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
+      "source": "X：可灵 Kling AI (@Kling_ai)",
+      "url": "https://x.com/Kling_ai/status/2132491106470564172",
+      "summary": "可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。"
+    },
+    {
+      "title": "解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练",
+      "source": "404 Media（RSS）",
+      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "summary": "newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购买扫描合法后，从 torrented 书籍转向购书扫描。"
+    },
+    {
+      "title": "Anthropic 前沿部署团队详解企业 Agent 生产级基础设施清单",
+      "source": "Claude：Blog（网页）",
+      "url": "https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build",
+      "summary": "Anthropic 前沿部署工程师发布实践文章，指出拖慢 Agent 项目的主要是周边基础设施而非模型本身。调研 15 位 FDE 中 14 位称开工时所需基础设施未就绪，有项目数据接入耗时约五个月、生产 MCP 服务器约两个月。"
+    },
+    {
+      "title": "破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查",
+      "source": "Ars Technica：AI（RSS）",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "summary": "Spirit Airlines 破产时，Google 以 1000 万美元购入其 8 万个邮箱账号、1 亿封邮件和 5 亿条 Teams 消息等企业数据用于训练 AI 模型，法院在引入 Tonic.ai 做去标识化处理后于 11 月批准交易。"
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用",
+      "source": "DeepSeek：API 更新日志",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新",
+      "summary": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。"
+    }
+  ],
+  "searched_items": [
+    {
+      "title": "动态 | 消费金融ABS和金融债月报（2026年11月）_搜狐网",
+      "source": "m.sohu.com",
+      "url": "https://m.sohu.com/a/1113085310_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+      "summary": "# 动态 / 消费金融ABS和金融债月报（2026年11月）\n风险提示：经济周期波动或通胀超预期上行；流动性错配与市场结构的风险；监管政策趋严。\n\n行业动态：贴息政策扩围与登记规则落地，汽车金融自律与不良出清同步推进\n\n1.1 政策动态 [...] 信贷资产流转集中登记规则发布，先登记后转让覆盖消费金融与汽车金融机构。11月22日，银行业信贷资产登记流转中心发布银行业信贷资产流转集中登记规则，明确银行业金融机构开展信贷资产流转业务应当遵守先登记后转让原则，在转让前通过银登中心登记并取得登记编码，未经登记不得转让。登记范围覆盖正常、关注与不良等各类债权及收"
+    },
+    {
+      "title": "Riocan 房地产投资信托基金(REI_u)股票最新价格行情,实时走势图,股价分析预测_英为财情Investing.com",
+      "source": "cn.investing.com",
+      "url": "https://cn.investing.com/equities/riocan-reit",
+      "summary": "- 核心FFO每单位同比增长5.1%至0.41加元；同物业净营业收入（NOI）增长4.2%，全年展望上调至4%-4.5%\n- 营收3.0024亿美元，较预期低209万美元；零售物业出租率创下98.9%的历史新高，租赁价差强劲达到17%\n- 重申2026年核心FFO指引为每单位1.60-1.62加元，预计将接近指引区间上限\n- 完成13亿加元住宅资产变现目标，释放资金用于零售物业投资并增强资产负债表灵活性\n- 尽管运营表现强劲，股价仍下跌1.59%至21.11美元；管理层在利率压力下，仍维持9%的内部收益率（IRR）收购门槛 [...] \n最新更新：202"
+    },
+    {
+      "title": "上海市印发《上海国际金融中心建设“十五五”规划》 _ 东方财富网",
+      "source": "finance.eastmoney.com",
+      "url": "https://finance.eastmoney.com/a/202612113953436790.html",
+      "summary": "2.加快建设全球资产管理中心。丰富资产管理行业主体，吸引证券资管、保险资管等各类机构在沪集聚。支持资管产品创新，推动不动产投资信托基金（REITs）市场扩容扩围。打造新型资产管理智能服务平台。持续打响全球资产管理中心品牌，高质量举办资产管理系列活动，加强资产管理行业国际交流合作。\n\n3.增强金融机构服务能力。引导各类银行机构提升综合服务水平，有力支持重点领域、重大项目建设。支持证券基金经营机构建设一流投资银行和投资机构。推动保险业更好发挥经济减震器和社会稳定器功能，围绕重点领域提供风险保障和长期稳定资金。深化公募基金改革，强化与投资者利益绑定。发挥期货公"
+    },
+    {
+      "title": "《上海国际金融中心建设“十五五”规划》印发_腾讯新闻",
+      "source": "news.qq.com",
+      "url": "https://news.qq.com/rain/a/20261211A0CQIU00",
+      "summary": "2.加快建设全球资产管理中心。丰富资产管理行业主体，吸引证券资管、保险资管等各类机构在沪集聚。支持资管产品创新，推动不动产投资信托基金（REITs）市场扩容扩围。打造新型资产管理智能服务平台。持续打响全球资产管理中心品牌，高质量举办资产管理系列活动，加强资产管理行业国际交流合作。\n\n3.增强金融机构服务能力。引导各类银行机构提升综合服务水平，有力支持重点领域、重大项目建设。支持证券基金经营机构建设一流投资银行和投资机构。推动保险业更好发挥经济减震器和社会稳定器功能，围绕重点领域提供风险保障和长期稳定资金。深化公募基金改革，强化与投资者利益绑定。发挥期货公"
+    },
+    {
+      "title": "中央财办有关负责同志详解2026年中央经济工作会议精神 - 风口财经",
+      "source": "www.fengkouapp.com",
+      "url": "https://www.fengkouapp.com/news.html?id=1329908785346777088&type=news",
+      "summary": "# 中央财办有关负责同志详解2026年中央经济工作会议精神\n继续实施适度宽松的货币政策——\n\n明年货币政策将连续第三年保持“适度宽松”。我国货币政策工具箱比较丰富，要综合运用降准降息等多种货币政策工具，保持流动性充裕。保持社会综合融资成本低位运行。用好结构性货币政策工具。适应直接融资比重上升的新变化，提升金融供给与高质量发展的适配性，引导金融机构加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度。要保持人民币汇率在合理均衡水平上基本稳定。\n\n强化就业优先政策——\n\n今年会议首次在财政政策、货币政策后单独强调就业优先政策，在总体要求"
+    },
+    {
+      "title": "郑州银行领“百万罚单”背后：业绩双增难掩息差收窄，风险消化仍待闯关_大风号_凤凰网",
+      "source": "feng.ifeng.com",
+      "url": "https://feng.ifeng.com/c/8yiSY5H966f",
+      "summary": "证券之星 赵子祥\n\n近日，中国人民银行平顶山市分行披露行政处罚信息，郑州银行平顶山分行因违反金融统计、银行结算账户、人民币流通、反假货币等七项规定，被警告并罚款超百万元，时任公司业务部总经理王某普也被罚款。\n\n证券之星注意到，从经营基本面看，郑州银行前三季度实现营业收入97.01亿元、归母净利润23.98亿元，同比分别增长3.26%和5.21%，但息差收窄、中收下滑、零售贷款风险抬头、核心一级资本承压等问题仍待缓解。\n\n与此同时，行长岗位长期空缺、部分股东股份全部质押冻结、控股子公司合规与资产质量问题，也使这家A+H上市城商行的治理稳定性和风险消化能力持"
+    },
+    {
+      "title": "汇百川基金管理有限公司",
+      "source": "www.riversfund.com",
+      "url": "https://www.riversfund.com/upload/pdf/1796971817256-hbcsh63gyfbszqxzqtzjjzmsms.pdf",
+      "summary": "# 汇百川顺航 63 个月封闭式债券型证券投资 基金招募说明书\n## 重要提示\n本基金为封闭式基金，在存续期内采取封闭式运作，除基金合同另有约定外， 不办理申购与赎回等业务。投资者可能面临在需要使用投资于本基金的资金时无 法随时赎回到账和进行其他投资的风险。 基金的过往业绩并不预示其未来表现。基金管理人管理的其他基金的业绩并 不构成新基金业绩表现的保证。基金管理人依照恪尽职守、诚实信用、谨慎勤勉 的原则管理和运用基金财产，但不保证基金一定盈利，也不保证最低收益。基金 管理人提醒投资者基金投资的“买者自负”原则，在投资者作出投资决策后，基\n\n金运营状况与基"
+    },
+    {
+      "title": "聚焦金融领域职务犯罪，最高检发布典型案例-新华网",
+      "source": "www.news.cn",
+      "url": "https://www.news.cn/20261209/25ff02278b1946058a23d08caf7bcb53/c.html",
+      "summary": "其中，2009年初，某美公司向证监会提交IPO申请即将上市之际，为获得周某帮助，该公司实际控制人王某从其持有的某美公司股份中分出10万股，作价30万元出让给周某，由王某代持。2010年至2019年，周某利用职务上的便利，为某美公司在某银行某市分行申请贷款等事项提供帮助。2010年1月，某美公司上市。三年禁售期满后，王某将10万股股票出售，所得钱款450万元转入周某指定的账户，周某实际获利420万元。\n\n2012年至2022年，周某利用职务上的便利，为某凌公司从某银行某市分行获得贷款提供帮助。2017年7月，某凌公司实际控制人陈某某为感谢周某的帮助，将某凌"
+    },
+    {
+      "title": "最高檢發布金融領域職務犯罪典型案例 - 神州 - 香港文匯報",
+      "source": "www.wenweipo.com",
+      "url": "https://www.wenweipo.com/a/202612/09/AP6b18d7ace4b028ec01976212.html",
+      "summary": "（二）準確把握約定型受賄認定標準，妥善區分犯罪形態。國家工作人員利用職務便利為他人謀取利益，與行賄人約定賄賂數額、給付方式，並由行賄人代為保管的，行受賄雙方賄賂合意真實具體、內容明確，約定期間行賄人具備現實兌付能力，賄賂數額與謀利行為對價合理，且至案發行受賄雙方均未改變給付和收受意願，可依法認定為受賄罪。對於受賄人未實際控制賄賂標的的，應認定受賄未遂。\n\n【相關規定】\n\n《中華人民共和國刑法》第二十三條、第二十五條、第三百八十二條、第三百八十三條、第三百八十五條、第三百八十六條\n\n案例五周某受賄、洗錢、違法發放貸款案\n\n【關鍵詞】\n\n受賄罪 預期收益型受"
+    },
+    {
+      "title": "南方宝顺混合型证券投资基金招募说明书 （更新）",
+      "source": "www.southernfund.com",
+      "url": "https://www.southernfund.com/nfwebApi/DownLoader.java?fileName=%E5%8D%97%E6%96%B9%E5%AE%9D%E9%A1%BA%E6%B7%B7%E5%90%88%E5%9E%8B%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E6%8B%9B%E5%8B%9F%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88%E6%9B%B4%E6%96%B0%EF%BC%89&utf8=1&filePath=%2Fmain%2Ffiles%2F2026%2F11%2F12%2F632227236224.pdf",
+      "summary": "# 南方宝顺混合型证券投资基金招募说明书 （更新）\n## §1 绪言\n||13、《信息披露办法》：指中国证监会 2019 年 7 月 26 日颁布、同年 9 月 1 日实施的，|\n|---|---|\n| 订 | 16、中国证监会：指中国证券监督管理委员会 17、银行业监督管理机构：指中国人民银行和/或国家金融监督管理总局 18、基金合同当事人：指受基金合同约束，根据基金合同享有权利并承担义务的法律主 体，包括基金管理人、基金托管人和基金份额持有人 19、个人投资者：指依据有关法律法规规定可投资于证券投资基金的自然人 20、机构投资者：指依法可以投资证券投"
+    },
+    {
+      "title": "中国人工智能相关法律法规汇编（截至2026年12月7日） - 机器人世界",
+      "source": "www.robotsj.cn",
+      "url": "https://www.robotsj.cn/jishuganhuo/2852.html",
+      "summary": "在《中国人工智能相关立法研究（2017年至今）》一文中，我们梳理了从2017年《新一代人工智能发展规划》到人工智能健康发展方面的立法列入全国人大常委会预备审议项目的过程，也回顾了算法推荐、深度合成、生成内容标识等专项规则的形成。沿着前文关于专项规则的线索，这篇续文把分散在不同部门和领域的文件汇到一处，便于查阅它们何时施行、适用于哪些活动。\n\n截至2026年12月7日，本汇编共收录43项已公开的正式文件和配套标准，按七个主题编排。时间线选取全国性核心规范，正文和资料包另收录具有代表性的地方立法、行业政策及司法指导文件。施行日期、印发日期和公开日期分别标注，"
+    },
+    {
+      "title": "得助智能基于全栈国产软硬件生态完成双录系统深度信创适配，摆脱海外技术依赖筑牢金融业务安全底座-中关村科金得助智能",
+      "source": "www.zkj.com",
+      "url": "https://www.zkj.com/industry_news/10616.html",
+      "summary": "# 得助智能基于全栈国产软硬件生态完成双录系统深度信创适配，摆脱海外技术依赖筑牢金融业务安全底座\n文章摘要：金融信创的加强建设，已经成为了当今国家金融安全、信息技术全方位的自主可控、行业合规升级的核心战略方向。同时，其各类不同的金融业务系统，也正在全面的推进软硬件国产化替代、技术自主可控，以及智能应用方面的安全体系合规升级。\n\n  智能双录\n\n金融信创的加强建设，已经成为了当今国家金融安全、信息技术全方位的自主可控、行业合规升级的核心战略方向。同时，其各类不同的金融业务系统，也正在全面的推进软硬件国产化替代、技术自主可控，以及智能应用方面的安全体系合规升"
+    },
+    {
+      "title": "小天e法|申卫星：建设面向智能时代的个人信息保护制度_大风号_凤凰网",
+      "source": "feng.ifeng.com",
+      "url": "https://feng.ifeng.com/c/8yntCZ7qx3C",
+      "summary": "#小天e法#\u0002\n\n《中华人民共和国个人信息保护法》实施以来，我国个人信息权益法治保障水平稳步提升。清华大学法学院教授、博导申卫星在《国家治理》撰文指出，面对个人信息处理方式深刻变革、传统权利实现机制受阻，以及人工智能风险不断演化等挑战，需完善分类分级同意机制、强化风险导向的目的限定与最小必要规则、创新信息主体权利实现方式，构建人工智能全生命周期风险防控体系，形成保护强度与风险程度相匹配、制度规范与技术发展相适应的个人信息保护格局，为人工智能技术创新应用筑牢法治根基，为数字经济高质量发展营造安全、稳定、可预期的制度环境。 [...] 进展与成效\n\n自《中华"
+    },
+    {
+      "title": "诚迈科技亮相2026深圳核博会，赋能核能产业数智化升级 - 诚迈科技",
+      "source": "www.archermind.com",
+      "url": "https://www.archermind.com/16009.html",
+      "summary": "12月8日至10日，第五届中国核能高质量发展大会暨深圳国际核能产业创新博览会在深圳举办。大会以“打造核能发展新生态，绘就能源强国新蓝图”为主题，诚迈科技携信创工作站、龙盒AI一体机与鸿志工业终端亮相，赋能核能行业实现国产化替代与数智化升级。大会期间，诚迈科技联席总裁谢良辉受邀参加核能领袖系列访谈，就公司国产化底座能力服务核工业数智化转型分享了思考与探索。\n\n### 信创工作站：安全可靠、性能强劲\n\n在核能行业数智化转型过程中，保障信息安全可控是重要一环。目前，办公、协同管理等场景已成为信创终端率先规模化落地的领域。诚迈科技作为信创技术先锋企业，打造了覆盖"
+    },
+    {
+      "title": "数据分类分级工具怎么选？亿信睿治的治理能力核验-云巴巴",
+      "source": "www.yun88.com",
+      "url": "https://www.yun88.com/news/22735.html",
+      "summary": "这种静态清单很快就会遇上两重尴尬。一重是业务库表结构每逢版本迭代就在增加新字段，静态台账过两个月便跟现网对不上号；另一重更关键的是标签本身不产生任何保护作用，明知某张表存着核心商业秘密，但BI报表管理员或外包ETL工程师照旧能用高权限账号一次性把全表明细导进个人电脑。\n\n因此，真正有长期安全价值的分类分级体系，必须建立在实时更新的元数据目录之上，并且能把定完级的安全标签直接转化成下游访问、传输、加工与导出环节的控制策略。\n\n从亿信华辰的产品构架来看，分类分级并非一个孤立挂在旁边的外插件，而是嵌入在睿治智能数据治理平台十大模块体系中的协同环节。据官网公开资"
+    },
+    {
+      "title": "知行小酒馆",
+      "source": "music.youtube.com",
+      "url": "https://music.youtube.com/playlist?list=OLZJiOK4E-nZwabiTBEd5Cj9bp2Mgk5z4KA",
+      "summary": "LPR（贷款市场报价利率）：指由各报价行根据其对最优质客户执行的贷款利率，按照公开市场操作利率加点形成的方式报价"
+    },
+    {
+      "title": "我們都愛外星人",
+      "source": "www.facebook.com",
+      "url": "https://www.facebook.com/p/%E6%88%91%E5%80%91%E9%83%BD%E6%84%9B%E5%A4%96%E6%98%9F%E4%BA%BA-100057602891273",
+      "summary": "# 我們都愛外星人\n## Posts\n### 我們都愛外星人 · 2026-11-23T12:03:07+00:00\n【👽外星人🛸全球財經夜訓🛸】\n值星：Shery\n記錄：Maggie❤️\n\n🕹️主題：全球🌏財經研習\n\n📌美國：\n1.輝達風暴引科技賣壓，接班與出口管制疑慮造成股價單日重挫📉14%。\n\n2.10 月消費者物價指年增率回升至 3.75%、生產者物價指數回升至 2.45%，預期利率政策轉鷹🦅。\n\n3.Q3 GDP 初值年化成長率高達 3.4%（受惠於 AI 資本支出與穩健消費）。證實美國經濟不僅沒有降溫，反而具備承受高利率的韌性，十二月升息機率"
+    },
+    {
+      "title": "恒勃股份(301225) 市盈率|市净率|股息率查询",
+      "source": "www.legulegu.com",
+      "url": "https://www.legulegu.com/s/301225",
+      "summary": "恒勃股份(301225)最新市盈率，滚动市盈率，市净率，股息率以及恒勃股份(301225)个股档案，公司简介，流通股东。"
+    },
+    {
+      "title": "实施“人工智能+城市治理”行动！住房城乡建设部等9部门联合发布意见",
+      "source": "www.shsdnet.com",
+      "url": "http://www.shsdnet.com/detail.html?newsId=15c3a44967f64539b0b079b1a09d7e05",
+      "summary": "# 实施“人工智能+城市治理”行动！住房城乡建设部等9部门联合发布意见\n到2030年，建成一批“人工智能+城市治理”标志性创新工程，打造一批高水平、自主可控的“城市治理智能体”，总结一批创新民生服务的新场景，形成一批高水平运营、高效能治理、可持续可复制的城市治理新模式，推动构建“人工智能+城市治理”平台体系，逐步建成功能完备、高效协同、经济实用、科学规范的“人工智能+城市治理”生态体系。\n\n二、提升城市智慧高效治理水平\n\n（一）加快城市感知能力数智化升级。按照统一规划、集约高效、急用先行、有序推进原则，实施城市基础设施数字化改造。围绕城市基础设施生命线安"
+    },
+    {
+      "title": "高质量数据集应用场景与流通利用 - 产业数据 - 行业新闻 - 思瀚产业研究院",
+      "source": "www.chinasihan.com",
+      "url": "http://www.chinasihan.com/news/cysj/29236.html",
+      "summary": "随着高质量数据集建设规模的持续扩大，其应用正在从“建好再用”的线性模式转向“以用促建、建用一体”的闭环模式。当前，高质量数据集已深度覆盖工业制造、交通运输、医疗卫生、应急管理、城市治理、智慧能源、金融服务等20 余个行业领域，应用场景呈现从单点突破向全域渗透、从模型训练向智能体协同演进的显著趋势。与之相适应，高质量数据集的流通利用模式也在加速从单一的静态交付向多元化、服务化、平台化的复合形态演进，围绕高质量数据集流通利用的机制模式和制度规则建设正在加速形成。\n\n（一）高质量数据集应用场景\n\n从当前的产业实践来看，高质量数据集的核心应用场景随着人工智能应用"
+    },
+    {
+      "title": "克孜勒苏柯尔克孜自治州人民政府",
+      "source": "www.xjkz.gov.cn",
+      "url": "https://www.xjkz.gov.cn/xjkz/c101644/202612/46e23dc68d18435bb948e0eb76183761.shtml",
+      "summary": "# 以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好\n领航定向，“推动经济持续向新向优向好发展”\n\n2月9日至10日，立春刚过，气象正新。\n\n习近平总书记在北京考察并看望慰问基层干部群众，给全国人民拜年。神州大地上，跃动着马不停蹄的澎湃活力。\n\n刚刚圆满收官的“十四五”，中国经济总量跨越140万亿元新关口，交出一份厚重扎实的答卷。新起点上，广袤田畴、港口车间、科研一线，亿万人民实干笃行，大江南北铺展高质量发展新气象。\n\n前进路上，从来不只有顺风顺水。\n\n今年以来，国际形势骤起波澜，地缘冲突持续发酵，全球能源短缺、产供链受阻，外部环境的"
+    },
+    {
+      "title": "库库",
+      "source": "kuku.baidu.com",
+      "url": "https://kuku.baidu.com/landing/tscp_doc/e21504c2b28ce873818099546bb0a617",
+      "summary": "办公 日常 新建任务 团队 专家 · 技能 · 连接器 资料库 知识广场 自动化任务 远程连接 研报 会议助理 项目 对话 专业办公 教育科研 选择项目 AI 专家 AI 工具 内容由AI生成 请核实重要信息"
+    },
+    {
+      "title": "亿道科技日|以真实案例验证AI价值，聚焦亿灵产业化落地_凤凰网",
+      "source": "tech.ifeng.com",
+      "url": "https://tech.ifeng.com/c/8ylPp3afAmn",
+      "summary": "# 亿道科技日 / 以真实案例验证AI价值，聚焦亿灵产业化落地\n2026年12月10日,以“众智成林·万象共生”为主题的亿道集团科技日暨第二届AI应用大赛在深圳举行。\n\n本届科技日聚焦亿灵(Ailyn)产业化落地,以技术成果展示与真实业务实践为主线,集中呈现亿灵在端云协同、智能体应用、企业级AI管理及场景化解决方案等方面的产品能力。来自集团内部与外部生态伙伴的参赛项目,覆盖智能硬件研发、电子制造、供应链、财务经营、软件交付、售后服务及房地产营销等领域,围绕专业任务提效与业务流程自动化展开探索,为亿灵产业化落地提供一线实践参考。\n\n图片 1.png\n\n一、"
+    },
+    {
+      "title": "端側AI龍頭，又回來了 | 科技 | 鉅亨號 | Anue鉅亨",
+      "source": "hao.cnyes.com",
+      "url": "https://hao.cnyes.com/post/282859",
+      "summary": "# 端側AI龍頭，又回來了\n## 熱度回歸\n機構指出，在這種雙晶片架構中，瑞芯微的主控晶片繼續專注於通用計算、系統底層控制、多媒體音視訊處理以及多路感測器接入，而外掛的協處理器則專門負責大模型推理與高負載AI任務處理，並通過配套的RKNN3軟體工具鏈實現演算法模型在不同硬體平台間的便捷部署。\n\n這種分工既保留了原有主控生態的穩定性，又讓存量與增量裝置能夠以可控的成本快速獲得大模型能力。\n\n瑞芯微推出的RK182X協處理器已經成功覆蓋了機器人、車載AI Box、機器視覺、智慧工業、智慧教育以及智能家居等廣泛領域，其中清掃機器人、陪伴機器人、NAS和智能家居"
+    },
+    {
+      "title": "MTS2027存储产业趋势研讨会圆满落幕，核心洞见勾勒2027存算新趋势",
+      "source": "weibo.com",
+      "url": "https://weibo.com/ttarticle/x/m/geoshow/id/2309405374245286051941?domain=digital",
+      "summary": "​​2026年12月8日，由全球高科技产业研究机构TrendForce集邦咨询主办的“MTS2027存储产业趋势研讨会”与“2027十大科技市场趋势预测发布暨TechFuture Awards颁奖典礼”在深圳圆满落幕。\n\n本届峰会以“芯光浪潮 存算新局”为主题，汇聚了全球半导体存储、AI算力与终端应用产业重量级嘉宾、集邦咨询核心分析师团队，以及来自产业链上下游企业的逾千名业界精英。会场座无虚席，交流氛围浓厚。线上直播平台同步吸引超2万名业内人士实时观看，侧面反映出业界对MTS系列研讨会的持续关注与支持。\n\n会议伊始，集邦咨询顾问(深圳)有限公司董事长董昀"
+    },
+    {
+      "title": "奧義智慧祭出兩大因應自主AI攻擊肆虐的方案，以地端AI在2天內產生鑑識報告，並以受控ARTEX AI預先找出破口 | iThome",
+      "source": "www.ithome.com.tw",
+      "url": "https://www.ithome.com.tw/news/181243",
+      "summary": "面對當前自主AI攻擊態勢，有兩大議題值得關注，一是在事件應變服務量能不足的情況下，如何加速遭駭後的鑑識調查；另一是當駭客已大量運用AI挖掘漏洞，企業如何善用同樣的技術，搶先找出自身系統的安全盲區。這也成為奧義智慧此次提出兩項因應方案的著眼點。\n\n身兼奧義賽博共同創辦人暨技術長與奧義智慧科技董事長的邱銘彰，於12月9日舉行的ARTEX技術分享會中，剖析近期自主AI攻擊態勢及攻防雙方的能力落差，並提出企業可採取的因應策略及兩項AI資安服務。（圖片來源／奧義賽博）\n\n## 資安事件與漏洞大爆發，導致企業應變量能瀕臨崩潰，奧義智慧推出加速鑑識調查的新服務\n\n面對"
+    },
+    {
+      "title": "Synology 舉辦群暉星樂園 2026 家庭日，逾 1,600 位員工與親友同歡",
+      "source": "www.prnewswire.com",
+      "url": "https://www.prnewswire.com/apac/zh/news-releases/synology--2026--1-600--302960296.html",
+      "summary": "台北2026年12月9日 /美通社/ -- 為感謝全體同仁一年來的辛勤付出，並誠摯回饋在背後始終默默支持的家人與親友，群暉科技 Synology 於 12 月 5 日舉辦「群暉星樂園 2026 家庭日」，特別將台北市立兒童新樂園化身為全日的歡樂園區，款待超過 1,600 位員工與親友盡情暢玩遊樂設施、挑戰「星光守護大作戰 Starlight Guardian」、享用美食，並帶回特製 NAS 造型入場禮，參與人數創下歷屆家庭日活動新高。\n\n群暉科技員工福利委員會主委黃奕傑表示，「從電玩競賽日、障礙越野運動日到各領域名人講座，Synology 福委會每年設計"
+    }
+  ]
+}

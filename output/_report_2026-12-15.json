@@ -1,0 +1,127 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "模型发布",
+          "source": "Sakana AI：Blog（网页）",
+          "url": "https://sakana.ai/sakana-code-release/",
+          "title": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+          "summary": "Sakana AI 发布开源编码 Agent Sakana Code（Apache 2.0）和新一代编排模型 Fugu Max v2，API 定价每 1M token $1.0/$4.5/$0.1。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "公众号：千问APP（阿里）",
+          "url": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw",
+          "title": "千问随 Apple 智能在中国正式上线，用户可经 Siri 调用",
+          "summary": "12月15日 Apple 智能在中国上线，用户可通过 Siri 调用千问提问，也可用视觉智能询问照片或物品相关问题。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "TechCrunch：AI（RSS）",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "title": "Oracle 回应 AI 泡沫质疑，称 2030 财年前 AI 基建资金已全面落实",
+          "summary": "Oracle 在 2027 财年二季度财报中声明，2027 至 2030 财年投资周期资金已全部落实，并提前完成得州 Abilene 千兆瓦级 AI 数据中心园区。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "IT之家·人工智能",
+          "url": "https://www.ithome.com/1/041/828.htm",
+          "title": "微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击",
+          "summary": "路透社报道称，黑客利用微软 IIS 近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 80 个美国联邦、州和地方机构。"
+        },
+        {
+          "tag": "论文观点",
+          "source": "OpenAI 官网动态",
+          "url": "https://openai.com/index/preserving-human-understanding",
+          "title": "OpenAI 发文阐述超级智能时代如何保留人类理解与控制",
+          "summary": "OpenAI 发文提出应将人类理解力设为明确目标，并宣布扩大投资于弱监督训练、模型可读性、可解释性监测和研究审查工具等方向。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "监管合规",
+          "source": "m.sohu.com",
+          "url": "https://m.sohu.com/a/1113085310_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "消费金融ABS和金融债月报（2026年11月）",
+          "summary": "11月22日银登中心发布信贷资产流转集中登记规则，明确先登记后转让原则，覆盖正常、关注与不良等各类债权。"
+        },
+        {
+          "tag": "信托资管",
+          "source": "finance.eastmoney.com",
+          "url": "https://finance.eastmoney.com/a/202612113953436790.html",
+          "title": "上海市印发《上海国际金融中心建设“十五五”规划》",
+          "summary": "规划提出加快建设全球资产管理中心，推动不动产投资信托基金（REITs）市场扩容扩围，打造新型资产管理智能服务平台。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "feng.ifeng.com",
+          "url": "https://feng.ifeng.com/c/8yiSY5H966f",
+          "title": "郑州银行领“百万罚单”背后：业绩双增难掩息差收窄，风险消化仍待闯关",
+          "summary": "郑州银行平顶山分行因违反金融统计、银行结算账户、人民币流通、反假货币等七项规定，被警告并罚款超百万元。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "www.news.cn",
+          "url": "https://www.news.cn/20261209/25ff02278b1946058a23d08caf7bcb53/c.html",
+          "title": "聚焦金融领域职务犯罪，最高检发布典型案例",
+          "summary": "最高检发布金融领域职务犯罪典型案例，其中周某受贿、洗钱、违法发放贷款案涉及以股份代持方式收受利益。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.zkj.com",
+          "url": "https://www.zkj.com/industry_news/10616.html",
+          "title": "得助智能基于全栈国产软硬件生态完成双录系统深度信创适配",
+          "summary": "得助智能宣布基于全栈国产软硬件生态完成双录系统深度信创适配，推进金融业务系统软硬件国产化替代。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "货币政策",
+          "source": "www.fengkouapp.com",
+          "url": "https://www.fengkouapp.com/news.html?id=1329908785346777088&type=news",
+          "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
+          "summary": "中央财办表示明年货币政策将连续第三年保持“适度宽松”，综合运用降准降息等工具，保持流动性充裕和社会综合融资成本低位运行。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "科技数码",
+          "source": "www.ithome.com.tw",
+          "url": "https://www.ithome.com.tw/news/181243",
+          "title": "奧義智慧祭出兩大因應自主AI攻擊肆虐的方案",
+          "summary": "奧義智慧推出地端AI鑑識報告服務與受控ARTEX AI方案，以因應自主AI攻擊態勢並預先找出系統安全盲區。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "hao.cnyes.com",
+          "url": "https://hao.cnyes.com/post/282859",
+          "title": "端側AI龍頭，又回來了",
+          "summary": "瑞芯微推出RK182X協處理器，專責大模型推理與高負載AI任務，已覆蓋機器人、車載AI Box、機器視覺等領域。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
