@@ -1,0 +1,120 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "行业新闻",
+          "source": "TechCrunch：AI（RSS）",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "title": "前研究员指称 OpenAI 与 Anthropic 为竞争放宽安全标准",
+          "summary": "四州总检察长诉讼新公开的宣誓证词称，Anthropic 在 Claude Opus 4 发布前八天放宽安全要求，OpenAI 由发布团队自批安全案例。"
+        },
+        {
+          "tag": "模型发布",
+          "source": "Google Blog：AI（RSS）",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+          "summary": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "Meta：Newsroom · AI（RSS）",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "title": "Meta 发布 Muse Video 2 和 Muse Image 2 创作功能",
+          "summary": "Muse Video 2 可生成最长 30 秒音画同步片段，支持多场景拼接与关键帧编辑；Muse Image 2 提供更真实的图像生成与编辑。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "TechCrunch：AI（RSS）",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "title": "四州总检察长起诉多家 AI 公司，要求冻结高风险训练与发布",
+          "summary": "罗德岛等四州总检察长起诉 Alphabet、Anthropic、OpenAI、Meta 等，请求法官在安全可独立验证前叫停高风险 AI 系统开发与发布。"
+        },
+        {
+          "tag": "论文观点",
+          "source": "Amazon Science（RSS）",
+          "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+          "title": "Amazon 用 LLM 在机器码层面形式化验证 ML-KEM 实现",
+          "summary": "Amazon Science 用 Claude Opus 5.5 对 11 个编译二进制文件进行 ML-KEM 功能正确性证明，每个最多用时三天。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "信托资管",
+          "source": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1114583920_121123922",
+          "title": "首单信托同业代销落地，华澳信托代销华宝信托产品",
+          "summary": "华澳国际信托公告与华宝信托建立合规代销合作，代销其现金增利集合资金信托计划第157期，为销售白名单后首单信托机构间代销。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "feng.ifeng.com",
+          "url": "https://feng.ifeng.com/c/8yntCZ7qx3C",
+          "title": "申卫星：建设面向智能时代的个人信息保护制度",
+          "summary": "清华大学教授申卫星撰文指出，需完善分类分级同意机制、强化风险导向的目的限定与最小必要规则，构建人工智能全生命周期风险防控体系。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.csdn.net",
+          "url": "https://www.csdn.net/detail/weixin_29053695/230184",
+          "title": "信创产品评估证书背后：AI 推理栈国产化适配与性能优化",
+          "summary": "文章讲述政企项目招标要求信创产品评估证书，团队重写推理栈以解决国产化适配后性能下降至三分之一的问题。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "货币政策",
+          "source": "www.fengkouapp.com",
+          "url": "https://www.fengkouapp.com/news.html?id=1329908785346777088&type=news",
+          "title": "中央财办详解中央经济工作会议精神：继续实施适度宽松货币政策",
+          "summary": "中央财办有关负责同志表示，明年货币政策将连续第三年保持适度宽松，综合运用降准降息等工具，保持流动性充裕和社会综合融资成本低位运行。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "wap.eastmoney.com",
+          "url": "https://wap.eastmoney.com/a/202612113953459950.html",
+          "title": "《上海国际金融中心建设“十五五”规划》发布",
+          "summary": "规划提出加快建设全球资产管理中心，丰富资管行业主体，推动 REITs 市场扩容扩围，打造新型资产管理智能服务平台。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "深圳民生",
+          "source": "mzj.sz.gov.cn",
+          "url": "https://mzj.sz.gov.cn/szmz/pc/zwgk/jcxxgk/tzgg/content/post_13109503.html",
+          "title": "深圳印发社会组织换届预警机制通知",
+          "summary": "深圳市民政局依托社会组织综合监管平台升级换届智能预警模块，整合登记信息、章程规定、任职期限等数据，实现全流程监管。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1115553730_116157",
+          "title": "CES 2027 前瞻：机器人、AI 硬件与黑科技聚齐",
+          "summary": "CES 2027 前瞻报道称黄仁勋将出席，展会将聚焦机器人、AI 硬件等，并有新款充电设备和 NAS 等产品。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}

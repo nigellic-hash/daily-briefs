@@ -1,0 +1,258 @@
+{
+  "ai_items": [
+    {
+      "title": "前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准",
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "四位州总检察长诉讼新公开的前研究员宣誓证词称，Anthropic 在 Claude Opus 4 发布前八天放宽安全要求，把国家级攻击者移出模型权重防护威胁清单；OpenAI 则由发布团队自批安全案例，并要求安全研究员为 GPT-5.6 Sol 的失准证据和 GPT-6 Astra 的低链式推理可监控性作正面表述。"
+    },
+    {
+      "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "url": "https://x.com/ArtificialAnlys/status/2133359406905761985",
+      "summary": "Artificial Analysis 报告 Meta 的 Muse Video 2 在其六个视频榜单中的五个排名第一，Text to Video with audio 超过次优模型 50 Elo 以上。"
+    },
+    {
+      "title": "GPT-6.3 Astra 实测破解马赛克：从聊天记录到股票持仓都能还原",
+      "source": "公众号：数字生命卡兹克",
+      "url": "https://mp.weixin.qq.com/s/pw3WuZI4l0ZUOJeMETWwVw",
+      "summary": "公众号作者用多张打码截图实测 GPT-6.3 Astra 的解马赛克能力，13分钟还原微信聊天原文、破解同花顺持仓（包钢股份、三花智控等，总资产48288.10元）和外卖、快递地址。"
+    },
+    {
+      "title": "Meta 发布 Muse Video 2 和 Muse Image 2 创作功能",
+      "source": "Meta：Newsroom · AI（RSS）",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "summary": "Meta 推出由 Muse Video 2 和 Muse Image 2 驱动的新创作功能，作为创意伙伴帮助用户生成和编辑视频与图片。Muse Video 2 可生成最长 30 秒、音画同步的单个片段，并支持多场景拼接、片段延伸和关键帧编辑；Muse Image 2 在 Muse 和 Meta AI 中提供更真实的图像生成与编辑。"
+    },
+    {
+      "title": "Amazon 用 LLM 在机器码层面形式化验证并优化 ML-KEM 实现",
+      "source": "Amazon Science（RSS）",
+      "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+      "summary": "Amazon Science 团队扩展了 mlkem-native 与 mldsa-native 的机器码级形式化验证：用 GCC 和 Clang 在多个优化级别编译出 11 个二进制文件，由 Claude Opus 5.5 基于 ML-KEM 形式规格证明其功能正确性，每个二进制的证明最多用时三天。"
+    },
+    {
+      "title": "Suno 专访韩国榜首 AI 歌曲背后创作者 MEOMURU",
+      "source": "X：Suno (@suno)",
+      "url": "https://x.com/suno/status/2133311980177944755",
+      "summary": "Suno 发布对 MEOMURU 的访谈帖，介绍了韩国第一歌曲《The Adult I Dreamed of》背后创作者的故事。其引用的 @PopBase 内容提到，这首 AI 生成歌曲达成 Perfect All-Kill，登顶韩国各大流媒体平台日榜和实时榜。"
+    },
+    {
+      "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+      "source": "Google Blog：AI（RSS）",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。"
+    },
+    {
+      "title": "Vercel 详解 WebMCP：让网页把功能以工具形式暴露给 AI Agent 的浏览器 API",
+      "source": "Vercel AI 动态",
+      "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
+      "summary": "Vercel 发文详解 WebMCP，一个由 Microsoft 和 Google 工程师通过 W3C 提出的实验性浏览器 API，让网页把功能注册为 Agent 可直接调用的工具，截至 2026 年 12 月在 Chrome 和 Edge 通过 origin trials 提供。"
+    },
+    {
+      "title": "Gemini API 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+      "source": "Gemini API：更新日志（网页）",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#12-16-2026",
+      "summary": "Gemini API 宣布 Gemini Live 1（gemini-live-1）正式可用，覆盖免费和付费层，支持 Live Interactions API 与 BidiGenerateContent 两种接入，提供 70+ 种语言和 2000+ 预设声音。"
+    },
+    {
+      "title": "Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口",
+      "source": "X：Lydia Hallie（Anthropic，Claude Code） (@lydiahallie)",
+      "url": "https://x.com/lydiahallie/status/2133283399297298466",
+      "summary": "Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景，部分正常账号被误封。封禁针对账号农场转售访问、大规模知识蒸馏、网络攻击，以及在不支持的国家使用或规避封禁新建账号。被误封用户应登录被封账号通过 http://claude.ai/restricted 申诉，而不是重新注册账号。"
+    },
+    {
+      "title": "GPT-6.3 Astra 在 ARC-AGI-3 Verified 上取得 100% 成绩",
+      "source": "X：Sherwin Wu（@sherwinwu）",
+      "url": "https://x.com/sherwinwu/status/2133286493053747385",
+      "summary": "作者转发 @arcprize 的测试结果，GPT-6.3 Astra 在 ARC-AGI（Verified）上，ARC-AGI-3 为 100.0%（$12.9K，provider adapter）和 83.0%（$22.1K，standard），ARC-AGI-2 为 95.8%（$0.66/task），ARC-AGI-1 为 98.5%（$0.17/task）。ARC Prize 称其以标准测试框架在 ARC-AGI-3 上取得 83.0% 的 SOTA 分数。"
+    },
+    {
+      "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2133275980990914957",
+      "summary": "Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。"
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4",
+      "source": "Hacker News：AI 热帖",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "summary": "Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。"
+    },
+    {
+      "title": "Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12",
+      "source": "Cognition 模型 / Devin 博客（网页）",
+      "url": "https://cognition.com/blog/zellic-joining-cognition",
+      "summary": "Cognition 宣布收购安全研究公司 Zellic 及其自主安全系统 V12，目标是应对未来 6-12 个月恶意 Agent 对企业系统的攻击。"
+    },
+    {
+      "title": "Perplexity 开放 Hydra 1 Flash 模型权重并发布论文",
+      "source": "X：Perplexity (@perplexity_ai)",
+      "url": "https://x.com/perplexity_ai/status/2133248617842622697",
+      "summary": "Perplexity 宣布 Hydra 1 Flash 模型权重与独立 harness 现已开放，论文 PDF 发布在 r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf。权重托管于 Hugging Face 的 perplexity-ai/hydra-1-flash 仓库，代码位于 GitHub 的 perplexityai/hydra 仓库。"
+    },
+    {
+      "title": "Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人",
+      "source": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+      "url": "https://x.com/joshwoodward/status/2133262953063534669",
+      "summary": "Google Labs 宣布在 Notebook 中逐步推出沉浸式音频概览，是对原有播客格式的最大升级。新功能支持添加音乐和音效、最多 10 位主持人并自定义其角色（如双主播、主持加嘉宾等）。目前面向 Pro 和 Ultra 用户的移动端与网页端开放，未来几周内将逐步覆盖免费用户。"
+    },
+    {
+      "title": "Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进",
+      "source": "Claude：Blog（网页）",
+      "url": "https://claude.com/blog/claude-for-microsoft-365-enterprise",
+      "summary": "Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。"
+    },
+    {
+      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+      "source": "Google DeepMind：Blog（RSS）",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "summary": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。"
+    },
+    {
+      "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "summary": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。"
+    },
+    {
+      "title": "Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击",
+      "source": "Wiz：Research（安全研究）",
+      "url": "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation",
+      "summary": "Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。"
+    },
+    {
+      "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
+      "source": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+      "url": "https://x.com/joshwoodward/status/2133035614996185445",
+      "summary": "Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在不到 50% 的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。"
+    }
+  ],
+  "searched_items": [
+    {
+      "title": "首单信托同业代销落地！！！_服务_信托机构_养老",
+      "source": "www.sohu.com",
+      "url": "https://www.sohu.com/a/1114583920_121123922",
+      "summary": "一、市场动态与业务创新\n\n首单信托同业代销落地，销售渠道规范化后现\"互销\"新模式\n\n华澳国际信托12月9日公告，已与华宝信托建立合规代销合作，代理销售后者发行的\"现金增利集合资金信托计划\"第157期。这是《资产管理信托管理办法》划定销售白名单后，公开落地的首单信托机构间代销项目。新规将于2027年1月1日施行，明确信托公司可委托其他信托公司及持牌机构代销，严禁变相销售。此次标的为低波动、强流动的现金管理类产品，契合行业标品化转型趋势。\n\n【点评】 首单\"互销\"标志销售渠道从\"第三方财富主导\"转向\"持牌机构互补\"。对产品创设能力强但直销网络有限的机构，可借"
+    },
+    {
+      "title": "《上海国际金融中心建设“十五五”规划》发布 _ 东方财富网",
+      "source": "wap.eastmoney.com",
+      "url": "https://wap.eastmoney.com/a/202612113953459950.html",
+      "summary": "2.加快建设全球资产管理中心。丰富资产管理行业主体，吸引证券资管、保险资管等各类机构在沪集聚。支持资管产品创新，推动不动产投资信托基金（REITs）市场扩容扩围。打造新型资产管理智能服务平台。持续打响全球资产管理中心品牌，高质量举办资产管理系列活动，加强资产管理行业国际交流合作。\n\n3.增强金融机构服务能力。引导各类银行机构提升综合服务水平，有力支持重点领域、重大项目建设。支持证券基金经营机构建设一流投资银行和投资机构。推动保险业更好发挥经济减震器和社会稳定器功能，围绕重点领域提供风险保障和长期稳定资金。深化公募基金改革，强化与投资者利益绑定。发挥期货公"
+    },
+    {
+      "title": "宏观经济-中国金融信息网",
+      "source": "www.cnfin.com",
+      "url": "https://www.cnfin.com/macro",
+      "summary": "# 主题\n*   要闻\n*   快讯\n*   宏观\n*   股市\n*   债市\n*   汇市\n*   货币\n*   大宗\n*   区域\n*   同业\n*   产业\n### 热点\n*   金融街发布\n*   江北嘴发布\n*   今日观察\n*   金鱼嘴发布\n### 首页\n\n### 股票\n\n### 债券\n\n### 外汇\n\n### 基金\n\n### 期货\n\n### 指数\n\n财经日历\n\n宏观数据\n### 研报金榜\n\n### 合规评测\n\n### 丝路数据库\n\n### 新华财经\n*   点金学堂\n*   ESG\n*   投教基地\n*   路演中心\n*   外汇信息服务"
+    },
+    {
+      "title": "中央财办有关负责同志详解2026年中央经济工作会议精神 - 风口财经",
+      "source": "www.fengkouapp.com",
+      "url": "https://www.fengkouapp.com/news.html?id=1329908785346777088&type=news",
+      "summary": "# 中央财办有关负责同志详解2026年中央经济工作会议精神 新华社 2026-12-14\n继续实施适度宽松的货币政策——\n\n明年货币政策将连续第三年保持“适度宽松”。我国货币政策工具箱比较丰富，要综合运用降准降息等多种货币政策工具，保持流动性充裕。保持社会综合融资成本低位运行。用好结构性货币政策工具。适应直接融资比重上升的新变化，提升金融供给与高质量发展的适配性，引导金融机构加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度。要保持人民币汇率在合理均衡水平上基本稳定。\n\n强化就业优先政策——\n\n今年会议首次在财政政策、货币政策后单"
+    },
+    {
+      "title": "景顺长城基金管理有限公司",
+      "source": "www.igwfmc.com",
+      "url": "https://www.igwfmc.com/main/jjcp/product/016668/detail.html",
+      "summary": "# 基金概况\n|  |  |\n|---|---|\n| 本基金过往规模 |  |\n| 日期 | 基金规模 |\n| 2026-09-30 | 945291668.75元 |\n| 2026-06-30 | 1211849622.58元 |\n| 2026-03-31 | 710004935.34元 |\n| 2025-12-31 | 669416673.20元 |\n| 2025-09-30 | 471406190.30元 |\n| 2025-06-30 | 429614656.46元 |\n| 2025-03-31 | 441646019.10元 |\n| 2024-1"
+    },
+    {
+      "title": "南方宝顺混合型证券投资基金招募说明书 （更新）",
+      "source": "www.southernfund.com",
+      "url": "https://www.southernfund.com/nfwebApi/DownLoader.java?fileName=%E5%8D%97%E6%96%B9%E5%AE%9D%E9%A1%BA%E6%B7%B7%E5%90%88%E5%9E%8B%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E6%8B%9B%E5%8B%9F%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88%E6%9B%B4%E6%96%B0%EF%BC%89&utf8=1&filePath=%2Fmain%2Ffiles%2F2026%2F11%2F12%2F632227236224.pdf",
+      "summary": "# 南方宝顺混合型证券投资基金招募说明书 （更新）\n## §1 绪言\n||13、《信息披露办法》：指中国证监会 2019 年 7 月 26 日颁布、同年 9 月 1 日实施的，|\n|---|---|\n||并经 2020 年 3 月 20 日中国证监会《关于修改部分证券期货规章的决定》修正的《公开募集 证券投资基金信息披露管理办法》及颁布机关对其不时做出的修订 14、《运作办法》：指中国证监会 2014 年 7 月 7 日颁布、同年 8 月 8 日实施的《公开 募集证券投资基金运作管理办法》及颁布机关对其不时做出的修订 15、《流动性风险管理规定》：指中国"
+    },
+    {
+      "title": "中欧基金管理有限公司",
+      "source": "www.zofund.com",
+      "url": "https://www.zofund.com/2026/wsnotice/20261215/82520f75269041e1a716a033dbeed796.pdf",
+      "summary": "<u>中欧上证科创板芯片设计主题指数证券投资基金 招募说明书</u>\n\n# 中欧基金管理有限公司\n\n## 中欧上证科创板芯片设计主题指数 证券投资基金\n\n## 招募说明书\n\n### 基金管理人：中欧基金管理有限公司 基金托管人：中国银行股份有限公司\n\n#### 二〇二六年十二月\n\n本基金经 2026 年 9 月 24 日中国证券监督管理委员会（以下简称“中国证监 会”）下发的《关于准予中欧上证科创板芯片设计主题指数证券投资基金注册的 批复》（证监许可2749 号文）准予募集注册。\n\n重要提示 基金管理人保证招募说明书的内容真实、准确、完整。本招募说明书经"
+    },
+    {
+      "title": "",
+      "source": "www.longone.com.cn",
+      "url": "https://www.longone.com.cn/main/a/article/index.html?article_id=13930909",
+      "summary": "οعɹ˾ ڻ  Ͷ   \\[֤ȯ 832970] ¼ ע 95531 ض ϸ ǰλ Ѷ ܿͷ"
+    },
+    {
+      "title": "小天e法|申卫星：建设面向智能时代的个人信息保护制度_大风号_凤凰网",
+      "source": "feng.ifeng.com",
+      "url": "https://feng.ifeng.com/c/8yntCZ7qx3C",
+      "summary": "#小天e法#\u0002\n\n《中华人民共和国个人信息保护法》实施以来，我国个人信息权益法治保障水平稳步提升。清华大学法学院教授、博导申卫星在《国家治理》撰文指出，面对个人信息处理方式深刻变革、传统权利实现机制受阻，以及人工智能风险不断演化等挑战，需完善分类分级同意机制、强化风险导向的目的限定与最小必要规则、创新信息主体权利实现方式，构建人工智能全生命周期风险防控体系，形成保护强度与风险程度相匹配、制度规范与技术发展相适应的个人信息保护格局，为人工智能技术创新应用筑牢法治根基，为数字经济高质量发展营造安全、稳定、可预期的制度环境。 [...] 进展与成效\n\n自《中华"
+    },
+    {
+      "title": "诚迈科技亮相2026深圳核博会，赋能核能产业数智化升级 - 诚迈科技",
+      "source": "www.archermind.com",
+      "url": "https://www.archermind.com/16009.html",
+      "summary": "12月8日至10日，第五届中国核能高质量发展大会暨深圳国际核能产业创新博览会在深圳举办。大会以“打造核能发展新生态，绘就能源强国新蓝图”为主题，诚迈科技携信创工作站、龙盒AI一体机与鸿志工业终端亮相，赋能核能行业实现国产化替代与数智化升级。大会期间，诚迈科技联席总裁谢良辉受邀参加核能领袖系列访谈，就公司国产化底座能力服务核工业数智化转型分享了思考与探索。\n\n### 信创工作站：安全可靠、性能强劲\n\n在核能行业数智化转型过程中，保障信息安全可控是重要一环。目前，办公、协同管理等场景已成为信创终端率先规模化落地的领域。诚迈科技作为信创技术先锋企业，打造了覆盖"
+    },
+    {
+      "title": "信创产品评估证书背后：AI推理栈国产化适配与性能优化 - CSDN",
+      "source": "www.csdn.net",
+      "url": "https://www.csdn.net/detail/weixin_29053695/230184",
+      "summary": "# 信创产品评估证书背后：AI推理栈国产化适配与性能优化\n去年这个时候，我所在的团队正在为一个政企类项目做交付前的最后准备。商务那边传来消息，甲方在招标文件的技术条款里加了一行很不起眼的要求：投标产品需提供信创产品评估证书。当时没人当回事，觉得我们这套AI助手产品在通用服务器上跑得好好的，换个机器装一遍不就完事了。结果真到了要提交材料那一步，才发现事情远比想象中麻烦——不是装不上，而是装上了跑不动；不是跑不动，而是跑起来了性能掉到了原来的三分之一，现场演示的时候问答响应要等七八秒，甲方技术负责人当场皱眉头。\n\n那两个月我们几乎把整个推理栈重写了一遍。最终"
+    },
+    {
+      "title": "信创台式机官方购买渠道怎么选？联想官网政企采购与售后一站式指南-联想知识库",
+      "source": "www.lenovo.com.cn",
+      "url": "https://www.lenovo.com.cn/wiki/article-51388.html",
+      "summary": "# 信创台式机官方购买渠道怎么选？联想官网政企采购与售后一站式指南\n信创台式机并不是普通的消费电脑，它承载的是党政机关、教育、金融、能源等行业的国产化替代需求，处理器平台以海光、兆芯、飞腾等国产芯片为主，操作系统常见麒麟、统信UOS。这类设备的采购主体通常是单位而非个人，走的是政企集中采购与招投标流程，机器到货之后，保修状态、服务网点、报修入口这些信息往往分散在政企商城、热线和线下服务站之间，出了问题要四处翻找。对IT管理员来说，批量设备一旦出现故障，找不到统一的官方入口会直接拖慢处置节奏，影响业务连续性。单位采购时通常已经绑定了序列号与政企服务档案，售"
+    },
+    {
+      "title": "光大证券-2027年宏观年度展望：穿越周期的勇气-261215-研究报告-宏观经济-迈博汇金",
+      "source": "m.microbell.com",
+      "url": "http://m.microbell.com/wap_detail.aspx?id=09bfe3757454161a563dedf16775240b",
+      "summary": "光大证券-2027年宏观年度展望：穿越周期的勇气-261215 2026-12-15 07:29:34 何宁，王佳雯，刘星辰 研报摘要 核心观点全球篇：三大周期的共振与转向1.地缘周期：从对抗到稳定，竞争未止。美国分裂政府下财政扩张降温，停摆与债务上限可能放大波动但大概率妥协化解；国会约束下美伊停火概率上升；中美关系延续“元首稳定、经贸务实、科技竞争”的主线，AI与先进芯片仍是主战场；中欧以经贸互赖为稳定器，但产业竞争与欧盟保护扩围制约改善空间。2.AI周期：从投资到回报，信用重新定价。本轮AI资产波动源于分母端加息缩表与分子端盈利预期弱化，核心是融资结"
+    },
+    {
+      "title": "我們都愛外星人",
+      "source": "www.facebook.com",
+      "url": "https://www.facebook.com/p/%E6%88%91%E5%80%91%E9%83%BD%E6%84%9B%E5%A4%96%E6%98%9F%E4%BA%BA-100057602891273",
+      "summary": "# 我們都愛外星人\n## Posts\n### 我們都愛外星人 · 2026-11-23T12:03:07+00:00\n【👽外星人🛸全球財經夜訓🛸】\n值星：Shery\n記錄：Maggie❤️\n\n🕹️主題：全球🌏財經研習\n\n📌美國：\n1.輝達風暴引科技賣壓，接班與出口管制疑慮造成股價單日重挫📉14%。\n\n2.10 月消費者物價指年增率回升至 3.75%、生產者物價指數回升至 2.45%，預期利率政策轉鷹🦅。\n\n3.Q3 GDP 初值年化成長率高達 3.4%（受惠於 AI 資本支出與穩健消費）。證實美國經濟不僅沒有降溫，反而具備承受高利率的韌性，十二月升息機率"
+    },
+    {
+      "title": "海外华人网 - 海外华人的精神家园",
+      "source": "overseaschinese.org",
+      "url": "https://overseaschinese.org",
+      "summary": "首先，3.0经济之所以能够持续不断、自发地增长，主要是因为它内部所有的经济要素能够进行充分交换与流通。每一次自由贸易、自由交换的过程，都会带来1+1&gt;2的效果，而在知识层面的交流甚至能产生1+1&gt;4的功用。所以，商品、服务和思想的自由交流越多、越充分，它们创造的增量就越大。真正现代化的、可持续增长的3.0经济体，都具备这样一个最重要的特质，即经济体中全要素的充分交换和流通，没有堵点。\n\n再来看中国目前的状况，有哪些要素尚未实现这种充分的交换、流通？这里我举两个例子。\n\n第一，中国的个人消费占整体经济的比重只有40%，这一比例近年来持续下降。与"
+    },
+    {
+      "title": "萝卜投研 - 通联数据",
+      "source": "app.wmcloud.com",
+      "url": "https://app.wmcloud.com/ira/information/announcement/45206426",
+      "summary": "7 days ago"
+    },
+    {
+      "title": "天气预报: 中国气象局",
+      "source": "weather.cma.cn",
+      "url": "http://weather.cma.cn",
+      "summary": "12月16日20时：交通气象预报. 中国气象局与交通运输部2026年12月16日联合发布全国主要公路气象预报 · 12月16日18时：天气公报. 17至19日黄河以南将有新一轮雨雪冰冻天气全国"
+    },
+    {
+      "title": "实施“人工智能+城市治理”行动！住房城乡建设部等9部门联合发布意见",
+      "source": "www.shsdnet.com",
+      "url": "http://www.shsdnet.com/detail.html?newsId=15c3a44967f64539b0b079b1a09d7e05",
+      "summary": "# 实施“人工智能+城市治理”行动！住房城乡建设部等9部门联合发布意见\n到2030年，建成一批“人工智能+城市治理”标志性创新工程，打造一批高水平、自主可控的“城市治理智能体”，总结一批创新民生服务的新场景，形成一批高水平运营、高效能治理、可持续可复制的城市治理新模式，推动构建“人工智能+城市治理”平台体系，逐步建成功能完备、高效协同、经济实用、科学规范的“人工智能+城市治理”生态体系。\n\n二、提升城市智慧高效治理水平\n\n（一）加快城市感知能力数智化升级。按照统一规划、集约高效、急用先行、有序推进原则，实施城市基础设施数字化改造。围绕城市基础设施生命线安"
+    },
+    {
+      "title": "深圳市民政局关于印发《深圳市各级各类社会组织换届预警机制》的通知-通知公告-深圳民政在线",
+      "source": "mzj.sz.gov.cn",
+      "url": "https://mzj.sz.gov.cn/szmz/pc/zwgk/jcxxgk/tzgg/content/post_13109503.html",
+      "summary": "一、总体目标\n\n坚持预防前置、智能预警、分级提醒、闭环督办的工作原则，依托数字化监管手段，打破传统人工排查、事后整改的监管模式，实现社会组织换届工作事前预警、事中指导、事后核查全流程监管。全面压实社会组织法人主体责任和内部治理责任，杜绝超期未换届、违规换届等乱象，持续规范社会组织运行秩序，提升全市社会组织规范化治理水平，助力社会组织健康有序高质量发展。\n\n二、工作载体\n\n依托深圳市社会组织综合监管平台，升级搭建换届智能预警模块，整合全市社会团体、民办非企业单位、基金会等各类社会组织登记信息、章程规定、任职期限、历史换届记录等核心数据，建立全市社会组织换届"
+    },
+    {
+      "title": "黄仁勋出席！CES2027全网首发前瞻：机器人、AI硬件、黑科技聚齐",
+      "source": "www.sohu.com",
+      "url": "https://www.sohu.com/a/1115553730_116157",
+      "summary": "消费电子展（CES 2027） … 再到如今的AI硬件和人形机器人，CES见证了过去60年消费电子产业的数次变革。 … 同时带来新款充电设备和NAS。"
+    },
+    {
+      "title": "安全内参 | 决策者的网络安全知识库",
+      "source": "www.secrss.com",
+      "url": "https://www.secrss.com",
+      "summary": "# 安全内参 / 决策者的网络安全知识库\nToggle navigationImage 1: logo\n*   首页\n*   政策法规\n*   威胁态势\n*   技术前沿\n*   安全实践\n*   产业研究\n*   登录/注册\nImage 2 “十五五”国家信息化规划如何落地？ 中央网信委及各部委如何落地“十五五”国家信息化规划？\n\nImage 3 国家深入实施“人工智能+”行动如何推进？\n\nImage 4 安全内参长期招募社区翻译、作者\n\n最新资讯\n*   Image 5 ## AI赋能通信软件开发：从效率变革到可信验证\n信息通信中移智库6小时前  \n"
+    }
+  ]
+}
