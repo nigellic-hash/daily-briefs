@@ -1,0 +1,127 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "模型发布",
+          "source": "Meta AI：Research Blog（网页）",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5",
+          "summary": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，单张消费级 GPU 可本地运行。"
+        },
+        {
+          "tag": "模型发布",
+          "source": "Google Blog：AI（RSS）",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "title": "Google 发布 Gemini Helium，主打高并发工作流低延迟低成本",
+          "summary": "Google 发布 Gemini Helium，面向高负载工作流与并行子智能体，默认思考档输出 token 减少 40% 以上。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "OpenAI 官网动态",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+          "summary": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 ChatGPT 默认语音模型。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "Anthropic：Newsroom（网页）",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "title": "Anthropic 扩大 Claude 在 AI 研究上的防护限制",
+          "summary": "Anthropic 宣布从下一个 Opus 模型起，屏蔽涉及预训练数据、tokenizer、模型架构等 AI 研究工作。"
+        },
+        {
+          "tag": "论文观点",
+          "source": "Google Research：Blog（网页）",
+          "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+          "title": "Google 论文称欧盟 DMA 搜索数据匿名化措施无法保护隐私",
+          "summary": "Google Research 发布论文，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "监管合规",
+          "source": "www.stcn.com",
+          "url": "https://www.stcn.com/article/detail/4381566.html",
+          "title": "新《反洗钱法》下证券机构客户尽职调查难点与提升路径",
+          "summary": "新《反洗钱法》将客户身份识别扩展为客户尽职调查，证券机构在信息核验、风险画像等方面仍面临挑战。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.csdn.net",
+          "url": "https://www.csdn.net/detail/weixin_29053695/230184",
+          "title": "信创产品评估证书背后：AI 推理栈国产化适配与性能优化",
+          "summary": "政企项目招标要求信创产品评估证书，AI 助手产品在国产化适配后性能下降，团队重写推理栈。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.leagsoft.com",
+          "url": "https://www.leagsoft.com/index.php/new-detail/1674",
+          "title": "AI 时代文档安全流动管理：合规口径转向流动管控",
+          "summary": "《数据安全法》后《网络数据安全管理条例》落地，国资委要求商业秘密定密、分级分域，检查关注文件流动。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "m.microbell.com",
+          "url": "http://m.microbell.com/wap_detail.aspx?id=09bfe3757454161a563dedf16775240b",
+          "title": "光大证券发布 2027 年宏观年度展望：穿越周期的勇气",
+          "summary": "光大证券研报认为地缘周期从对抗到稳定，AI 周期从投资到回报，信用重新定价。"
+        },
+        {
+          "tag": "货币政策",
+          "source": "news.ifeng.com",
+          "url": "https://news.ifeng.com/c/8yvJosKJhsE",
+          "title": "十年国债收益率再创新低，关注国债 ETF",
+          "summary": "11 月制造业 PMI 录得 49.4%，连续第二个月收缩，核心通胀维持 0.8% 低位，十年国债收益率再创新低。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "深圳民生",
+          "source": "www.szlhq.gov.cn",
+          "url": "https://www.szlhq.gov.cn/xxgk/xwzx/gzdt/content/post_13113992.html",
+          "title": "龙华在 AI 基础设施层形成完整产业链，加速崛起算力新高地",
+          "summary": "龙华区在 AI 基础设施层形成完整产业链，涵盖芯片、冷却、网络与调度系统，加速算力高地建设。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.ednchina.com",
+          "url": "https://www.ednchina.com/news/a15252.html",
+          "title": "智能体 AI 推动家庭计算走向系统级创新",
+          "summary": "IDC 预测 2026 年中国智能家居设备出货量达 3 亿台，同比增长 8.8%，NAS 从存储中心转向智能中心。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1115553730_116157",
+          "title": "CES2027 前瞻：三星、LG 将展示 AI 电视等新品",
+          "summary": "三星将于 1 月 4 日展示 AI 电视，可感知用户活动状态自动暂停视频；LG 将展示新款旗舰 OLED 电视。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
