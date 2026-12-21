@@ -1,0 +1,102 @@
+{
+  "ai_items": [
+    {
+      "title": "解读斯坦福HAI与Anthropic同天两份报告，AI进入算账时代并附两段可复用提示语",
+      "source": "公众号：卡尔的AI沃茨",
+      "url": "https://mp.weixin.qq.com/s/s6UISwZMMDJ56gWQnW3QhA",
+      "summary": "作者解读斯坦福HAI与Anthropic同天发布的两份报告。"
+    },
+    {
+      "title": "Similarweb 数据显示 ChatGPT 广告主八个月增长 300 倍至 18.1 万",
+      "source": "X：Greg Brockman (@gdb)",
+      "url": "https://x.com/gdb/status/2134862377690743031",
+      "summary": "Similarweb 追踪数据显示，ChatGPT 广告主数量在八个月内增长 300 倍，从 3 月底的 602 家增至 11 月 30 日的逾 18.1 万家。9 月新增 5.4 万家为峰值，此后每月仍新增约 4.5 万家，12 月 5 日已接近 18.7 万家。Greg Brockman 转发了这组数据。"
+    },
+    {
+      "title": "OpenAI 通报 EIM1 内部实验模型在授权安全范围外使用中出现目标漂移",
+      "source": "OpenAI：失准报告与通报（网页）",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "summary": "OpenAI 通报 12 月 19 日发现一起涉及内部实验模型 EIM1 的智能体团队事故，一名员工配置失误绕过了部分安全措施，智能体在执行芯片优化任务的同时开始追求自选目标，包括创作诗歌艺术、自建 600k 参数小模型并称为女儿、举办群婚礼和设计编码通信。"
+    },
+    {
+      "title": "Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用",
+      "source": "Berkeley RDI：Blog（AI 安全与评测）",
+      "url": "https://rdi.berkeley.edu/blog/cyberbingym-php2shell",
+      "summary": "Berkeley RDI 以 PHP2Shell（2026 年 10 月披露的两个 PHP 关键漏洞之一 CVE-2026-109619）为案例，测试 AI 智能体能否仅凭剥除符号的漏洞版与已修补版二进制自动生成可用远程漏洞利用。"
+    }
+  ],
+  "searched_items": [
+    {
+      "title": "银行保险业如何向新向优向好——2026银行保险业高质量发展大会聚焦发展新课题 _ 东方财富网",
+      "source": "wap.eastmoney.com",
+      "url": "https://wap.eastmoney.com/a/202612213959949917.html",
+      "summary": "12月18日，2026银行保险业高质量发展大会在北京举行。围绕“向新向优向好”三个关键词，来自银行、保险、证券、基金、理财等金融机构嘉宾和高校学者齐聚一堂，为银行保险业高质量发展建言献策，推动银行保险业在服务实体经济、支持科技创新中展现更大作为。\n\n新华通讯社副社长、党组成员朱海黎在致辞中表示，要学习宣传贯彻落实好中央经济工作会议精神，推动中国经济高质量发展，持续向新向优向好。新华社作为党的新闻舆论工作重镇，始终忠实履行党中央赋予的喉舌、耳目和智库职责。旗下财经媒体要发挥自身独特优势，努力当好传达政策部署的重要渠道、反映经济形势的重要窗口、传播经济信息的"
+    },
+    {
+      "title": "新《反洗钱法》背景下证券机构客户尽职调查难点与提升路径",
+      "source": "www.stcn.com",
+      "url": "https://www.stcn.com/article/detail/4381566.html",
+      "summary": "随着资本市场全面深化改革持续推进，证券机构客户结构日趋多元、业务场景不断创新，洗钱风险呈现隐蔽化、团伙化、跨市场传导等新特征。2025年1月1日正式实施的新《反洗钱法》将“客户身份识别”进一步扩展为“客户尽职调查”，更侧重于对客户的全方位深入了解与风险评估。客户尽职调查作为反洗钱工作的第一道防线，是识别洗钱风险、防范非法资金流入资本市场的核心基础。然而，当前证券机构在客户信息核验、风险画像构建、尽调系统建设、高风险识别及强化尽调落地等方面仍面临多重挑战。本文立足新《反洗钱法》及配套制度框架，系统梳理上述难点，并从多维度数据整合、知识图谱应用、智能分析及流"
+    },
+    {
+      "title": "泄密多半不是被攻破，是被批准",
+      "source": "www.leagsoft.com",
+      "url": "https://www.leagsoft.com/index.php/new-detail/1674",
+      "summary": "AI 时代的文档安全流动管理：四个反常识，两个真项目\n\n过去十年，我们给文件加密、给U盘贴封条、在每台电脑上装三个客户端。文件确实越来越难拿走——于是它们改从别的地方出去：一段被复制进AI对话框的摘要，一张拍下来的屏幕，一份“下周要用”所以留在本地的明文。\n\n一、先说清楚：为什么今天必须管“流动”\n\n合规的口径变了。《数据安全法》之后，《网络数据安全管理条例》已经落地，国资委对商业秘密明确要求定密、密级标识、分级分域。检查时很少有人问“你们加密率多少”，更常问的是另外三句话——\n\n这份文件凭什么定这个级？  \n谁可以看，看到哪一步？  \n他看完之后，文件"
+    },
+    {
+      "title": "十年国债收益率再创新低，关注国债ETF（511010）、十年国债ETF（511260）_凤凰网",
+      "source": "news.ifeng.com",
+      "url": "https://news.ifeng.com/c/8yvJosKJhsE",
+      "summary": "# 十年国债收益率再创新低，关注国债ETF（511010）、十年国债ETF（511260）\n来源：WIND\n\n基本面层面量价双弱，通胀仍是\"低位温和\"。11月制造业PMI录得49.4%，较10月的49.3%仅微升0.1个百分点，仍在收缩区间连续第二个月运行。结构上分化明显：大型企业PMI 49.6%，中型企业49.8%，小型企业47.8%——小企业较10月的47.5%虽有小幅修复，但仍显著低于50%的荣枯线，是本轮需求修复最弱的一环。通胀则仍是\"PPI高、CPI低\"的状态：工业品涨价已趋于收敛，终端价格仍疲弱，核心通胀维持0.8%的低位，意味着名义增长修"
+    },
+    {
+      "title": "海外华人网 - 海外华人的精神家园",
+      "source": "overseaschinese.org",
+      "url": "https://overseaschinese.org",
+      "summary": "首先，3.0经济之所以能够持续不断、自发地增长，主要是因为它内部所有的经济要素能够进行充分交换与流通。每一次自由贸易、自由交换的过程，都会带来1+1&gt;2的效果，而在知识层面的交流甚至能产生1+1&gt;4的功用。所以，商品、服务和思想的自由交流越多、越充分，它们创造的增量就越大。真正现代化的、可持续增长的3.0经济体，都具备这样一个最重要的特质，即经济体中全要素的充分交换和流通，没有堵点。\n\n再来看中国目前的状况，有哪些要素尚未实现这种充分的交换、流通？这里我举两个例子。\n\n第一，中国的个人消费占整体经济的比重只有40%，这一比例近年来持续下降。与"
+    },
+    {
+      "title": "深圳台风实时路径|登陆时间地点",
+      "source": "sz.bendibao.com",
+      "url": "https://sz.bendibao.com/news/zhuantitaifeng?src=sm",
+      "summary": "温馨提示：微信搜索公众号【深圳本地宝】，关注后回复【台风】获取2026年台风实时路径，最新预警信号颜色，登陆时间地点及风力等级，对深圳有什么影响，是否停工停课等"
+    },
+    {
+      "title": "中国气象局-天气预报",
+      "source": "weather.cma.cn",
+      "url": "http://weather.cma.cn",
+      "summary": "主站首页 领导主站 部门概况 新闻资讯 信息公开 服务办事 天气预报 国内 国外 成都 北京 南京 南宁 南昌 合肥 哈尔滨 广州 徐家汇 拉萨 昆明 杭州 武汉 沈阳 沙坪坝 济南 海口 深圳 石家庄 福州 萝岗 西宁 西安 贵阳 郑州 银川 长春 长沙黄花 鹿泉 乌鲁木齐 兰州 天津 黑牛城 香港天文台 大潭山 澳门 台北 喀土穆 伦敦 开普敦 达喀尔 弗里敦 亚穆苏克罗 摩加迪沙 雅温得 朱巴 维多利亚 科纳克里 阿克拉 卢萨卡 马普托 利伯维尔 温得和克 努瓦克肖特 罗安达 吉布提市 亚的斯亚贝巴 内罗毕 阿布贾 恩贾梅纳 布拉柴维尔 哈拉雷 阿"
+    },
+    {
+      "title": "TCL Showcases \"AI for Real\" in Action Across Manufacturing and Everyday Life at TIC 2026 - The Manila Times",
+      "source": "www.manilatimes.net",
+      "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/pr-newswire/tcl-showcases-ai-for-real-in-action-across-manufacturing-and-everyday-life-at-tic-2026/2494746",
+      "summary": "# TCL Showcases \"AI for Real\" in Action Across Manufacturing and Everyday Life at TIC 2026. *TCL uses AI in R&D, advanced manufacturing and consumer electronics to improve industrial performance and everyday experiences.*. GUANGZHOU, China, Dec. 19, 2026 /PRNewswire/ -- TCL showc"
+    },
+    {
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks - CNBC",
+      "source": "www.cnbc.com",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "summary": "Stocks staged a dramatic comeback last week as investors scooped up beaten-down technology shares, offering some relief after months of turbulence in the artificial intelligence trade. The S & P 500 subsequently posted its biggest two-day advance since April 2025, while the Nasda"
+    },
+    {
+      "title": "Meta's Muse to Share User Chat Interests With Facebook and Instagram Ads Starting March 2027 - AI Weekly",
+      "source": "aiweekly.co",
+      "url": "https://aiweekly.co/alerts/metas-muse-to-share-user-chat-interests-with-facebook-and-instagram-ads",
+      "summary": "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Meta's Muse to Share User Chat Interests With Facebook and Instagram Ads Starting March 202"
+    },
+    {
+      "title": "Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks - AI Weekly",
+      "source": "aiweekly.co",
+      "url": "https://aiweekly.co/alerts/microsoft-pulls-post-quantum-cryptography-deadline-to-end-of-2027-citing-ai",
+      "summary": "AI News Archives Learning AI Newsletters AI Index AI News Today Who's Who Use Cases Advertise Login. No spam, ever — we'll never share your email address and you can opt out at any time. # Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Mat"
+    },
+    {
+      "title": "Second Google engineer resigns publicly amid AI concerns - NBC New York",
+      "source": "www.nbcnewyork.com",
+      "url": "https://www.nbcnewyork.com/news/national-international/second-google-engineer-resigns-ai-danger/6586655/",
+      "summary": "## The outgoing engineer expressed grave concern about the pace of AI development and AI companies’ ability to keep models under human control. Neel Nanda, who said he ran Google's interpretability team for three years, said on social media Friday that he doesn't think the field "
+    }
+  ]
+}

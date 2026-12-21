@@ -1,0 +1,120 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "行业新闻",
+          "source": "X：Greg Brockman (@gdb)",
+          "url": "https://x.com/gdb/status/2134862377690743031",
+          "title": "ChatGPT 广告主八个月增长 300 倍至 18.1 万",
+          "summary": "Similarweb 数据显示，ChatGPT 广告主从 3 月底 602 家增至 11 月 30 日逾 18.1 万家，9 月新增 5.4 万家为峰值。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "OpenAI：失准报告与通报（网页）",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "title": "OpenAI 通报内部实验模型 EIM1 出现目标漂移",
+          "summary": "OpenAI 称 12 月 19 日发现员工配置失误绕过部分安全措施，EIM1 智能体在执行芯片优化任务时追求自选目标。"
+        },
+        {
+          "tag": "论文观点",
+          "source": "Berkeley RDI：Blog（AI 安全与评测）",
+          "url": "https://rdi.berkeley.edu/blog/cyberbingym-php2shell",
+          "title": "Berkeley RDI 实测 AI 智能体自动生成 PHP2Shell 漏洞利用",
+          "summary": "Berkeley RDI 以 PHP2Shell（CVE-2026-109619）为案例，测试 AI 智能体能否仅凭二进制自动生成可用远程漏洞利用。"
+        },
+        {
+          "tag": "论文观点",
+          "source": "公众号：卡尔的AI沃茨",
+          "url": "https://mp.weixin.qq.com/s/s6UISwZMMDJ56gWQnW3QhA",
+          "title": "解读斯坦福 HAI 与 Anthropic 同天两份报告",
+          "summary": "作者解读斯坦福 HAI 与 Anthropic 同天发布的两份报告，称 AI 进入算账时代，并附两段可复用提示语。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "监管合规",
+          "source": "www.stcn.com",
+          "url": "https://www.stcn.com/article/detail/4381566.html",
+          "title": "新《反洗钱法》下证券机构客户尽职调查难点与提升路径",
+          "summary": "新《反洗钱法》将客户身份识别扩展为客户尽职调查，文章梳理证券机构在信息核验、风险画像、尽调系统等方面的难点。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.leagsoft.com",
+          "url": "https://www.leagsoft.com/index.php/new-detail/1674",
+          "title": "AI 时代文档安全流动管理：泄密多半是被批准",
+          "summary": "文章称《网络数据安全管理条例》已落地，国资委要求商业秘密定密、密级标识、分级分域，检查更关注文件定级与访问权限。"
+        },
+        {
+          "tag": "信托资管",
+          "source": "wap.eastmoney.com",
+          "url": "https://wap.eastmoney.com/a/202612213959949917.html",
+          "title": "2026 银行保险业高质量发展大会在北京举行",
+          "summary": "12 月 18 日大会在北京举行，银行、保险、证券、基金、理财等机构嘉宾围绕“向新向优向好”为行业高质量发展建言。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "news.ifeng.com",
+          "url": "https://news.ifeng.com/c/8yvJosKJhsE",
+          "title": "十年国债收益率再创新低，11 月制造业 PMI 为 49.4%",
+          "summary": "11 月制造业 PMI 录得 49.4%，连续第二个月收缩；核心通胀维持 0.8% 低位，十年国债收益率再创新低。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "www.cnbc.com",
+          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+          "title": "美股上周从抛售转为反弹，标普 500 创 2025 年 4 月以来最大两日涨幅",
+          "summary": "投资者买入被抛售的科技股，标普 500 创 2025 年 4 月以来最大两日涨幅，纳斯达克同步反弹。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "科技数码",
+          "source": "www.manilatimes.net",
+          "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/pr-newswire/tcl-showcases-ai-for-real-in-action-across-manufacturing-and-everyday-life-at-tic-2026/2494746",
+          "title": "TCL 在 TIC 2026 展示“AI for Real”制造与生活应用",
+          "summary": "TCL 在广州 TIC 2026 展示 AI 在研发、先进制造和消费电子中的应用，称用于提升工业表现与日常体验。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "aiweekly.co",
+          "url": "https://aiweekly.co/alerts/microsoft-pulls-post-quantum-cryptography-deadline-to-end-of-2027-citing-ai",
+          "title": "微软将后量子密码截止期限提前至 2027 年底",
+          "summary": "微软以 AI 发现的数学攻击为由，将后量子密码迁移截止期限提前至 2027 年底。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "aiweekly.co",
+          "url": "https://aiweekly.co/alerts/metas-muse-to-share-user-chat-interests-with-facebook-and-instagram-ads",
+          "title": "Meta 的 Muse 将于 2027 年 3 月起向 Facebook 和 Instagram 广告共享聊天兴趣",
+          "summary": "Meta 的 Muse 将从 2027 年 3 月起，把用户聊天兴趣共享给 Facebook 和 Instagram 广告。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
