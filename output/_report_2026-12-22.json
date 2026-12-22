@@ -1,0 +1,106 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "模型发布",
+          "source": "Anthropic：Newsroom（网页）",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+          "summary": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，主打编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划默认模型。"
+        },
+        {
+          "tag": "模型发布",
+          "source": "Moonshot AI：Kimi Blog",
+          "url": "https://www.kimi.com/blog/kimi-k3-2-flash",
+          "title": "Moonshot AI 发布 Kimi K3.2 Flash",
+          "summary": "Moonshot AI 发布 Kimi K3.2 Flash，定位更快更便宜的日常模型，支持 1M 上下文和图像、视频输入，今日在 Kimi 各端上线，API 与权重数周内开放。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "公众号：MiniMax（稀宇科技）",
+          "url": "https://mp.weixin.qq.com/s/L3OVsCe4ocYAH7yqVM5isg",
+          "title": "MiniMax 与四家国产 EDA 企业达成战略合作",
+          "summary": "MiniMax 宣布与华大九天、概伦电子、鸿芯微纳、芯和半导体四家国产 EDA 企业战略合作，共同研发芯片设计智能体。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "Hacker News：AI 热帖",
+          "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+          "title": "多款 AI IDE 存在零点击 RCE 风险",
+          "summary": "Pluto Security 指出，基于 VS Code 的多款 AI IDE 未合入微软 11 月 10 日修复的 Restricted Mode 漏洞，打开不受信任文件夹即可运行攻击者代码。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "X：Rohan Paul (@rohanpaul_ai)",
+          "url": "https://x.com/rohanpaul_ai/status/2135141246738022910",
+          "title": "美国国会通过《出口管制现代化法案》",
+          "summary": "美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "监管合规",
+          "source": "www.thepaper.cn",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34718767",
+          "title": "最高法发布洗钱犯罪典型案例",
+          "summary": "最高法发布洗钱犯罪典型案例，其中包含国家工作人员利用虚拟货币洗钱的惩处案例，强调洗钱手段翻新、呈团伙化专业化趋势，应依法从严惩处。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "www.ccnew.com",
+          "url": "https://www.ccnew.com/main/a/20261218/3705700.shtml",
+          "title": "金融监管总局修订发布金融消费投诉处理管理办法",
+          "summary": "金融监管总局 12 月 18 日修订发布《银行保险机构金融消费投诉处理管理办法》，共 6 章 53 条，增设消费纠纷多元化解专章，自 2027 年 4 月 1 日起施行。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.ithome.com",
+          "url": "https://www.ithome.com/1/043/707.htm",
+          "title": "国产操作系统进入规模化选型与常态化运维阶段",
+          "summary": "IT之家文章称，2026 年国产操作系统已完成从政策试点向规模化生产环境过渡，选型需核验商业发行版版本号、安全可靠测评记录及硬件芯片兼容清单。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "emwap.eastmoney.com",
+          "url": "https://emwap.eastmoney.com/a/202612213959949917.html",
+          "title": "2026 银行保险业高质量发展大会在京举行",
+          "summary": "12 月 18 日，2026 银行保险业高质量发展大会在北京举行，银行、保险、证券、基金、理财等机构嘉宾与学者围绕“向新向优向好”建言献策。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "科技数码",
+          "source": "www.itsdw.cn",
+          "url": "https://www.itsdw.cn/news/63966.html",
+          "title": "绿联科技宣布参展 CES 2027",
+          "summary": "绿联科技宣布参展 2027 年 1 月 6 日至 9 日在拉斯维加斯举办的 CES 2027，将以“Smarter Living Powered by UGOS”为主题带来超 35 款新品。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
