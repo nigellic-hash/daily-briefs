@@ -1,0 +1,148 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "产品发布",
+          "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "url": "https://x.com/adocomplete/status/2136175075129012321",
+          "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
+          "summary": "Anthropic 开发者演示 /batch 命令，可将大任务拆成 5 到 30 部分，由独立 agent 和 worktree 并行处理，多数结果以 PR 返回。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "IT之家·人工智能",
+          "url": "https://www.ithome.com/1/047/138.htm",
+          "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件",
+          "summary": "JFrog 报告称 Hugging Face 上假冒阿里 Qwen4 的仓库在聊天模板和 Ollama Modelfile 中植入提示词注入指令。"
+        },
+        {
+          "tag": "论文观点",
+          "source": "Pydantic AI 官方文章",
+          "url": "https://pydantic.dev/articles/ai-agent-quality-gates",
+          "title": "Pydantic AI 教程：在 CI 中设置质量门禁阻止智能体发布",
+          "summary": "Pydantic AI 演示用 Pydantic Evals 将评测数据集作为 pytest 测试跑在 GitHub Actions 中，eval 失败即阻止 AI 智能体发布。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "Latent Space（RSS）",
+          "url": "https://latent.space/p/ainews-agent-oversight/",
+          "title": "OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效",
+          "summary": "Latent Space 汇总三家实验室智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "监管合规",
+          "source": "finance.sina.com.cn",
+          "url": "https://finance.sina.com.cn/wm/2026-12-19/doc-inkeshtf0829099.shtml",
+          "title": "民生银行因两项反洗钱违规被央行罚款268.7万元",
+          "summary": "央行公示民生银行因未按规定开展洗钱风险评估或健全风险管理制度、未按规定开展客户尽职调查，被罚268.7万元。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "www.163.com",
+          "url": "https://www.163.com/dy/article/LEODCN0I05198CJN.html",
+          "title": "香港证监会一天三份通函收紧网络安全，13家券商卷入黑客盗号下单",
+          "summary": "香港证监会一天发三份通函收紧网络安全，涉及13家券商黑客盗号下单事件，要求加强虚拟资产提取管控及可疑交易呈报。"
+        },
+        {
+          "tag": "信托资管",
+          "source": "m.sohu.com",
+          "url": "https://m.sohu.com/a/1116588943_120800712",
+          "title": "2026中国财富管理市场报告：2025年末市场规模达149.19万亿元",
+          "summary": "报告显示截至2025年末我国财富管理市场规模达149.19万亿元，较2024年增加16.74万亿元，2026年三季度主要子行业规模普遍增长。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.kingbase.com.cn",
+          "url": "https://www.kingbase.com.cn/explore/tech-blog/医疗数据合规驱动下，金仓数据库如何重构核心业",
+          "title": "医疗数据合规驱动下金仓数据库重构核心业务底座",
+          "summary": "文章称随着《数据安全法》和等保2.0落地，医疗数据成为受严格监管的核心资产，传统数据库在合规前提下重构底层数据底座面临挑战。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1118236306_120021671",
+          "title": "2026年支付机构反洗钱十件大事记",
+          "summary": "文章梳理2026年支付机构反洗钱十件大事，包括年度会议将第五轮国际评估列为重点、报送体系扩展为双层架构、处罚穿透到人等。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "货币政策",
+          "source": "tradingeconomics.com",
+          "url": "https://tradingeconomics.com/china/interest-rate/news/611230",
+          "title": "中国LPR连续19个月维持历史低位",
+          "summary": "一年期LPR维持在3.0%，五年期LPR维持在3.5%，连续第19个月不变；央行在Q3货币政策报告中重申维持承诺。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "sembr.live",
+          "url": "https://sembr.live/digests/cn-macro-20261219",
+          "title": "路透调查26家机构全部预计12月LPR连续第19个月持平",
+          "summary": "路透调查26家参与者全部预计12月LPR连续第19个月持平，十年期国债利率与政策利率之差处于过去十年3%分位以下，中美10年期利差走阔至350bp。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "tw.stock.yahoo.com",
+          "url": "https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83%E5%B8%82%E5%A0%B4%E9%80%A2%E8%80%B6%E8%AA%95%E5%81%87%E6%9C%9F%E6%B5%81%E5%8B%95%E6%80%A7%E9%99%8D%E6%BA%AB-%E7%BE%8E%E9%80%9A%E8%86%A8%E8%88%87%E9%99%B8%E5%88%A9%E7%8E%87%E6%B1%BA%E7%AD%96%E6%88%90%E9%97%9C%E9%8D%B5%E8%AE%8A%E6%95%B8-224823660.html",
+          "title": "耶诞假期全球市场流动性降温，美通胀与陆利率决策成关键变量",
+          "summary": "全球金融市场进入耶诞假期模式，交易天数缩短且流动性明显降温，市场焦点紧盯中国LPR及美联储最看重的通胀数据。"
+        },
+        {
+          "tag": "个人理财",
+          "source": "baby.ifeng.com",
+          "url": "https://baby.ifeng.com/c/8z2rd9Qi7bY",
+          "title": "储蓄险投保攻略：利率下行周期锁定长期收益",
+          "summary": "文章称2026年银行五年期定存利率跌破2%、国有大行挂牌利率约1.30%，储蓄险因能锁定长期收益成为家庭资产配置焦点。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "深圳民生",
+          "source": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1116797071_161795",
+          "title": "深圳下半年首个寒冷黄色预警生效，多区开放应急避难场所",
+          "summary": "深圳市气象台12月18日21时发布全市陆地寒冷黄色预警，预计20日白天至21日最低气温降至7-8℃，信号持续至22日，多区开放应急避难场所。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1116401644_120988576",
+          "title": "创业板指收涨0.31%，消费电子、量子科技板块领涨",
+          "summary": "消费电子走强与端侧AI硬件催化相关，OpenAI在中国境内设立首家子公司；分析师郭明錤预计其首款消费级AI硬件明年二季度量产。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "news.qq.com",
+          "url": "https://news.qq.com/rain/a/20261221A0CSKV00",
+          "title": "亚信科技推出企业级AI原生研发平台AiDO智能工厂",
+          "summary": "亚信科技发布企业级AI原生研发平台AiDO智能工厂，由AI数字分身协同完成从设计到部署，并通过质量门禁和智能测试把关交付质量。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
