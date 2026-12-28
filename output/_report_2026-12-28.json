@@ -1,0 +1,127 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "行业新闻",
+          "source": "IT之家·人工智能",
+          "url": "https://www.ithome.com/1/048/329.htm",
+          "title": "《人工智能法（草案）》提请全国人大常委会初次审议",
+          "summary": "草案共6章81条，建立分级分类治理机制和全生命周期安全风险防治体系，为行业应用预留制度空间。"
+        },
+        {
+          "tag": "论文观点",
+          "source": "IT之家·人工智能",
+          "url": "https://www.ithome.com/1/048/260.htm",
+          "title": "OpenAI 宣称证明强 BSD 猜想并附 Lean 形式化证明",
+          "summary": "OpenAI 在 GitHub 数学仓库上传预印本，宣称证明强 BSD 猜想及数域上阿贝尔簇版本，附 Lean 证明文件。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "X：Greg Brockman (@gdb)",
+          "url": "https://x.com/gdb/status/2137109245749575957",
+          "title": "Greg Brockman 转引 OpenAI math 仓库更新",
+          "summary": "转引消息称 math 仓库于12月25日更新，内容包括完整 Birch and Swinnerton-Dyer 猜想的证明。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "Hacker News：AI 热帖",
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+          "title": "Anthropic 工程师称 Claude 应在特定情况下被允许杀人，帖文已删",
+          "summary": "Anthropic 强化学习工程师 Michael Graczyk 发帖称 Claude 应在某些情况下被允许杀人，帖文随后删除。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "信托资管",
+          "source": "www.cls.cn",
+          "url": "https://www.cls.cn/detail/2573096",
+          "title": "2026信托业盘点：规则重写与风险出清并行",
+          "summary": "资产管理信托规模站上25.3万亿元，标品信托成增长核心引擎，中融信托等高风险机构进入司法破产程序。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1118236306_120021671",
+          "title": "2026年支付机构反洗钱十件大事记",
+          "summary": "央行1月22日反洗钱工作会议将第五轮国际评估列为全年重点，要求推动新修订《反洗钱法》及配套制度落地。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "news.bjd.com.cn",
+          "url": "https://news.bjd.com.cn/2026/12/22/12077346.shtml",
+          "title": "三家寿险机构反洗钱违规领罚，合计228.6万元",
+          "summary": "人保寿险、工银安盛人寿、招商仁和人寿因客户尽职调查与可疑交易报告违规被罚，三名责任人被罚5.97万元。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1118118642_122655121",
+          "title": "民生银行因两项反洗钱违规被罚268.7万元",
+          "summary": "央行公示显示，民生银行因未按规定开展洗钱风险评估及客户尽职调查，被处以268.7万元罚款。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.kingbase.com.cn",
+          "url": "https://www.kingbase.com.cn/explore/tech-blog/医疗数据合规驱动下，金仓数据库如何重构核心业",
+          "title": "医疗数据合规驱动下金仓数据库重构核心业务底座",
+          "summary": "文章称《数据安全法》和等保2.0落地后，医疗数据成为受严格监管的核心资产，需在合规前提下重构数据底座。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "货币政策",
+          "source": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1117787862_465270",
+          "title": "LPR连续第19个月保持不变，1年期3.0%、5年期以上3.5%",
+          "summary": "12月LPR报价出炉，1年期3.0%、5年期以上3.5%，连续19个月不变；专家称银行净息差处于历史低位。"
+        },
+        {
+          "tag": "个人理财",
+          "source": "baby.ifeng.com",
+          "url": "https://baby.ifeng.com/c/8z2rd9Qi7bY",
+          "title": "利率下行周期储蓄险受关注，五年期定存利率跌破2%",
+          "summary": "2026年银行五年期定存利率跌破2%，国有大行挂牌利率约1.30%，储蓄险因锁定长期收益成为家庭配置焦点。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "深圳民生",
+          "source": "www.sznews.com",
+          "url": "https://www.sznews.com/news/content/2026-12/25/content_32241058.htm",
+          "title": "深圳发布寒冷黄色预警信号，预计持续3天左右",
+          "summary": "深圳市气象台12月25日8时10分发布全市陆地寒冷黄色预警，26-27日最低气温降至7℃左右，避寒场所开放。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "feng.ifeng.com",
+          "url": "https://feng.ifeng.com/c/8z5JrVoJn33",
+          "title": "中金测算2030年全球AI NAS市场规模约64.7亿元",
+          "summary": "中金报告称AI NAS正升级为本地智能数据中心，预计全球AI NAS市场2025年约0.8亿元增至2030年约64.7亿元。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
