@@ -1,0 +1,127 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "行业新闻",
+          "source": "IT之家·人工智能",
+          "url": "https://www.ithome.com/1/049/101.htm",
+          "title": "日媒报道称中国 AI 企业向华为昇腾集结，中芯国际代工开工率达 97%",
+          "summary": "《日经中文网》报道称 DeepSeek、月之暗面、稀宇科技等围绕华为昇腾深化合作，DeepSeek V4.1 Flash 训练同时使用英伟达和华为芯片。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "IT之家·人工智能",
+          "url": "https://www.ithome.com/1/048/825.htm",
+          "title": "投资者认为 OpenAI 须大幅提高营收才能支撑超万亿美元潜在估值",
+          "summary": "《金融时报》报道，OpenAI 投资者认为公司须削减成本并证明盈利，才能以超 1 万亿美元估值于 2027 年上半年上市。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "X：Sand.ai (@SandAI_HQ)",
+          "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
+          "title": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
+          "summary": "Sand.ai 开源 482B 参数视频生成模型 MAGI-2，权重和推理代码已上架 GitHub 和 Hugging Face，支持 T2V、R2V 和 I2V。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "公众号：腾讯混元",
+          "url": "https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg",
+          "title": "腾讯混元发布 Hypa 物理智能体框架并训练出 Hy4-Hypa",
+          "summary": "腾讯混元发布 Hypa 物理智能体框架，复用 Coding Agent 脚手架，以五个极简工具接口连接物理世界，并开源 RUA 运行框架。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+          "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+          "title": "蚂蚁数科发布 0.8B 文档 OCR 模型 DT-OCR-1.0",
+          "summary": "蚂蚁数科基于 Qwen3.5 微调发布 0.8B 轻量文档 OCR 模型 DT-OCR-1.0，支持印刷文本识别、数学公式转 LaTeX 和复杂表格结构重建。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "信托资管",
+          "source": "www.cls.cn",
+          "url": "https://www.cls.cn/detail/2573096",
+          "title": "2026信托业盘点：规则重写与风险出清并行，25万亿资管信托迎新规考验",
+          "summary": "2026年信托业监管框架系统性重塑，资产管理信托规模站上25.3万亿元，标品信托成为增长核心引擎，机构间分化拉大。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1118236306_120021671",
+          "title": "2026年支付机构反洗钱十件大事记",
+          "summary": "2026年支付机构反洗钱制度落地，报送体系扩展为“机构+清算基础设施”双层架构，处罚穿透到人，司法延伸至刑事出口。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "cj.sina.cn",
+          "url": "https://cj.sina.cn/articles/view/1644114654/61ff32de02002emng?froms=ggmp",
+          "title": "反洗钱业务违规，三险企合计被罚200万元！",
+          "summary": "人保寿险、工银安盛人寿、招商局仁和人寿因未按规定开展客户尽职调查等违法行为，合计被央行罚款超200万元。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "juejin.cn",
+          "url": "https://juejin.cn/post/7722265167367700543",
+          "title": "信创合规下可观测平台怎么选？2026国产化替换选型指南",
+          "summary": "信创替代加速，金融、政务、能源等关键行业核心系统国产化率要求提升，可观测平台需完成对国产操作系统、数据库和中间件的全量适配。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "货币政策",
+          "source": "finance.sina.cn",
+          "url": "https://finance.sina.cn/bank/yhgd/2026-12-22/detail-inkeyhzy8291542.d.html?oid=c&vt=4&cid=76654&node_id=76654",
+          "title": "LPR连续19个月保持不变",
+          "summary": "12月21日，1年期LPR为3.0%，5年期以上LPR为3.5%，均维持前值不变，LPR已连续19个月保持不变。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "news.jkn.co.kr",
+          "url": "https://news.jkn.co.kr/editions/chinese/post/1186943",
+          "title": "2026年12月LPR报价出炉：两个期限品种连续19个月维持不变",
+          "summary": "截至2026年三季度末，中国商业银行净息差为1.41%，与二季度末持平，处在历史低位水平。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "深圳民生",
+          "source": "www.163.com",
+          "url": "https://www.163.com/news/article/LF2B81S700019TLK.html",
+          "title": "深圳今日天气",
+          "summary": "深圳市气象台12月25日发布全市陆地寒冷黄色预警信号，26-28日晴冷干燥，最低气温降至7℃左右，信号持续3天左右。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.moomoo.com",
+          "url": "https://www.moomoo.com/news/post/1008376755/brokerage-focus-cicc-bullish-on-household-penetration-prospects-for-ai",
+          "title": "中金公司：看好AI NAS家庭端渗透前景，上调绿联科技目标价",
+          "summary": "中金公司研报指AI NAS正由数据仓库升级为本地智能数据中心，测算全球消费级NAS市场规模2030年约212亿元，CAGR约31%。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
