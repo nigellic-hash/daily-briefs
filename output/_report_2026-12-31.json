@@ -1,0 +1,148 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "模型发布",
+          "source": "Fireworks AI（网页）",
+          "url": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/",
+          "title": "Kimi K3.2 Flash 上线 Fireworks，支持 1M 上下文",
+          "summary": "Moonshot AI 的 Kimi K3.2 Flash 上线 Fireworks serverless，支持 1M-token 上下文、图文输入和工具调用。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "The Decoder：AI News（RSS）",
+          "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+          "title": "纽约时报：SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁",
+          "summary": "纽约时报报道 SpaceX 团队用 Claude 回复训练 Grok，违反 Anthropic 条款；被封后改用个人账号，Anthropic 投诉后 SpaceX 切断访问。"
+        },
+        {
+          "tag": "模型发布",
+          "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "title": "蚂蚁 inclusionAI 发布千亿参数视觉语言模型 LLaDA3.0-Air-Preview",
+          "summary": "蚂蚁 inclusionAI 在 HuggingFace 发布超 1000 亿参数视觉语言模型 LLaDA3.0-Air-Preview，采用 Self-Spec 自投机解码。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "X：通义千问 / Qwen (@Alibaba_Qwen)",
+          "url": "https://x.com/Alibaba_Qwen/status/2138230079004327947",
+          "title": "Qwen-Image-3.5 在 Artificial Analysis 图像编辑榜升至第 5",
+          "summary": "Qwen-Image-3.5 在 Artificial Analysis 图像编辑榜排名第 5，较上代第 31 大幅上升，添加移除替换对象分项第 1。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "X：通义千问 / Qwen (@Alibaba_Qwen)",
+          "url": "https://x.com/Alibaba_Qwen/status/2138191457811054765",
+          "title": "Qwen-Image-3.5 以 1481 分进入 Image Edit Arena",
+          "summary": "Qwen-Image-3.5 在 Image Edit Arena 获 1481 分，按模型并列第 3，使 Alibaba 成为总榜第 2 实验室。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "信托资管",
+          "source": "news.qq.com",
+          "url": "https://news.qq.com/rain/a/20261225A0F3UJ00",
+          "title": "2026信托业盘点：规则重写与风险出清并行",
+          "summary": "三分类过渡期收官，资管信托规模站上25.3万亿元，标品信托成增长引擎，中融信托进入司法破产程序。"
+        },
+        {
+          "tag": "信托资管",
+          "source": "m.cnfin.com",
+          "url": "https://m.cnfin.com/yw-lb//zixun/20261228/4514393_1.html",
+          "title": "信托业2026：至少20家信托公司新任董事长或总经理获核准",
+          "summary": "2026年至少20家信托公司新任董事长或总经理获监管核准，增资潮持续，招聘重心转向标品投研与量化风控。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "36kr.com",
+          "url": "https://36kr.com/p/3423436821024129",
+          "title": "存取逾5万不查资金来源用途，反洗钱如何“动态平衡”",
+          "summary": "央行等三部门发布《金融机构客户尽职调查和客户身份资料及交易记录保存管理办法（征求意见稿）》，公开征求意见。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "finance.ifeng.com",
+          "url": "https://finance.ifeng.com/c/8zFZsy8kMRZ",
+          "title": "东兴证券、华龙证券因反洗钱违规被央行罚款",
+          "summary": "东兴证券因两项反洗钱违规被央行罚157.2万元；华龙证券因三项反洗钱违规被央行甘肃分行罚66万元。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "m.jrj.com.cn",
+          "url": "https://m.jrj.com.cn/madapter/insurance/2026/12/25150859651151.shtml",
+          "title": "保险公司又领三张反洗钱罚单",
+          "summary": "招商局仁和人寿因未按规定开展客户尽职调查、未报告可疑交易被罚93.5万元，相关责任人被罚1.74万元。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.longstars.com",
+          "url": "https://www.longstars.com/front/article/271",
+          "title": "信创HR系统建设与传统eHR向信创DHR转型实践",
+          "summary": "信创HR系统强调底座安全自主可控与业务能力现代化，敏感数据全程运行在国产化基础设施之上。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "宏观经济",
+          "source": "findailys.com",
+          "url": "https://findailys.com/news/11-yue-ppi-tong-bi-zhang-5-3-cpi-zhang-0-6-4-7-ge-bai-fen-dian-de-jian-dao-cha-s-122638",
+          "title": "11月PPI同比涨5.3%、CPI涨0.6%，剪刀差4.7个百分点",
+          "summary": "2026年11月CPI同比涨0.6%，PPI同比涨5.3%，两者相差4.7个百分点；CPI环比降0.2%，PPI环比降0.3%。"
+        },
+        {
+          "tag": "货币政策",
+          "source": "k.sina.com.cn",
+          "url": "https://k.sina.com.cn/article_1651428902_626ece2602001n9hg.html?from=finance&kdurlshow=1",
+          "title": "央行四季度例会延续适度宽松，强调提高政策效能",
+          "summary": "央行货币政策委员会四季度例会延续“适度宽松”基调，强调加强宏观政策统筹协调、提高政策效能。"
+        },
+        {
+          "tag": "货币政策",
+          "source": "finance.sina.com.cn",
+          "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfizsw7000975.shtml",
+          "title": "12月LPR连续19个月不变，1年期3.0%",
+          "summary": "12月21日1年期LPR为3.0%，5年期以上LPR为3.5%，连续19个月不变，上次调整为2025年5月。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "深圳民生",
+          "source": "sz.people.com.cn",
+          "url": "http://sz.people.com.cn/BIG5/n2/2026/1229/c202846-41793380.html",
+          "title": "深圳元旦假期气温将低至9℃",
+          "summary": "深圳市气象台预报，12月31日起新一股冷空气影响深圳，元旦假期转寒冷干燥，1月3日最低气温低至9℃。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.36kr.com",
+          "url": "https://www.36kr.com/p/3852715792431751",
+          "title": "华为、绿联、小米都来了，AI NAS是真风口还是伪需求？",
+          "summary": "华为、绿联等新品牌进入NAS领域，小米被爆料将推NAS产品，AppStore出现“小米智能存储”App。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
