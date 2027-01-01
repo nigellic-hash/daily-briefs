@@ -1,0 +1,127 @@
+{
+  "sections": [
+    {
+      "key": "ai",
+      "name": "AI 资讯",
+      "accent": "#5b4bd6",
+      "items": [
+        {
+          "tag": "模型发布",
+          "source": "X：Artificial Analysis (@ArtificialAnlys)",
+          "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
+          "title": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分",
+          "summary": "Grok 5 在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当。"
+        },
+        {
+          "tag": "产品发布",
+          "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "url": "https://x.com/adocomplete/status/2138726896280191485",
+          "title": "Anthropic 将 Chat 与 Cowork 合并为同一会话",
+          "summary": "Chat 与 Cowork 合并为一个对话，Claude 自动选用 Gmail、Calendar、Drive 等工具，云端工作合上笔记本后仍可继续。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "TechCrunch：AI（RSS）",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "title": "TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设",
+          "summary": "据 TechCrunch 转述《纽约时报》，OpenAI 用 AI 智能体以 tensor geometry 方法证明黎曼假设，Anthropic 此前三周亦宣布证明。"
+        },
+        {
+          "tag": "行业新闻",
+          "source": "IT之家·人工智能",
+          "url": "https://www.ithome.com/1/050/634.htm",
+          "title": "《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认",
+          "summary": "《纽约时报》称 SpaceX 工程师将 Claude 回答喂给 Grok 做蒸馏训练，Anthropic 今年 1 月切断其访问权限。"
+        }
+      ]
+    },
+    {
+      "key": "fin",
+      "name": "金融与合规",
+      "accent": "#8c1d2b",
+      "items": [
+        {
+          "tag": "信托资管",
+          "source": "m.cnfin.com",
+          "url": "https://m.cnfin.com/yw-lb//zixun/20261228/4514393_1.html",
+          "title": "信托业2026：三分类过渡期收官，配套规则密集出台",
+          "summary": "2026年信托三分类新规3年过渡期收官，至少20家信托公司新任董事长或总经理获监管核准，增资潮持续。"
+        },
+        {
+          "tag": "信托资管",
+          "source": "www.163.com",
+          "url": "https://www.163.com/dy/article/LF0V6I5J05198CJN.html",
+          "title": "2026信托业盘点：资产管理信托规模站上25.3万亿元",
+          "summary": "资产管理信托规模站上25.3万亿元，标品信托成为增长核心引擎，中融信托进入司法破产程序。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "36kr.com",
+          "url": "https://36kr.com/p/3423436821024129",
+          "title": "存取逾5万不查资金来源用途，反洗钱如何“动态平衡”",
+          "summary": "央行等三部门联合发布《金融机构客户尽职调查和客户身份资料及交易记录保存管理办法（征求意见稿）》。"
+        },
+        {
+          "tag": "监管合规",
+          "source": "finance.ifeng.com",
+          "url": "https://finance.ifeng.com/c/8zFZsy8kMRZ",
+          "title": "东兴证券、华龙证券因反洗钱违规被央行罚款",
+          "summary": "东兴证券因两项反洗钱违规被央行罚款157.2万元；华龙证券因三项反洗钱违规被央行甘肃分行罚款66万元。"
+        },
+        {
+          "tag": "数据信创",
+          "source": "www.longstars.com",
+          "url": "https://www.longstars.com/front/article/271",
+          "title": "信创HR系统建设与传统eHR向信创DHR转型实践",
+          "summary": "信创HR系统强调底座安全自主可控，敏感数据运行在国产化基础设施上，满足数据安全法等政策要求。"
+        }
+      ]
+    },
+    {
+      "key": "macro",
+      "name": "宏观财经",
+      "accent": "#1f6f5c",
+      "items": [
+        {
+          "tag": "货币政策",
+          "source": "www.ce.cn",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261230_3346709.shtml",
+          "title": "贷款市场报价利率全年“按兵不动”",
+          "summary": "2026年最后一期LPR：1年期3.0%、5年期以上3.5%，均连续19个月保持不变，符合市场预期。"
+        },
+        {
+          "tag": "宏观经济",
+          "source": "bank.jrj.com.cn",
+          "url": "https://bank.jrj.com.cn/2026/12/30154759713816.shtml",
+          "title": "陈国汪：2027年中国会降准降息吗？",
+          "summary": "11月CPI同比上涨0.6%、核心CPI上涨0.8%，PPI同比上涨5.3%；11月末社融存量470.67万亿元、增长7.0%。"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "name": "生活与科技",
+      "accent": "#b06a12",
+      "items": [
+        {
+          "tag": "深圳民生",
+          "source": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1121354639_161795",
+          "title": "气温突破20℃！深圳未来三天逐步回暖，元旦将有新一轮冷空气",
+          "summary": "深圳12月27日最低气温6.5℃，28日起广东气温逐渐回升，元旦有新一轮冷空气来袭。"
+        },
+        {
+          "tag": "科技数码",
+          "source": "www.36kr.com",
+          "url": "https://www.36kr.com/p/3852715792431751",
+          "title": "华为、绿联、小米都来了，AI NAS是真风口还是伪需求？",
+          "summary": "华为、绿联等新品牌进入NAS领域，小米被爆料将推出NAS产品，AppStore出现“小米智能存储”App。"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "time_window": "过去24小时",
+    "queries": "信托业 政策 同业创新 行业数据 2026、金融监管总局 人民银行 证监会 新规 处罚 反洗钱 受益所有人、数据安全法 个人信息保护法 执行 信创 国产化替代、LPR CPI 社融 最新数据 定存利率 储蓄险、深圳 天气预警 交通 政务便民 最新、NAS AI应用 消费电子 大新闻 最新"
+  }
+}
